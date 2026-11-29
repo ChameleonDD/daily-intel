@@ -2,8 +2,17 @@
 // 与 data.js（仅今日新增）分离：data.js 是“今天有什么新的”，recent.js 是“近期攒了啥”。
 
 window.INTEL_RECENT = {
-  "updated": "2026-11-28 16:47",
+  "updated": "2026-11-29 16:32",
   "cards": [
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "Blender 手绘风短片首集",
+      "sum": "一部迷你剧首集完全使用 Blender 制作，呈现手绘风格。",
+      "ta": "可参考其非写实渲染与风格化管线在 Blender 中的实现思路。",
+      "src": "80 Level · 11-28",
+      "url": "https://80.lv/articles/painterly-blender-animation-of-a-sad-blobfish-s-subway-ride-home/"
+    },
     {
       "cat": "gfx",
       "imp": "mid",
@@ -30,15 +39,6 @@ window.INTEL_RECENT = {
       "ta": "烟雾模拟分层与镜头合成思路，对流体特效节奏控制有参考价值。",
       "src": "80 Level · 11-27",
       "url": "https://80.lv/articles/check-out-this-awesome-vfx-breakdown-of-a-helicopter-taking-off/"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "Blender 微光帷幕教程",
-      "sum": "Marinko Tambur 发布教程，复刻《基地》片头的闪烁帷幕效果。",
-      "ta": "薄片类半透明材质的动态表现可借鉴到特效面片。",
-      "src": "80 Level · 11-27",
-      "url": "https://80.lv/articles/beautiful-shimmering-veil-in-blender-inspired-by-foundation-title-sequence/"
     },
     {
       "cat": "flow",
