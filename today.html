@@ -150,9 +150,9 @@
 // 排序：渲染引擎按 imp(hi>mid>lo) + rank + 日期 自动排，cards 顺序无所谓。
 
 window.INTEL_DATA = {
-  "date": "2026年11月29日 · 周日",
+  "date": "2026年11月30日 · 周一",
   "tagline": "为留存而读，不为刷新而读",
-  "todayHtml": "今天值得停下精读的有：<em>Blender 手绘风短片首集</em>。其余按重要性自动排序，红色优先。",
+  "todayHtml": "今天值得停下精读的有：<em>4D椭球体精确体渲染</em> / <em>Kiln异步流生成美术网格</em> / <em>PlantWeaver生成可仿真植物群</em>。其余按重要性自动排序，红色优先。",
   "channels": [
     {
       "key": "x",
@@ -275,25 +275,171 @@ window.INTEL_DATA = {
     },
     {
       "cat": "gfx",
-      "imp": "lo",
-      "title": "Blender 手绘风短片首集",
-      "sum": "一部迷你剧首集完全使用 Blender 制作，呈现手绘风格。",
-      "ta": "可参考其非写实渲染与风格化管线在 Blender 中的实现思路。",
-      "src": "80 Level · 11-28",
-      "url": "https://80.lv/articles/painterly-blender-animation-of-a-sad-blobfish-s-subway-ride-home/"
+      "imp": "hi",
+      "rank": 1,
+      "title": "4D椭球体精确体渲染",
+      "sum": "4EVER用4D椭球体沿光线积分，解决4D高斯体视频的闪烁与混叠。",
+      "ta": "体视频重建的精确积分方案，可关注其对动态场景时序稳定性的处理思路。",
+      "src": "arXiv · cs.GR · 11-27",
+      "url": "https://arxiv.org/abs/2611.37956v1"
     },
     {
-      "cat": "flow",
+      "cat": "ai",
+      "imp": "hi",
+      "rank": 2,
+      "title": "Kiln异步流生成美术网格",
+      "sum": "Kiln用异步扩散流在保持拓扑完整下做局部编辑与复杂度控制。",
+      "ta": "面向美术的网格生成+局部编辑，值得看其拓扑保持与显式复杂度控制机制。",
+      "src": "arXiv · cs.GR · 11-27",
+      "url": "https://arxiv.org/abs/2611.37349v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "hi",
+      "rank": 3,
+      "title": "PlantWeaver生成可仿真植物群",
+      "sum": "LLM智能体从文本生成植物学可信、可直接仿真的植物种群。",
+      "ta": "与植被工具方向强相关，重点看其物种参数化与仿真就绪资产的生成管线。",
+      "src": "arXiv · cs.GR · 11-27",
+      "url": "https://arxiv.org/abs/2611.36896v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "TOPFlow低模顶点生成",
+      "sum": "TOPFlow用树状八叉树占用后验流生成低模网格顶点。",
+      "ta": "低模顶点生成的稀疏八叉树表示，可参考其保持局部几何一致性的做法。",
+      "src": "arXiv · cs.GR · 11-27",
+      "url": "https://arxiv.org/abs/2611.37005v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "Rattan结构化离散流生成网格",
+      "sum": "Rattan用结构化离散流直接学习变基数顶点集与连通性的分布。",
+      "ta": "免序列化的网格生成思路，关注其对拓扑连通性建模的方式。",
+      "src": "arXiv · cs.GR · 11-27",
+      "url": "https://arxiv.org/abs/2611.36991v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "Edit2MeshGS场景编辑兼重建",
+      "sum": "Edit2MeshGS用2D高斯泼溅桥接3D场景编辑与网格重建。",
+      "ta": "编辑后仍能可靠重建网格，关注其避免几何退化与残留结构的策略。",
+      "src": "arXiv · cs.GR · 11-26",
+      "url": "https://arxiv.org/abs/2611.36186v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "MeshAxiom可编程世界3D栈",
+      "sum": "MeshAxiom提出面向智能体的可编程世界3D基础栈。",
+      "ta": "程序化世界生成的基础设施思路，可速览其资产与场景的组织范式。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.36484"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "MaLiang从数字绘制可玩游戏世界",
+      "sum": "MaLiang从数值输入绘制出可交互的游戏世界。",
+      "ta": "程序化世界生成方向，关注其从抽象输入到可玩场景的映射方式。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.35782"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "MemoRenderer几何对齐记忆渲染",
+      "sum": "MemoRenderer用几何对齐记忆做代码驱动的生成式世界渲染。",
+      "ta": "生成式世界渲染中的几何一致性保持，值得看其记忆机制设计。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.37359"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "FiatLux视频重打光",
+      "sum": "FiatLux用光图与互易光照学习实现视频重打光。",
+      "ta": "视频重打光方案，可关注其对光照一致性与互易性的建模。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.35735"
+    },
+    {
+      "cat": "gfx",
       "imp": "lo",
-      "title": "Blender 5.3新节点做卡通着色",
-      "sum": "教程演示用 Blender 5.3 新增 Light Accumulation 节点制作彩色卡通着色器。",
-      "ta": "新光照累积节点的用法，对非 UE 管线但可借鉴卡通光照思路。",
-      "src": "80 Level · 11-25",
-      "url": "https://80.lv/articles/learn-how-to-create-this-colorful-cel-shader-in-blender-5-3/",
-      "flashback": true
+      "title": "交互视频世界持久外观",
+      "sum": "A Mesh to Remember为交互式视频世界提供持久外观的网格表示。",
+      "ta": "交互视频世界的时序外观一致性，速览其网格承载外观的思路。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.32445"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "ICAD网格反推CAD程序",
+      "sum": "ICAD用搜索式算法从三角网格重建CAD程序，可在桌面CPU运行。",
+      "ta": "逆向重建管线，关注其基元检测与多阶段流程的精度效率平衡。",
+      "src": "arXiv · cs.GR · 11-27",
+      "url": "https://arxiv.org/abs/2611.37246v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "胶片风格迁移自动化",
+      "sum": "Film Look Transfer研究将新素材匹配到既定调色风格的方法。",
+      "ta": "调色风格迁移，可速览其色板、色调与质感匹配的建模。",
+      "src": "arXiv · cs.GR · 11-27",
+      "url": "https://arxiv.org/abs/2611.37237v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "曲线空间补全矢量图",
+      "sum": "Underdraw在曲线空间补全被遮挡内容，实现非模态图像矢量化。",
+      "ta": "矢量化中的遮挡补全，速览其曲线空间补全思路。",
+      "src": "arXiv · cs.GR · 11-26",
+      "url": "https://arxiv.org/abs/2611.36075v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "体积肌肉驱动全身运动",
+      "sum": "VolMusCo用体积肌肉与骨架双向耦合实现全身运动控制。",
+      "ta": "角色运动仿真，关注肌肉-骨架双向耦合的物理建模。",
+      "src": "arXiv · cs.GR · 11-27",
+      "url": "https://arxiv.org/abs/2611.36883v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "共旋弹性奇异性分析",
+      "sum": "论文分析共旋弹性Hessian中分母消失对应的真实能量奇异性。",
+      "ta": "物理仿真数值稳定性，速览其对奇异性判定的数学结论。",
+      "src": "arXiv · cs.GR · 11-27",
+      "url": "https://arxiv.org/abs/2611.37613v1"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "EA取消星战项目实机泄露",
+      "sum": "EA被取消的代号Orca星战项目三分钟实机片段流出。",
+      "ta": "行业动态，速览即可，无直接技术信息。",
+      "src": "80 Level · 11-30",
+      "url": "https://80.lv/articles/gameplay-from-ea-s-canceled-star-wars-game-codenamed-orca-surfaced-online/"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "Romero称Quake需更多关注",
+      "sum": "id联合创始人John Romero表示Quake系列应获更多重视。",
+      "ta": "行业言论，速览即可。",
+      "src": "80 Level · 11-30",
+      "url": "https://80.lv/articles/id-software-co-founder-john-romero-says-quake-needs-more-attention/"
     }
   ],
-  "flashbackTitle": "今天的刷完了，来回顾下前几天的",
+  "flashbackTitle": "",
   "sources": {
     "ok": [
       "Unreal Engine",

@@ -2,8 +2,173 @@
 // 与 data.js（仅今日新增）分离：data.js 是“今天有什么新的”，recent.js 是“近期攒了啥”。
 
 window.INTEL_RECENT = {
-  "updated": "2026-11-29 16:32",
+  "updated": "2026-11-30 17:41",
   "cards": [
+    {
+      "cat": "gfx",
+      "imp": "hi",
+      "rank": 1,
+      "title": "4D椭球体精确体渲染",
+      "sum": "4EVER用4D椭球体沿光线积分，解决4D高斯体视频的闪烁与混叠。",
+      "ta": "体视频重建的精确积分方案，可关注其对动态场景时序稳定性的处理思路。",
+      "src": "arXiv · cs.GR · 11-27",
+      "url": "https://arxiv.org/abs/2611.37956v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "hi",
+      "rank": 2,
+      "title": "Kiln异步流生成美术网格",
+      "sum": "Kiln用异步扩散流在保持拓扑完整下做局部编辑与复杂度控制。",
+      "ta": "面向美术的网格生成+局部编辑，值得看其拓扑保持与显式复杂度控制机制。",
+      "src": "arXiv · cs.GR · 11-27",
+      "url": "https://arxiv.org/abs/2611.37349v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "hi",
+      "rank": 3,
+      "title": "PlantWeaver生成可仿真植物群",
+      "sum": "LLM智能体从文本生成植物学可信、可直接仿真的植物种群。",
+      "ta": "与植被工具方向强相关，重点看其物种参数化与仿真就绪资产的生成管线。",
+      "src": "arXiv · cs.GR · 11-27",
+      "url": "https://arxiv.org/abs/2611.36896v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "TOPFlow低模顶点生成",
+      "sum": "TOPFlow用树状八叉树占用后验流生成低模网格顶点。",
+      "ta": "低模顶点生成的稀疏八叉树表示，可参考其保持局部几何一致性的做法。",
+      "src": "arXiv · cs.GR · 11-27",
+      "url": "https://arxiv.org/abs/2611.37005v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "Rattan结构化离散流生成网格",
+      "sum": "Rattan用结构化离散流直接学习变基数顶点集与连通性的分布。",
+      "ta": "免序列化的网格生成思路，关注其对拓扑连通性建模的方式。",
+      "src": "arXiv · cs.GR · 11-27",
+      "url": "https://arxiv.org/abs/2611.36991v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "Edit2MeshGS场景编辑兼重建",
+      "sum": "Edit2MeshGS用2D高斯泼溅桥接3D场景编辑与网格重建。",
+      "ta": "编辑后仍能可靠重建网格，关注其避免几何退化与残留结构的策略。",
+      "src": "arXiv · cs.GR · 11-26",
+      "url": "https://arxiv.org/abs/2611.36186v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "MeshAxiom可编程世界3D栈",
+      "sum": "MeshAxiom提出面向智能体的可编程世界3D基础栈。",
+      "ta": "程序化世界生成的基础设施思路，可速览其资产与场景的组织范式。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.36484"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "MaLiang从数字绘制可玩游戏世界",
+      "sum": "MaLiang从数值输入绘制出可交互的游戏世界。",
+      "ta": "程序化世界生成方向，关注其从抽象输入到可玩场景的映射方式。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.35782"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "MemoRenderer几何对齐记忆渲染",
+      "sum": "MemoRenderer用几何对齐记忆做代码驱动的生成式世界渲染。",
+      "ta": "生成式世界渲染中的几何一致性保持，值得看其记忆机制设计。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.37359"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "FiatLux视频重打光",
+      "sum": "FiatLux用光图与互易光照学习实现视频重打光。",
+      "ta": "视频重打光方案，可关注其对光照一致性与互易性的建模。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.35735"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "交互视频世界持久外观",
+      "sum": "A Mesh to Remember为交互式视频世界提供持久外观的网格表示。",
+      "ta": "交互视频世界的时序外观一致性，速览其网格承载外观的思路。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.32445"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "ICAD网格反推CAD程序",
+      "sum": "ICAD用搜索式算法从三角网格重建CAD程序，可在桌面CPU运行。",
+      "ta": "逆向重建管线，关注其基元检测与多阶段流程的精度效率平衡。",
+      "src": "arXiv · cs.GR · 11-27",
+      "url": "https://arxiv.org/abs/2611.37246v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "胶片风格迁移自动化",
+      "sum": "Film Look Transfer研究将新素材匹配到既定调色风格的方法。",
+      "ta": "调色风格迁移，可速览其色板、色调与质感匹配的建模。",
+      "src": "arXiv · cs.GR · 11-27",
+      "url": "https://arxiv.org/abs/2611.37237v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "曲线空间补全矢量图",
+      "sum": "Underdraw在曲线空间补全被遮挡内容，实现非模态图像矢量化。",
+      "ta": "矢量化中的遮挡补全，速览其曲线空间补全思路。",
+      "src": "arXiv · cs.GR · 11-26",
+      "url": "https://arxiv.org/abs/2611.36075v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "体积肌肉驱动全身运动",
+      "sum": "VolMusCo用体积肌肉与骨架双向耦合实现全身运动控制。",
+      "ta": "角色运动仿真，关注肌肉-骨架双向耦合的物理建模。",
+      "src": "arXiv · cs.GR · 11-27",
+      "url": "https://arxiv.org/abs/2611.36883v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "共旋弹性奇异性分析",
+      "sum": "论文分析共旋弹性Hessian中分母消失对应的真实能量奇异性。",
+      "ta": "物理仿真数值稳定性，速览其对奇异性判定的数学结论。",
+      "src": "arXiv · cs.GR · 11-27",
+      "url": "https://arxiv.org/abs/2611.37613v1"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "EA取消星战项目实机泄露",
+      "sum": "EA被取消的代号Orca星战项目三分钟实机片段流出。",
+      "ta": "行业动态，速览即可，无直接技术信息。",
+      "src": "80 Level · 11-30",
+      "url": "https://80.lv/articles/gameplay-from-ea-s-canceled-star-wars-game-codenamed-orca-surfaced-online/"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "Romero称Quake需更多关注",
+      "sum": "id联合创始人John Romero表示Quake系列应获更多重视。",
+      "ta": "行业言论，速览即可。",
+      "src": "80 Level · 11-30",
+      "url": "https://80.lv/articles/id-software-co-founder-john-romero-says-quake-needs-more-attention/"
+    },
     {
       "cat": "gfx",
       "imp": "lo",
@@ -147,15 +312,6 @@ window.INTEL_RECENT = {
       "ta": "金属度判定是 albedo 估计的核心歧义，这套重参数化思路对材质生成工具有参考价值。",
       "src": "arXiv · cs.GR · 11-25",
       "url": "https://arxiv.org/abs/2611.34284v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "任意相机模型的4D高斯渲染",
-      "sum": "AnyCam4D 用光线式渲染支持鱼眼广角等非针孔相机的动态高斯。",
-      "ta": "免去先去畸变导致的视场/细节损失，对广角实拍素材重建管线有直接意义。",
-      "src": "arXiv · cs.GR · 11-25",
-      "url": "https://arxiv.org/abs/2611.34223v1"
     },
     {
       "cat": "gfx",
@@ -1657,160 +1813,6 @@ window.INTEL_RECENT = {
       "ta": "可看其美术与特效风格，作为风格参考。",
       "src": "80 Level · 11-13",
       "url": "https://80.lv/articles/fable-reboot-shows-combat-story-in-new-four-minute-gameplay-trailer/"
-    },
-    {
-      "cat": "flow",
-      "imp": "lo",
-      "title": "ZBrush写实皮肤与毛发流程",
-      "sum": "分享手雕妖精夸张解剖、ZBrush写实皮肤绘制及XGen毛发切换经验。",
-      "ta": "写实皮肤与grooming技巧可迁移到角色/生物资产制作。",
-      "src": "80 Level · 11-13",
-      "url": "https://80.lv/articles/making-the-portrait-of-a-harry-potter-inspired-goblin-with-realistic-skin-texture/"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "Tripwire宣布新发行后裁员",
-      "sum": "Killing Floor工作室在公布新发行计划后裁员36人。",
-      "ta": "行业人事动态，速览。",
-      "src": "Game Developer · 11-12",
-      "url": "https://www.gamedeveloper.com/business/tripwire-interactive-layoffs-come-after-announcing-new-publishing-initiative"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "开发者用GenAI主要做调研",
-      "sum": "调查显示用生成式AI的开发者多用于调研与头脑风暴，AI写码排第三。",
-      "ta": "反映AI在开发流程中的真实落点，可对照自身工具链。",
-      "src": "Game Developer · 11-12",
-      "url": "https://www.gamedeveloper.com/production/genai-using-developers-say-they-mostly-use-it-for-research-and-brainstorming-"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "三分之一开发者两年内被裁",
-      "sum": "行业调查称34%受访开发者近两年经历过裁员。",
-      "ta": "行业景气度信号，速览。",
-      "src": "Game Developer · 11-12",
-      "url": "https://www.gamedeveloper.com/business/one-in-three-developers-have-been-laid-off-within-the-last-two-years"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "GDC年度行业报告发布",
-      "sum": "GDC汇总2600余名从业者对裁员、AI与次世代的调查快照。",
-      "ta": "宏观行业数据，可作趋势参考。",
-      "src": "Game Developer · 11-12",
-      "url": "https://www.gamedeveloper.com/business/layoffs-ai-and-next-gen-what-2-600-game-professionals-told-gdc-this-year"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "GTAGym 提供 3A 任务评测环境",
-      "sum": "HuggingFace 新论文发布 GTAGym，用真实 3A 游戏任务做强化学习评测环境。",
-      "ta": "可关注其任务定义方式，作为游戏内 AI 行为评测或自动化测试环境的参考。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.13028"
-    },
-    {
-      "cat": "flow",
-      "imp": "lo",
-      "title": "Tripo AI 办 3D 世界黑客松",
-      "sum": "Tripo AI 首届 3D World Hackathon 吸引 78 国 2000 多支队伍，产出游戏与 VR 体验。",
-      "ta": "可速览参赛作品，观察 AI 生成 3D 资产在可玩场景中的实际落地形态。",
-      "src": "80 Level · 11-11",
-      "url": "https://80.lv/articles/creators-developed-playable-worlds-vr-games-digital-pets-for-tripo-ai-s-first-3d-world-hackathon/"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "风格化法式小屋场景拆解",
-      "sum": "Eloi Landes 拆解法式阿尔卑斯小屋项目，涵盖风格化雕刻、手绘贴图与氛围光照。",
-      "ta": "环境美术流程参考，可看其风格化雕刻与手绘贴图如何配合光照出氛围。",
-      "src": "80 Level · 11-11",
-      "url": "https://80.lv/articles/building-wayfinder-inspired-stylized-french-cottage-environment/"
-    },
-    {
-      "cat": "biz",
-      "imp": "mid",
-      "title": "塞尔达重制版首周破五百万",
-      "sum": "《时之笛》重制版四天销量超 500 万，成为 Switch 2 第二畅销游戏。",
-      "ta": "行业风向参考：经典 IP 重制在 Switch 2 上的强势表现。",
-      "src": "Game Developer · 11-11",
-      "url": "https://www.gamedeveloper.com/business/the-legend-of-zelda-ocarina-of-time-exceeds-5-million-copies-solid-in-first-week"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "PlayStation 取消 Fairgames",
-      "sum": "报道称 2023 年公布的多人射击游戏 Fairgames 被取消，但无裁员。",
-      "ta": "项目取消的行业动态，速览即可。",
-      "src": "Game Developer · 11-11",
-      "url": "https://www.gamedeveloper.com/console/report-playstation-s-fairgame-cancelled-but-haven-studios-remains"
-    },
-    {
-      "cat": "tech",
-      "imp": "hi",
-      "rank": 1,
-      "title": "UE5.9预览版发布",
-      "sum": "UE 5.9预览版上线，含AI工作流增强、Web平台支持、渲染与动画更新。",
-      "ta": "引擎大版本预览，渲染与动画管线改动需第一时间评估对植被/材质/Niagara的兼容影响。",
-      "src": "80 Level · 11-10",
-      "url": "https://80.lv/articles/unreal-engine-5-9-preview-is-out-it-was-built-with-ai/"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "实时皮肤渲染可微方法",
-      "sum": "提出轻量可微方法，直接估计适配游戏引擎近似着色器的次表面散射参数。",
-      "ta": "把离线逆向渲染参数直接映射到实时shader，对角色皮肤材质管线有参考价值。",
-      "src": "arXiv · cs.GR · 11-10",
-      "url": "https://arxiv.org/abs/2611.14451v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "动态微几何编译为神经纹理",
-      "sum": "Deformable Texture Maps将形变表面的细尺度几何编译进神经纹理，避免显式实例化。",
-      "ta": "布料等形变材质的微观外观压缩思路，可借鉴到植被/织物材质性能优化。",
-      "src": "arXiv · cs.GR · 11-10",
-      "url": "https://arxiv.org/abs/2611.13677v1"
-    },
-    {
-      "cat": "flow",
-      "imp": "lo",
-      "title": "单骨骼驱动喷气引擎绑定",
-      "sum": "用单根骨骼控制整个喷气引擎所有运动的Blender绑定案例。",
-      "ta": "极简骨骼驱动的机械绑定思路，可参考到硬表面道具动画。",
-      "src": "80 Level · 11-10",
-      "url": "https://80.lv/articles/real-world-jet-engine-recreated-with-intricate-blender-rig/"
-    },
-    {
-      "cat": "flow",
-      "imp": "lo",
-      "title": "程序化地牢设计经验谈",
-      "sum": "Bloody Hell Hotel开发者谈吸血鬼酒店沙盒机制与程序化地牢的设计方式。",
-      "ta": "程序化关卡生成的一线设计经验，与PCG工具思路可对照。",
-      "src": "80 Level · 11-10",
-      "url": "https://80.lv/articles/bloody-hell-hotel-developer-on-making-a-vampire-management-sandbox/"
-    },
-    {
-      "cat": "tech",
-      "imp": "lo",
-      "title": "俯视恐怖氛围营造手法",
-      "sum": "前《小小梦魇》开发者谈用实拍特效恐怖、动画构图与环境光照营造不安感。",
-      "ta": "环境光照与镜头构图的具体做法，对氛围向场景打光有参考。",
-      "src": "80 Level · 11-10",
-      "url": "https://80.lv/articles/end-of-abyss-devs-explain-how-they-made-top-down-horror-feel-unsettling/"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "XR实时三维元胞自动机框架",
-      "sum": "提出统一交互框架，在XR硬件约束下协调3D元胞自动机的模拟、体数据管理与渲染。",
-      "ta": "体数据实时模拟与渲染的约束权衡，对体积特效有边缘参考。",
-      "src": "arXiv · cs.GR · 11-09",
-      "url": "https://arxiv.org/abs/2611.13296v1"
     }
   ]
 };
