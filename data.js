@@ -3,9 +3,9 @@
 // 排序：渲染引擎按 imp(hi>mid>lo) + rank + 日期 自动排，cards 顺序无所谓。
 
 window.INTEL_DATA = {
-  "date": "2026年11月30日 · 周一",
+  "date": "2026年12月2日 · 周三",
   "tagline": "为留存而读，不为刷新而读",
-  "todayHtml": "今天值得停下精读的有：<em>4D椭球体精确体渲染</em> / <em>Kiln异步流生成美术网格</em> / <em>PlantWeaver生成可仿真植物群</em>。其余按重要性自动排序，红色优先。",
+  "todayHtml": "今天值得停下精读的有：<em>Epic 11月免费学习内容上线</em> / <em>FlowSplat 用归一化流分配高斯</em> / <em>DiffNeuSim 可微神经肌肉仿真器</em>。其余按重要性自动排序，红色优先。",
   "channels": [
     {
       "key": "x",
@@ -127,169 +127,256 @@ window.INTEL_DATA = {
       "url": "https://x.com/arena/status/2065112147093545333"
     },
     {
+      "cat": "flow",
+      "imp": "mid",
+      "title": "Epic 11月免费学习内容上线",
+      "sum": "涵盖AI工作流、风格化MetaHuman、跑酷玩法与MegaLights等UE教程。",
+      "ta": "MegaLights与风格化MetaHuman教程值得一看，可直接对照自家光照与角色管线。",
+      "src": "Unreal Engine · 11-30",
+      "url": "https://www.unrealengine.com/learning/november-epic-learning-content-ai-workflows-stylized-metahumans-mover-and-more"
+    },
+    {
       "cat": "gfx",
-      "imp": "hi",
-      "rank": 1,
-      "title": "4D椭球体精确体渲染",
-      "sum": "4EVER用4D椭球体沿光线积分，解决4D高斯体视频的闪烁与混叠。",
-      "ta": "体视频重建的精确积分方案，可关注其对动态场景时序稳定性的处理思路。",
-      "src": "arXiv · cs.GR · 11-27",
-      "url": "https://arxiv.org/abs/2611.37956v1"
+      "imp": "mid",
+      "title": "FlowSplat 用归一化流分配高斯",
+      "sum": "用归一化流做全局高斯分配，改善稀疏视角重建质量。",
+      "ta": "稀疏视角重建的全局基元分配思路，可参考其初始化策略用于植被/场景扫描资产。",
+      "src": "arXiv · cs.GR · 11-30",
+      "url": "https://arxiv.org/abs/2611.41893v1"
     },
     {
-      "cat": "ai",
-      "imp": "hi",
-      "rank": 2,
-      "title": "Kiln异步流生成美术网格",
-      "sum": "Kiln用异步扩散流在保持拓扑完整下做局部编辑与复杂度控制。",
-      "ta": "面向美术的网格生成+局部编辑，值得看其拓扑保持与显式复杂度控制机制。",
-      "src": "arXiv · cs.GR · 11-27",
-      "url": "https://arxiv.org/abs/2611.37349v1"
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "DiffNeuSim 可微神经肌肉仿真器",
+      "sum": "GPU加速可微全身肌肉骨骼动力学仿真，含356块肌肉。",
+      "ta": "与游戏实时管线距离较远，仅作生物力学仿真动向速览。",
+      "src": "arXiv · cs.GR · 11-30",
+      "url": "https://arxiv.org/abs/2611.41579v1"
     },
     {
-      "cat": "ai",
-      "imp": "hi",
-      "rank": 3,
-      "title": "PlantWeaver生成可仿真植物群",
-      "sum": "LLM智能体从文本生成植物学可信、可直接仿真的植物种群。",
-      "ta": "与植被工具方向强相关，重点看其物种参数化与仿真就绪资产的生成管线。",
-      "src": "arXiv · cs.GR · 11-27",
-      "url": "https://arxiv.org/abs/2611.36896v1"
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "有理调和纹理表达高频外观",
+      "sum": "用热核纹理的有理形式提升逐核表达力，还原高频表面外观。",
+      "ta": "高频表面外观的纹理表示新思路，对材质细节压缩与还原有潜在参考价值。",
+      "src": "arXiv · cs.GR · 11-30",
+      "url": "https://arxiv.org/abs/2611.40905v1"
     },
     {
       "cat": "ai",
       "imp": "mid",
-      "title": "TOPFlow低模顶点生成",
-      "sum": "TOPFlow用树状八叉树占用后验流生成低模网格顶点。",
-      "ta": "低模顶点生成的稀疏八叉树表示，可参考其保持局部几何一致性的做法。",
-      "src": "arXiv · cs.GR · 11-27",
-      "url": "https://arxiv.org/abs/2611.37005v1"
+      "title": "Proteus 可扩展穿衣人体数据引擎",
+      "sum": "面向模板对齐穿衣人体几何的可扩展数据引擎，资产可直接驱动动画。",
+      "ta": "模板对齐+骨骼绑定的统一表示，对角色资产生成与批量绑定流程有参考意义。",
+      "src": "arXiv · cs.GR · 11-30",
+      "url": "https://arxiv.org/abs/2611.40830v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "VMEdit 零样本视频动作编辑",
+      "sum": "通过代理到真实的迁移，实现语言指令引导的视频人体动作编辑。",
+      "ta": "动作编辑思路可关注，但与实时引擎工作流暂无直接接口。",
+      "src": "arXiv · cs.GR · 11-30",
+      "url": "https://arxiv.org/abs/2611.40463v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "高斯光线追踪支持广角重建",
+      "sum": "提出面向广角镜头的高斯光线追踪方法，弥补光栅化在广角下的不足。",
+      "ta": "广角/鱼眼相机下的3DGS重建，对扫描类资产与全景采集有实用价值。",
+      "src": "arXiv · cs.GR · 11-30",
+      "url": "https://arxiv.org/abs/2611.40342v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "Holosoma 人形全身动作追踪开源",
+      "sum": "面向Unitree G1的开源可复现全身动作追踪器。",
+      "ta": "机器人动捕方向，与游戏动画管线关联有限，速览即可。",
+      "src": "arXiv · cs.GR · 11-30",
+      "url": "https://arxiv.org/abs/2611.40248v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "Warp-2DGS 可学习扭曲核",
+      "sum": "为2D高斯泼溅引入可学习扭曲核，缓解边缘与细节过平滑。",
+      "ta": "2DGS高频几何细节恢复的改进，对扫描植被/硬表面重建质量有参考。",
+      "src": "arXiv · cs.GR · 11-29",
+      "url": "https://arxiv.org/abs/2611.40152v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "批量增量势接触加速机器人",
+      "sum": "共享结构而非决策的批量IPC，加速可变形操作轨迹求解。",
+      "ta": "物理接触求解加速，与游戏布料/柔体有间接关联，速览。",
+      "src": "arXiv · cs.GR · 11-29",
+      "url": "https://arxiv.org/abs/2611.39802v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "JADE 可编辑次表面散射",
+      "sum": "在Radiant Foam上重建可编辑散射介质，实现半透明外观编辑。",
+      "ta": "可编辑SSS对皮肤/植被叶片等半透明材质离线到实时迁移有启发。",
+      "src": "arXiv · cs.GR · 11-29",
+      "url": "https://arxiv.org/abs/2611.39801v1"
+    },
+    {
+      "cat": "flow",
+      "imp": "lo",
+      "title": "Scribe3D 从VR草图直出3D",
+      "sum": "免训练将VR草图坐标直接转为可编辑3D部件程序，不经2D中转。",
+      "ta": "程序化建模的交互式输入路径，对关卡/道具快速原型有潜在价值。",
+      "src": "arXiv · cs.GR · 11-29",
+      "url": "https://arxiv.org/abs/2611.39576v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "Hodge分解引导整数锥优化",
+      "sum": "用Hodge分解分离平滑扇与纯旋涡，改进曲面参数化整数锥选择。",
+      "ta": "参数化/UV展开的几何处理底层方法，偏学术，速览。",
+      "src": "arXiv · cs.GR · 11-29",
+      "url": "https://arxiv.org/abs/2611.39518v1"
     },
     {
       "cat": "ai",
       "imp": "mid",
-      "title": "Rattan结构化离散流生成网格",
-      "sum": "Rattan用结构化离散流直接学习变基数顶点集与连通性的分布。",
-      "ta": "免序列化的网格生成思路，关注其对拓扑连通性建模的方式。",
-      "src": "arXiv · cs.GR · 11-27",
-      "url": "https://arxiv.org/abs/2611.36991v1"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "Edit2MeshGS场景编辑兼重建",
-      "sum": "Edit2MeshGS用2D高斯泼溅桥接3D场景编辑与网格重建。",
-      "ta": "编辑后仍能可靠重建网格，关注其避免几何退化与残留结构的策略。",
-      "src": "arXiv · cs.GR · 11-26",
-      "url": "https://arxiv.org/abs/2611.36186v1"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "MeshAxiom可编程世界3D栈",
-      "sum": "MeshAxiom提出面向智能体的可编程世界3D基础栈。",
-      "ta": "程序化世界生成的基础设施思路，可速览其资产与场景的组织范式。",
+      "title": "AAAWorld 单提示生成3A有多远",
+      "sum": "评测单条提示词生成3A级游戏世界的当前能力边界。",
+      "ta": "直接对标3A内容生成，值得看其评测维度与失败案例。",
       "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.36484"
+      "url": "https://huggingface.co/papers/2611.38800"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "Eidetic Code World Model",
+      "sum": "提出一种代码世界模型论文，摘要信息有限。",
+      "ta": "信息不足，仅记录标题，速览。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.28878"
     },
     {
       "cat": "ai",
       "imp": "mid",
-      "title": "MaLiang从数字绘制可玩游戏世界",
-      "sum": "MaLiang从数值输入绘制出可交互的游戏世界。",
-      "ta": "程序化世界生成方向，关注其从抽象输入到可玩场景的映射方式。",
+      "title": "Mundo 可定制世界模型",
+      "sum": "面向可定制化的世界模型研究。",
+      "ta": "世界模型方向，与程序化世界生成有潜在关联，值得关注。",
       "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.35782"
+      "url": "https://huggingface.co/papers/2611.37932"
     },
     {
-      "cat": "gfx",
+      "cat": "ai",
+      "imp": "lo",
+      "title": "GuaVAE 引导对齐VAE训练",
+      "sum": "面向潜扩散的端到端引导对齐VAE训练方法。",
+      "ta": "生成模型底层训练技巧，与TA日常无直接接口，速览。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.41506"
+    },
+    {
+      "cat": "ai",
       "imp": "mid",
-      "title": "MemoRenderer几何对齐记忆渲染",
-      "sum": "MemoRenderer用几何对齐记忆做代码驱动的生成式世界渲染。",
-      "ta": "生成式世界渲染中的几何一致性保持，值得看其记忆机制设计。",
+      "title": "ZETA 面向3A游戏的实时AGI",
+      "sum": "提出面向前沿3A游戏的零号具身任务智能体。",
+      "ta": "标题直指3A游戏内智能体，值得看其任务框架与引擎集成方式。",
       "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.37359"
+      "url": "https://huggingface.co/papers/2611.36517"
     },
     {
-      "cat": "gfx",
+      "cat": "ai",
+      "imp": "lo",
+      "title": "ThinkerBell 先理解再生成",
+      "sum": "面向轨迹条件视频动作编辑的先理解后生成框架。",
+      "ta": "视频动作编辑，与实时动画管线关联弱，速览。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.40295"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "PAN 2 概念与感知联合建模",
+      "sum": "联合概念与感知建模以支持世界模拟与推演推理。",
+      "ta": "世界模拟推理方向，偏研究，速览。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.38268"
+    },
+    {
+      "cat": "ai",
       "imp": "mid",
-      "title": "FiatLux视频重打光",
-      "sum": "FiatLux用光图与互易光照学习实现视频重打光。",
-      "ta": "视频重打光方案，可关注其对光照一致性与互易性的建模。",
+      "title": "Ref-Renderer 超越几何代理",
+      "sum": "用外观感知的视频世界替代几何代理进行渲染。",
+      "ta": "外观感知渲染与世界模型结合，对实时渲染替代方案有探索价值。",
       "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.35735"
+      "url": "https://huggingface.co/papers/2611.41277"
     },
     {
-      "cat": "gfx",
+      "cat": "ai",
       "imp": "lo",
-      "title": "交互视频世界持久外观",
-      "sum": "A Mesh to Remember为交互式视频世界提供持久外观的网格表示。",
-      "ta": "交互视频世界的时序外观一致性，速览其网格承载外观的思路。",
+      "title": "IrisMix 分层扩散妆容迁移",
+      "sum": "基于分层扩散的可组合妆容迁移与编辑。",
+      "ta": "角色面部贴图/妆容方向，关联有限，速览。",
       "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.32445"
+      "url": "https://huggingface.co/papers/2611.35956"
     },
     {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "ICAD网格反推CAD程序",
-      "sum": "ICAD用搜索式算法从三角网格重建CAD程序，可在桌面CPU运行。",
-      "ta": "逆向重建管线，关注其基元检测与多阶段流程的精度效率平衡。",
-      "src": "arXiv · cs.GR · 11-27",
-      "url": "https://arxiv.org/abs/2611.37246v1"
+      "cat": "flow",
+      "imp": "mid",
+      "title": "对抗式程序化建模学建筑室内",
+      "sum": "用对抗式方法学习生成建筑室内布局的程序。",
+      "ta": "程序化生成室内布局，对关卡/场景PCG工具有直接参考价值。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.40922"
     },
     {
-      "cat": "gfx",
+      "cat": "ai",
       "imp": "lo",
-      "title": "胶片风格迁移自动化",
-      "sum": "Film Look Transfer研究将新素材匹配到既定调色风格的方法。",
-      "ta": "调色风格迁移，可速览其色板、色调与质感匹配的建模。",
-      "src": "arXiv · cs.GR · 11-27",
-      "url": "https://arxiv.org/abs/2611.37237v1"
+      "title": "SE-JEPA 自演化潜世界模型",
+      "sum": "提出自演化的潜空间世界模型。",
+      "ta": "世界模型研究动向，速览。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.39434"
     },
     {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "曲线空间补全矢量图",
-      "sum": "Underdraw在曲线空间补全被遮挡内容，实现非模态图像矢量化。",
-      "ta": "矢量化中的遮挡补全，速览其曲线空间补全思路。",
-      "src": "arXiv · cs.GR · 11-26",
-      "url": "https://arxiv.org/abs/2611.36075v1"
+      "cat": "flow",
+      "imp": "mid",
+      "title": "Blender 新增节点式多物理仿真",
+      "sum": "Flo-Dynamics框架支持火水烟、布料与刚体的GPU节点式仿真。",
+      "ta": "节点式多物理仿真，可作植被/流体特效的离线预演与资产制作参考。",
+      "src": "80 Level · 12-01",
+      "url": "https://80.lv/articles/blender-gets-new-node-based-multiphysics-simulation-framework/"
     },
     {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "体积肌肉驱动全身运动",
-      "sum": "VolMusCo用体积肌肉与骨架双向耦合实现全身运动控制。",
-      "ta": "角色运动仿真，关注肌肉-骨架双向耦合的物理建模。",
-      "src": "arXiv · cs.GR · 11-27",
-      "url": "https://arxiv.org/abs/2611.36883v1"
+      "cat": "flow",
+      "imp": "mid",
+      "title": "Unity URP 全息效果Shader教程",
+      "sum": "用Shader Graph在URP中制作两种程序化全息效果。",
+      "ta": "程序化实时特效的可定制做法，跨引擎思路可迁移到Niagara/材质。",
+      "src": "80 Level · 12-01",
+      "url": "https://80.lv/articles/how-to-create-hologram-effects-in-unity-urp-with-shader-graph/"
     },
     {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "共旋弹性奇异性分析",
-      "sum": "论文分析共旋弹性Hessian中分母消失对应的真实能量奇异性。",
-      "ta": "物理仿真数值稳定性，速览其对奇异性判定的数学结论。",
-      "src": "arXiv · cs.GR · 11-27",
-      "url": "https://arxiv.org/abs/2611.37613v1"
+      "cat": "biz",
+      "imp": "mid",
+      "title": "Valve取消明年2月Steam新品节",
+      "sum": "因AI生成游戏涌入导致提交积压，Valve取消2月Next Fest并承诺改进。",
+      "ta": "平台审核与AI内容洪流的行业信号，影响独立发行节奏。",
+      "src": "Game Developer · 12-01",
+      "url": "https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements"
     },
     {
       "cat": "biz",
       "imp": "lo",
-      "title": "EA取消星战项目实机泄露",
-      "sum": "EA被取消的代号Orca星战项目三分钟实机片段流出。",
-      "ta": "行业动态，速览即可，无直接技术信息。",
-      "src": "80 Level · 11-30",
-      "url": "https://80.lv/articles/gameplay-from-ea-s-canceled-star-wars-game-codenamed-orca-surfaced-online/"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "Romero称Quake需更多关注",
-      "sum": "id联合创始人John Romero表示Quake系列应获更多重视。",
-      "ta": "行业言论，速览即可。",
-      "src": "80 Level · 11-30",
-      "url": "https://80.lv/articles/id-software-co-founder-john-romero-says-quake-needs-more-attention/"
+      "title": "腾讯旗下Yager申请破产",
+      "sum": "德国工作室Yager在多年波折项目后向当局申请破产。",
+      "ta": "行业动态，与本職工作无直接关联，速览。",
+      "src": "Game Developer · 11-30",
+      "url": "https://www.gamedeveloper.com/business/german-studio-yager-files-for-bankruptcy-after-a-quarter-century"
     }
   ],
   "flashbackTitle": "",
