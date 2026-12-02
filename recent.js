@@ -2,8 +2,199 @@
 // 与 data.js（仅今日新增）分离：data.js 是“今天有什么新的”，recent.js 是“近期攒了啥”。
 
 window.INTEL_RECENT = {
-  "updated": "2026-12-02 01:13",
+  "updated": "2026-12-03 06:35",
   "cards": [
+    {
+      "cat": "tech",
+      "imp": "hi",
+      "rank": 1,
+      "title": "Shader Model 6.10 正式落地",
+      "sum": "DX12 Agility SDK 1.621 将 SM 6.10 带入零售，含线性代数；DirectStorage 1.4 加入 Zstd 压缩。",
+      "ta": "SM 6.10 的线性代数指令与 DirectStorage 1.4 的 Zstd 都直接影响 Shader 与资源加载管线，需核对目标 Radeon 卡与驱动支持。",
+      "src": "AMD GPUOpen · 12-02",
+      "url": "https://gpuopen.com/learn/amd-directx12-agility-sdk-december-2026/"
+    },
+    {
+      "cat": "gfx",
+      "imp": "hi",
+      "rank": 2,
+      "title": "视频模型当生成式渲染器",
+      "sum": "论文系统梳理视频模型作为生成式渲染器的基础、接口与系统设计。",
+      "ta": "若视频模型真能承担渲染职责，会牵动实时管线与材质/光照的表达方式，值得先读其接口与系统章节。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.02428"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "图像提取带材质的四边形网格",
+      "sum": "QUADify 从图像提取规则四边形主导网格并带像素级细节与材质，针对艺术家工作流。",
+      "ta": "直面三角面过多难进美术流程的痛点，四边形+材质输出对植被/道具资产重建有参考价值。",
+      "src": "arXiv · cs.GR · 11-30",
+      "url": "https://arxiv.org/abs/2612.00535v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "3D 资产外观连续编辑滑块",
+      "sum": "SteerSlider 用文本命名属性加单标量滑块，对生成 3D 资产做连续外观编辑。",
+      "ta": "程序化资产生成的可控性方向，可关注其属性解耦方式能否迁移到材质变体批量生成。",
+      "src": "arXiv · cs.GR · 12-01",
+      "url": "https://arxiv.org/abs/2612.01602v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "神经 SDF 稀疏血管重建",
+      "sum": "HTP 用 Hessian Tube 先验在神经 SDF 上重建稀疏标注的细分支血管结构。",
+      "ta": "细长高分支结构的重建先验思路，对植被枝干、藤蔓类细几何的程序化建模有借鉴意义。",
+      "src": "arXiv · cs.GR · 11-30",
+      "url": "https://arxiv.org/abs/2612.00468v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "交互世界模型长程一致性",
+      "sum": "CohereWorld 强化交互式世界模型的空间与长程一致性。",
+      "ta": "世界模型的一致性问题是实时交互场景的硬门槛，可关注其评测与约束手段。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.02452"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "免训练循环视觉几何变换器",
+      "sum": "LoopVGGT 提出免训练的循环式视觉几何 Transformer 方案。",
+      "ta": "免训练即插的几何估计思路，对扫描重建与场景几何预处理流程有潜在价值。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.38227"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "扩散 Transformer 差分激活量化",
+      "sum": "Diff4Diff 为扩散 Transformer 提出差分激活量化方法。",
+      "ta": "量化推理优化，与实时渲染无直接关系，仅作模型部署侧速览。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.36272"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "Hopper 上无 FP4 的 4bit KV 解码",
+      "sum": "在无 FP4 硬件的 Hopper GPU 上实现 4bit KV-Cache 解码加速。",
+      "ta": "纯推理侧优化，与图形管线无关，速览即可。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.30027"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "扩散后训练的价值辅助 RL",
+      "sum": "VaRL 用价值辅助强化学习做扩散模型后训练。",
+      "ta": "训练方法层面，与 TA 日常管线距离较远。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.40610"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "实时开放世界视觉智能体基准",
+      "sum": "LiveCraft 面向实时开放世界中的长程视觉智能体做基准评测。",
+      "ta": "偏智能体评测，非渲染技术，速览。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.40397"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "具身世界模型评测升级",
+      "sum": "WorldOlympiad 2.0 用自进化智能体与连续动作评估具身世界模型。",
+      "ta": "评测框架，与游戏渲染无直接关联。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.41757"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "文本转动作指标不可执行",
+      "sum": "研究指出脚滑、穿地等运动学指标无法预测仿真人形机器人能否执行生成动作。",
+      "ta": "提醒动作质量指标与实际可执行性脱节，做角色动画验证时可留意。",
+      "src": "arXiv · cs.GR · 11-30",
+      "url": "https://arxiv.org/abs/2612.00551v1"
+    },
+    {
+      "cat": "flow",
+      "imp": "mid",
+      "title": "浏览器程序化光照纹理工具",
+      "sum": "SHAPER 是一款免费的浏览器端程序化光照与纹理工具包。",
+      "ta": "零安装的程序化纹理/光照工具，适合快速做材质原型与植被贴图试验。",
+      "src": "80 Level · 12-02",
+      "url": "https://80.lv/articles/free-browser-based-procedural-toolkit-for-lighting-texturing/"
+    },
+    {
+      "cat": "flow",
+      "imp": "mid",
+      "title": "自写涂抹拖影运动模糊系统",
+      "sum": "Theodore Daley 拆解 YMA Painterly 着色器下的风格化高速追车，含自写 smear/streak 运动模糊。",
+      "ta": "自写运动模糊+风格化着色器的组合思路，对做风格化特效与后期拖影有直接参考。",
+      "src": "80 Level · 12-02",
+      "url": "https://80.lv/articles/breakdown-stylized-high-speed-car-chase-with-yma-painterly-shaders/"
+    },
+    {
+      "cat": "flow",
+      "imp": "mid",
+      "title": "游戏级剪刀手爱德华角色",
+      "sum": "Spyridon Boviatsos 用 Depp  likeness 制作游戏级爱德华模型，拆解剪刀刃雕刻与皮革材质。",
+      "ta": "硬表面精细雕刻与写实皮革材质的完整拆解，可作角色材质参考。",
+      "src": "80 Level · 12-02",
+      "url": "https://80.lv/articles/recreating-edward-scissorhands-as-a-game-ready-3d-character/"
+    },
+    {
+      "cat": "flow",
+      "imp": "lo",
+      "title": "可编辑矢量科学配图生成",
+      "sum": "Agent2Figure 通过几何编译生成可编辑矢量的有据可依科学配图。",
+      "ta": "矢量几何编译思路可作图表/UI 生成参考，与游戏管线关联弱。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.02439"
+    },
+    {
+      "cat": "biz",
+      "imp": "mid",
+      "title": "Arkane Lyon 传被 Xbox 出售",
+      "sum": "报道称 Xbox 接近敲定将 Arkane Lyon 出售给神秘买家，交易允许其完成 Marvel's Blade。",
+      "ta": "工作室易主影响项目排期与外包合作，关注 Blade 后续技术走向。",
+      "src": "Game Developer · 12-01",
+      "url": "https://www.gamedeveloper.com/business/report-a-mysterious-buyer-is-set-to-acquire-arkane-lyon-from-xbox"
+    },
+    {
+      "cat": "biz",
+      "imp": "mid",
+      "title": "State of Decay 3 换发行转抢先",
+      "sum": "原 Xbox 第一方的 State of Decay 3 改由 Secret Mode 发行，明年三月抢先体验。",
+      "ta": "发行结构变动，关注其 UE 项目在抢先阶段的性能与内容节奏。",
+      "src": "Game Developer · 12-02",
+      "url": "https://www.gamedeveloper.com/business/state-of-decay-3-links-up-with-star-wars-galactic-racer-publisher-secret-mode"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "GTA6 原声带登顶公告牌",
+      "sum": "GTA VI 原声带成为首个登顶 Billboard 200 的游戏原声专辑。",
+      "ta": "行业里程碑，与 TA 技术工作无关，速览。",
+      "src": "Game Developer · 12-01",
+      "url": "https://www.gamedeveloper.com/audio/grand-theft-auto-vi-the-album-debuts-at-number-one-on-the-billboard-top-200-the-first-video-game-soundtrack-to-ever-do-so"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "上古卷轴OL 关闭官方论坛",
+      "sum": "ZeniMax 旗下 ESO 将关闭官方论坛，此前工作室经历大规模裁员。",
+      "ta": "社区运营变动，速览即可。",
+      "src": "80 Level · 12-02",
+      "url": "https://80.lv/articles/the-elder-scrolls-online-is-closing-its-official-forums/"
+    },
     {
       "cat": "flow",
       "imp": "mid",
@@ -600,15 +791,6 @@ window.INTEL_RECENT = {
       "ta": "与渲染无关的 Web 架构教程，仅作背景速览。",
       "src": "arXiv · cs.GR · 11-24",
       "url": "https://arxiv.org/abs/2611.33256v1"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "部件感知3D生成偏好优化",
-      "sum": "Target-Part Preference Optimization 面向部件感知的三维生成做偏好优化。",
-      "ta": "部件级可控生成对程序化资产拆分有潜在价值，关注其可控粒度。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.30472"
     },
     {
       "cat": "ai",
@@ -1227,25 +1409,6 @@ window.INTEL_RECENT = {
       "url": "https://80.lv/articles/3dcoat-dev-launches-new-tool-to-convert-cad-models-into-polygon-meshes/"
     },
     {
-      "cat": "biz",
-      "imp": "hi",
-      "rank": 2,
-      "title": "GTA6创史上最大首发",
-      "sum": "GTA6首日零售额超37.9亿美元，发售前已售出3250万份。",
-      "ta": "行业量级标杆事件，可作3A项目预算与渲染/资产规模预期的参照。",
-      "src": "Game Developer · 11-20",
-      "url": "https://www.gamedeveloper.com/business/grand-theft-auto-vi-is-officially-the-biggest-video-game-launch-ever"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "原生体素域扩散Transformer",
-      "sum": "Direct3D-V3提出在原生体素域运行的免潜空间扩散Transformer。",
-      "ta": "体素域直接生成对程序化3D资产与体积内容有潜在参考价值。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.26511"
-    },
-    {
       "cat": "ai",
       "imp": "mid",
       "title": "流式世界模型验证转精炼",
@@ -1650,168 +1813,6 @@ window.INTEL_RECENT = {
       "ta": "原文明确面向游戏与AR，数字人资产快速生成路线可关注其效率取舍。",
       "src": "arXiv · cs.GR · 11-17",
       "url": "https://arxiv.org/abs/2611.22207v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "学习局部帧分割高精扫描小部件",
-      "sum": "FrameSeg3D用学习到的局部坐标系分割高分辨率3D扫描上的指甲、牙齿等微小部件。",
-      "ta": "小部件分割对扫描资产拆分有潜在用处，速览其局部帧构造即可。",
-      "src": "arXiv · cs.GR · 11-17",
-      "url": "https://arxiv.org/abs/2611.22124v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "人像布光的环境感知灯位推荐",
-      "sum": "研究提出拍摄前环境感知的灯位放置方法，回答灯该放哪才能最好地照亮人脸。",
-      "ta": "与实时渲染关联弱，仅对做虚拟拍摄/打光参考的人有边缘价值。",
-      "src": "arXiv · cs.GR · 11-16",
-      "url": "https://arxiv.org/abs/2611.22005v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "面部资产贴图4K扩散超分",
-      "sum": "针对面部UV的域调优扩散超分，把1K反照率与置换图提升到4K影视级。",
-      "ta": "面部资产贴图放大是TA常见需求，其域特定统计处理比通用照片超分更对症。",
-      "src": "arXiv · cs.GR · 11-16",
-      "url": "https://arxiv.org/abs/2611.21890v1"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "混合分辨率视频生成",
-      "sum": "MPEG-Diffusion提出混合分辨率的视频生成方法。",
-      "ta": "与实时渲染无直接关联，仅作生成侧技术动向速览。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.12069"
-    },
-    {
-      "cat": "flow",
-      "imp": "mid",
-      "title": "拿破仑燧发枪游戏级资产复刻",
-      "sum": "作者讲述19世纪武器从blockout定比例、烘焙保留雕花到克制做旧的全流程。",
-      "ta": "烘焙保雕花与克制磨损的判断，是硬表面道具贴图分层的实用参考。",
-      "src": "80 Level · 11-18",
-      "url": "https://80.lv/articles/recreating-napoleon-s-flintlock-pistols-as-game-ready-3d-assets/"
-    },
-    {
-      "cat": "tech",
-      "imp": "mid",
-      "title": "BeamNG软体物理移植PS5",
-      "sum": "BeamNG团队讲述在PS5上保持软体物理不变，同时优化内存性能并重做UI与手柄操作。",
-      "ta": "主机移植中保物理不变、只压内存与性能的取舍，对做主机性能预算的人有参考。",
-      "src": "80 Level · 11-17",
-      "url": "https://80.lv/articles/how-beamng-drive-brought-its-soft-body-physics-to-ps5/"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "欧洲游戏工会发AI使用宣言",
-      "sum": "爱尔兰、西班牙、米兰工会成员联合发布宣言，警示生成式AI的无约束使用。",
-      "ta": "行业侧AI治理动向，速览即可，与具体技术管线无直接关系。",
-      "src": "Game Developer · 11-17",
-      "url": "https://www.gamedeveloper.com/production/europe-s-game-worker-unions-publish-a-manifesto-warning-against-unchecked-ai-usage"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "Take-Two在GTA6前夕裁Firaxis",
-      "sum": "Take-Two在GTA6发售前夕对姊妹工作室Firaxis进行裁员。",
-      "ta": "纯行业人事动态，速览即可。",
-      "src": "Game Developer · 11-17",
-      "url": "https://www.gamedeveloper.com/business/take-two-lays-off-firaxis-employees-on-eve-of-grand-theft-auto-vi-launch"
-    },
-    {
-      "cat": "tech",
-      "imp": "mid",
-      "title": "AMD FSR UE插件升级4.1.2",
-      "sum": "AMD更新UE插件，加入FSR Upscaling 4.1.2，改进帧生成与Anti-Lag 2。",
-      "ta": "关注UE项目里FSR升采样版本替换后的画质与延迟表现，尤其RX6000与Ryzen平台。",
-      "src": "AMD GPUOpen · 11-16",
-      "url": "https://gpuopen.com/learn/amd-fsr-ue-plugin-412/"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "真实偏振环境贴图数据集发布",
-      "sum": "新数据集提供含偏振信息的真实环境贴图，突破传统仅RGB辐照度的限制。",
-      "ta": "若未来引擎IBL支持偏振光照，这类数据是研究材质与光照真实感的前置素材。",
-      "src": "arXiv · cs.GR · 11-16",
-      "url": "https://arxiv.org/abs/2611.21334v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "神经表示实测BTF材质",
-      "sum": "提出每材质一码的神经表示，压缩实测BTF并支持生成，保留视差与自阴影。",
-      "ta": "对复杂布料/织物材质库压缩与程序化生成有参考价值，可关注其神经编码思路。",
-      "src": "arXiv · cs.GR · 11-16",
-      "url": "https://arxiv.org/abs/2611.20948v1"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "智能体重网格减面修复",
-      "sum": "RemeshingAgent迭代修复生成建筑网格，可激进减面至原面数0.5-1%。",
-      "ta": "程序化生成资产的LOD与减面管线可参考其拓扑修复式迭代代理思路。",
-      "src": "arXiv · cs.GR · 11-16",
-      "url": "https://arxiv.org/abs/2611.20533v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "无人机RGB重建田间玉米",
-      "sum": "用消费级无人机RGB视频经SfM与多视图立体重建田间玉米三维结构。",
-      "ta": "植被方向可留意其细薄遮挡结构的重建难点与流程，非实时渲染直接相关。",
-      "src": "arXiv · cs.GR · 11-16",
-      "url": "https://arxiv.org/abs/2611.20502v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "三维有限域互锁平铺",
-      "sum": "研究3D有限域的K面体平铺，要求原胞数量少且可实际拼接。",
-      "ta": "程序化生成中的模块化拼接与平铺算法可借鉴其互锁约束思路。",
-      "src": "arXiv · cs.GR · 11-16",
-      "url": "https://arxiv.org/abs/2611.20401v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "高斯泼溅推断内部温度场",
-      "sum": "结合可见光与热成像多视图，用高斯泼溅求解稳态热传导推断内部温度。",
-      "ta": "与实时渲染关联较弱，但高斯表示承载物理场的思路值得速览。",
-      "src": "arXiv · cs.GR · 11-15",
-      "url": "https://arxiv.org/abs/2611.20283v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "复杂线条集和谐可视化",
-      "sum": "针对科学可视化中复杂线条集，提出线条质量受控的和谐绘制方法。",
-      "ta": "偏可视化美学，与游戏渲染管线关系不大，速览即可。",
-      "src": "arXiv · cs.GR · 11-15",
-      "url": "https://arxiv.org/abs/2611.20190v1"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "阻抗作为动作空间的运动模仿",
-      "sum": "以学习到的阻抗作为动作空间，实现力准确的物理运动模仿。",
-      "ta": "偏角色物理动画研究，与植被/特效管线无直接关系，速览。",
-      "src": "arXiv · cs.GR · 11-14",
-      "url": "https://arxiv.org/abs/2611.19153v1"
-    },
-    {
-      "cat": "biz",
-      "imp": "mid",
-      "title": "逃离塔科夫终局地图制作揭秘",
-      "sum": "Battlestate谈新地图低光照环境搭建与角色动画制作的挑战。",
-      "ta": "低光照场景布光与动画流程的一手经验，值得看其技术取舍。",
-      "src": "80 Level · 11-16",
-      "url": "https://80.lv/articles/full-circle-building-terminal-escape-from-tarkov-s-final-location/"
     }
   ]
 };

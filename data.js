@@ -3,9 +3,9 @@
 // 排序：渲染引擎按 imp(hi>mid>lo) + rank + 日期 自动排，cards 顺序无所谓。
 
 window.INTEL_DATA = {
-  "date": "2026年12月2日 · 周三",
+  "date": "2026年12月3日 · 周四",
   "tagline": "为留存而读，不为刷新而读",
-  "todayHtml": "今天值得停下精读的有：<em>Epic 11月免费学习内容上线</em> / <em>FlowSplat 用归一化流分配高斯</em> / <em>DiffNeuSim 可微神经肌肉仿真器</em>。其余按重要性自动排序，红色优先。",
+  "todayHtml": "今天值得停下精读的有：<em>Shader Model 6.10 正式落地</em> / <em>视频模型当生成式渲染器</em>。其余按重要性自动排序，红色优先。",
   "channels": [
     {
       "key": "x",
@@ -127,256 +127,195 @@ window.INTEL_DATA = {
       "url": "https://x.com/arena/status/2065112147093545333"
     },
     {
-      "cat": "flow",
-      "imp": "mid",
-      "title": "Epic 11月免费学习内容上线",
-      "sum": "涵盖AI工作流、风格化MetaHuman、跑酷玩法与MegaLights等UE教程。",
-      "ta": "MegaLights与风格化MetaHuman教程值得一看，可直接对照自家光照与角色管线。",
-      "src": "Unreal Engine · 11-30",
-      "url": "https://www.unrealengine.com/learning/november-epic-learning-content-ai-workflows-stylized-metahumans-mover-and-more"
+      "cat": "tech",
+      "imp": "hi",
+      "rank": 1,
+      "title": "Shader Model 6.10 正式落地",
+      "sum": "DX12 Agility SDK 1.621 将 SM 6.10 带入零售，含线性代数；DirectStorage 1.4 加入 Zstd 压缩。",
+      "ta": "SM 6.10 的线性代数指令与 DirectStorage 1.4 的 Zstd 都直接影响 Shader 与资源加载管线，需核对目标 Radeon 卡与驱动支持。",
+      "src": "AMD GPUOpen · 12-02",
+      "url": "https://gpuopen.com/learn/amd-directx12-agility-sdk-december-2026/"
+    },
+    {
+      "cat": "gfx",
+      "imp": "hi",
+      "rank": 2,
+      "title": "视频模型当生成式渲染器",
+      "sum": "论文系统梳理视频模型作为生成式渲染器的基础、接口与系统设计。",
+      "ta": "若视频模型真能承担渲染职责，会牵动实时管线与材质/光照的表达方式，值得先读其接口与系统章节。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.02428"
     },
     {
       "cat": "gfx",
       "imp": "mid",
-      "title": "FlowSplat 用归一化流分配高斯",
-      "sum": "用归一化流做全局高斯分配，改善稀疏视角重建质量。",
-      "ta": "稀疏视角重建的全局基元分配思路，可参考其初始化策略用于植被/场景扫描资产。",
+      "title": "图像提取带材质的四边形网格",
+      "sum": "QUADify 从图像提取规则四边形主导网格并带像素级细节与材质，针对艺术家工作流。",
+      "ta": "直面三角面过多难进美术流程的痛点，四边形+材质输出对植被/道具资产重建有参考价值。",
       "src": "arXiv · cs.GR · 11-30",
-      "url": "https://arxiv.org/abs/2611.41893v1"
+      "url": "https://arxiv.org/abs/2612.00535v1"
     },
     {
       "cat": "gfx",
-      "imp": "lo",
-      "title": "DiffNeuSim 可微神经肌肉仿真器",
-      "sum": "GPU加速可微全身肌肉骨骼动力学仿真，含356块肌肉。",
-      "ta": "与游戏实时管线距离较远，仅作生物力学仿真动向速览。",
+      "imp": "mid",
+      "title": "3D 资产外观连续编辑滑块",
+      "sum": "SteerSlider 用文本命名属性加单标量滑块，对生成 3D 资产做连续外观编辑。",
+      "ta": "程序化资产生成的可控性方向，可关注其属性解耦方式能否迁移到材质变体批量生成。",
+      "src": "arXiv · cs.GR · 12-01",
+      "url": "https://arxiv.org/abs/2612.01602v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "神经 SDF 稀疏血管重建",
+      "sum": "HTP 用 Hessian Tube 先验在神经 SDF 上重建稀疏标注的细分支血管结构。",
+      "ta": "细长高分支结构的重建先验思路，对植被枝干、藤蔓类细几何的程序化建模有借鉴意义。",
       "src": "arXiv · cs.GR · 11-30",
-      "url": "https://arxiv.org/abs/2611.41579v1"
+      "url": "https://arxiv.org/abs/2612.00468v1"
     },
     {
       "cat": "gfx",
       "imp": "mid",
-      "title": "有理调和纹理表达高频外观",
-      "sum": "用热核纹理的有理形式提升逐核表达力，还原高频表面外观。",
-      "ta": "高频表面外观的纹理表示新思路，对材质细节压缩与还原有潜在参考价值。",
+      "title": "交互世界模型长程一致性",
+      "sum": "CohereWorld 强化交互式世界模型的空间与长程一致性。",
+      "ta": "世界模型的一致性问题是实时交互场景的硬门槛，可关注其评测与约束手段。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.02452"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "免训练循环视觉几何变换器",
+      "sum": "LoopVGGT 提出免训练的循环式视觉几何 Transformer 方案。",
+      "ta": "免训练即插的几何估计思路，对扫描重建与场景几何预处理流程有潜在价值。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.38227"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "扩散 Transformer 差分激活量化",
+      "sum": "Diff4Diff 为扩散 Transformer 提出差分激活量化方法。",
+      "ta": "量化推理优化，与实时渲染无直接关系，仅作模型部署侧速览。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.36272"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "Hopper 上无 FP4 的 4bit KV 解码",
+      "sum": "在无 FP4 硬件的 Hopper GPU 上实现 4bit KV-Cache 解码加速。",
+      "ta": "纯推理侧优化，与图形管线无关，速览即可。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.30027"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "扩散后训练的价值辅助 RL",
+      "sum": "VaRL 用价值辅助强化学习做扩散模型后训练。",
+      "ta": "训练方法层面，与 TA 日常管线距离较远。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.40610"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "实时开放世界视觉智能体基准",
+      "sum": "LiveCraft 面向实时开放世界中的长程视觉智能体做基准评测。",
+      "ta": "偏智能体评测，非渲染技术，速览。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.40397"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "具身世界模型评测升级",
+      "sum": "WorldOlympiad 2.0 用自进化智能体与连续动作评估具身世界模型。",
+      "ta": "评测框架，与游戏渲染无直接关联。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.41757"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "文本转动作指标不可执行",
+      "sum": "研究指出脚滑、穿地等运动学指标无法预测仿真人形机器人能否执行生成动作。",
+      "ta": "提醒动作质量指标与实际可执行性脱节，做角色动画验证时可留意。",
       "src": "arXiv · cs.GR · 11-30",
-      "url": "https://arxiv.org/abs/2611.40905v1"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "Proteus 可扩展穿衣人体数据引擎",
-      "sum": "面向模板对齐穿衣人体几何的可扩展数据引擎，资产可直接驱动动画。",
-      "ta": "模板对齐+骨骼绑定的统一表示，对角色资产生成与批量绑定流程有参考意义。",
-      "src": "arXiv · cs.GR · 11-30",
-      "url": "https://arxiv.org/abs/2611.40830v1"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "VMEdit 零样本视频动作编辑",
-      "sum": "通过代理到真实的迁移，实现语言指令引导的视频人体动作编辑。",
-      "ta": "动作编辑思路可关注，但与实时引擎工作流暂无直接接口。",
-      "src": "arXiv · cs.GR · 11-30",
-      "url": "https://arxiv.org/abs/2611.40463v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "高斯光线追踪支持广角重建",
-      "sum": "提出面向广角镜头的高斯光线追踪方法，弥补光栅化在广角下的不足。",
-      "ta": "广角/鱼眼相机下的3DGS重建，对扫描类资产与全景采集有实用价值。",
-      "src": "arXiv · cs.GR · 11-30",
-      "url": "https://arxiv.org/abs/2611.40342v1"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "Holosoma 人形全身动作追踪开源",
-      "sum": "面向Unitree G1的开源可复现全身动作追踪器。",
-      "ta": "机器人动捕方向，与游戏动画管线关联有限，速览即可。",
-      "src": "arXiv · cs.GR · 11-30",
-      "url": "https://arxiv.org/abs/2611.40248v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "Warp-2DGS 可学习扭曲核",
-      "sum": "为2D高斯泼溅引入可学习扭曲核，缓解边缘与细节过平滑。",
-      "ta": "2DGS高频几何细节恢复的改进，对扫描植被/硬表面重建质量有参考。",
-      "src": "arXiv · cs.GR · 11-29",
-      "url": "https://arxiv.org/abs/2611.40152v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "批量增量势接触加速机器人",
-      "sum": "共享结构而非决策的批量IPC，加速可变形操作轨迹求解。",
-      "ta": "物理接触求解加速，与游戏布料/柔体有间接关联，速览。",
-      "src": "arXiv · cs.GR · 11-29",
-      "url": "https://arxiv.org/abs/2611.39802v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "JADE 可编辑次表面散射",
-      "sum": "在Radiant Foam上重建可编辑散射介质，实现半透明外观编辑。",
-      "ta": "可编辑SSS对皮肤/植被叶片等半透明材质离线到实时迁移有启发。",
-      "src": "arXiv · cs.GR · 11-29",
-      "url": "https://arxiv.org/abs/2611.39801v1"
-    },
-    {
-      "cat": "flow",
-      "imp": "lo",
-      "title": "Scribe3D 从VR草图直出3D",
-      "sum": "免训练将VR草图坐标直接转为可编辑3D部件程序，不经2D中转。",
-      "ta": "程序化建模的交互式输入路径，对关卡/道具快速原型有潜在价值。",
-      "src": "arXiv · cs.GR · 11-29",
-      "url": "https://arxiv.org/abs/2611.39576v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "Hodge分解引导整数锥优化",
-      "sum": "用Hodge分解分离平滑扇与纯旋涡，改进曲面参数化整数锥选择。",
-      "ta": "参数化/UV展开的几何处理底层方法，偏学术，速览。",
-      "src": "arXiv · cs.GR · 11-29",
-      "url": "https://arxiv.org/abs/2611.39518v1"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "AAAWorld 单提示生成3A有多远",
-      "sum": "评测单条提示词生成3A级游戏世界的当前能力边界。",
-      "ta": "直接对标3A内容生成，值得看其评测维度与失败案例。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.38800"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "Eidetic Code World Model",
-      "sum": "提出一种代码世界模型论文，摘要信息有限。",
-      "ta": "信息不足，仅记录标题，速览。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.28878"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "Mundo 可定制世界模型",
-      "sum": "面向可定制化的世界模型研究。",
-      "ta": "世界模型方向，与程序化世界生成有潜在关联，值得关注。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.37932"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "GuaVAE 引导对齐VAE训练",
-      "sum": "面向潜扩散的端到端引导对齐VAE训练方法。",
-      "ta": "生成模型底层训练技巧，与TA日常无直接接口，速览。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.41506"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "ZETA 面向3A游戏的实时AGI",
-      "sum": "提出面向前沿3A游戏的零号具身任务智能体。",
-      "ta": "标题直指3A游戏内智能体，值得看其任务框架与引擎集成方式。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.36517"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "ThinkerBell 先理解再生成",
-      "sum": "面向轨迹条件视频动作编辑的先理解后生成框架。",
-      "ta": "视频动作编辑，与实时动画管线关联弱，速览。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.40295"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "PAN 2 概念与感知联合建模",
-      "sum": "联合概念与感知建模以支持世界模拟与推演推理。",
-      "ta": "世界模拟推理方向，偏研究，速览。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.38268"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "Ref-Renderer 超越几何代理",
-      "sum": "用外观感知的视频世界替代几何代理进行渲染。",
-      "ta": "外观感知渲染与世界模型结合，对实时渲染替代方案有探索价值。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.41277"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "IrisMix 分层扩散妆容迁移",
-      "sum": "基于分层扩散的可组合妆容迁移与编辑。",
-      "ta": "角色面部贴图/妆容方向，关联有限，速览。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.35956"
+      "url": "https://arxiv.org/abs/2612.00551v1"
     },
     {
       "cat": "flow",
       "imp": "mid",
-      "title": "对抗式程序化建模学建筑室内",
-      "sum": "用对抗式方法学习生成建筑室内布局的程序。",
-      "ta": "程序化生成室内布局，对关卡/场景PCG工具有直接参考价值。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.40922"
+      "title": "浏览器程序化光照纹理工具",
+      "sum": "SHAPER 是一款免费的浏览器端程序化光照与纹理工具包。",
+      "ta": "零安装的程序化纹理/光照工具，适合快速做材质原型与植被贴图试验。",
+      "src": "80 Level · 12-02",
+      "url": "https://80.lv/articles/free-browser-based-procedural-toolkit-for-lighting-texturing/"
     },
     {
-      "cat": "ai",
+      "cat": "flow",
+      "imp": "mid",
+      "title": "自写涂抹拖影运动模糊系统",
+      "sum": "Theodore Daley 拆解 YMA Painterly 着色器下的风格化高速追车，含自写 smear/streak 运动模糊。",
+      "ta": "自写运动模糊+风格化着色器的组合思路，对做风格化特效与后期拖影有直接参考。",
+      "src": "80 Level · 12-02",
+      "url": "https://80.lv/articles/breakdown-stylized-high-speed-car-chase-with-yma-painterly-shaders/"
+    },
+    {
+      "cat": "flow",
+      "imp": "mid",
+      "title": "游戏级剪刀手爱德华角色",
+      "sum": "Spyridon Boviatsos 用 Depp  likeness 制作游戏级爱德华模型，拆解剪刀刃雕刻与皮革材质。",
+      "ta": "硬表面精细雕刻与写实皮革材质的完整拆解，可作角色材质参考。",
+      "src": "80 Level · 12-02",
+      "url": "https://80.lv/articles/recreating-edward-scissorhands-as-a-game-ready-3d-character/"
+    },
+    {
+      "cat": "flow",
       "imp": "lo",
-      "title": "SE-JEPA 自演化潜世界模型",
-      "sum": "提出自演化的潜空间世界模型。",
-      "ta": "世界模型研究动向，速览。",
+      "title": "可编辑矢量科学配图生成",
+      "sum": "Agent2Figure 通过几何编译生成可编辑矢量的有据可依科学配图。",
+      "ta": "矢量几何编译思路可作图表/UI 生成参考，与游戏管线关联弱。",
       "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.39434"
-    },
-    {
-      "cat": "flow",
-      "imp": "mid",
-      "title": "Blender 新增节点式多物理仿真",
-      "sum": "Flo-Dynamics框架支持火水烟、布料与刚体的GPU节点式仿真。",
-      "ta": "节点式多物理仿真，可作植被/流体特效的离线预演与资产制作参考。",
-      "src": "80 Level · 12-01",
-      "url": "https://80.lv/articles/blender-gets-new-node-based-multiphysics-simulation-framework/"
-    },
-    {
-      "cat": "flow",
-      "imp": "mid",
-      "title": "Unity URP 全息效果Shader教程",
-      "sum": "用Shader Graph在URP中制作两种程序化全息效果。",
-      "ta": "程序化实时特效的可定制做法，跨引擎思路可迁移到Niagara/材质。",
-      "src": "80 Level · 12-01",
-      "url": "https://80.lv/articles/how-to-create-hologram-effects-in-unity-urp-with-shader-graph/"
+      "url": "https://huggingface.co/papers/2612.02439"
     },
     {
       "cat": "biz",
       "imp": "mid",
-      "title": "Valve取消明年2月Steam新品节",
-      "sum": "因AI生成游戏涌入导致提交积压，Valve取消2月Next Fest并承诺改进。",
-      "ta": "平台审核与AI内容洪流的行业信号，影响独立发行节奏。",
+      "title": "Arkane Lyon 传被 Xbox 出售",
+      "sum": "报道称 Xbox 接近敲定将 Arkane Lyon 出售给神秘买家，交易允许其完成 Marvel's Blade。",
+      "ta": "工作室易主影响项目排期与外包合作，关注 Blade 后续技术走向。",
       "src": "Game Developer · 12-01",
-      "url": "https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements"
+      "url": "https://www.gamedeveloper.com/business/report-a-mysterious-buyer-is-set-to-acquire-arkane-lyon-from-xbox"
+    },
+    {
+      "cat": "biz",
+      "imp": "mid",
+      "title": "State of Decay 3 换发行转抢先",
+      "sum": "原 Xbox 第一方的 State of Decay 3 改由 Secret Mode 发行，明年三月抢先体验。",
+      "ta": "发行结构变动，关注其 UE 项目在抢先阶段的性能与内容节奏。",
+      "src": "Game Developer · 12-02",
+      "url": "https://www.gamedeveloper.com/business/state-of-decay-3-links-up-with-star-wars-galactic-racer-publisher-secret-mode"
     },
     {
       "cat": "biz",
       "imp": "lo",
-      "title": "腾讯旗下Yager申请破产",
-      "sum": "德国工作室Yager在多年波折项目后向当局申请破产。",
-      "ta": "行业动态，与本職工作无直接关联，速览。",
-      "src": "Game Developer · 11-30",
-      "url": "https://www.gamedeveloper.com/business/german-studio-yager-files-for-bankruptcy-after-a-quarter-century"
+      "title": "GTA6 原声带登顶公告牌",
+      "sum": "GTA VI 原声带成为首个登顶 Billboard 200 的游戏原声专辑。",
+      "ta": "行业里程碑，与 TA 技术工作无关，速览。",
+      "src": "Game Developer · 12-01",
+      "url": "https://www.gamedeveloper.com/audio/grand-theft-auto-vi-the-album-debuts-at-number-one-on-the-billboard-top-200-the-first-video-game-soundtrack-to-ever-do-so"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "上古卷轴OL 关闭官方论坛",
+      "sum": "ZeniMax 旗下 ESO 将关闭官方论坛，此前工作室经历大规模裁员。",
+      "ta": "社区运营变动，速览即可。",
+      "src": "80 Level · 12-02",
+      "url": "https://80.lv/articles/the-elder-scrolls-online-is-closing-its-official-forums/"
     }
   ],
   "flashbackTitle": "",
@@ -384,7 +323,6 @@ window.INTEL_DATA = {
     "ok": [
       "Unreal Engine",
       "NVIDIA",
-      "Blender 开发博客",
       "PlayStation Blog",
       "AMD GPUOpen",
       "arXiv · cs.GR",
@@ -394,7 +332,7 @@ window.INTEL_DATA = {
       "Tech-Artists",
       "X（沿用上次本机抓取）"
     ],
-    "missed": ""
+    "missed": "未覆盖：Blender 开发博客。"
   },
   "xStale": false
 };
