@@ -2,8 +2,243 @@
 // 与 data.js（仅今日新增）分离：data.js 是“今天有什么新的”，recent.js 是“近期攒了啥”。
 
 window.INTEL_RECENT = {
-  "updated": "2026-12-03 06:35",
+  "updated": "2026-12-04 09:54",
   "cards": [
+    {
+      "cat": "tech",
+      "imp": "hi",
+      "rank": 1,
+      "title": "UEFN 打通 UE 技能与 UE6",
+      "sum": "UEFN 更新让 UE 开发者用现有工具触达 Fortnite 海量玩家，并为 UE6 铺路。",
+      "ta": "关注 UEFN 与 UE6 的衔接方式，判断团队工具链是否需要提前适配。",
+      "src": "Unreal Engine · 12-03",
+      "url": "https://www.unrealengine.com/news/uefn-for-unreal-engine-developers-your-ue-skills-a-whole-new-audience"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "CUDA Tile 混合 SIMT 内核",
+      "sum": "CUDA Tile 允许在同一内核中按 tile 编程并调用 SIMT 库函数。",
+      "ta": "若自研 GPU 程序化/流体求解器，这种 tile 抽象可简化内核编写。",
+      "src": "NVIDIA · 12-03",
+      "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "无 GPU 验证 AI 工厂栈",
+      "sum": "用 Mokka 在无 GPU 硬件时测试 GPU 栈，再上 DSX Air 仿真平台运行。",
+      "ta": "与游戏实时渲染无关，仅作基础设施速览。",
+      "src": "NVIDIA · 12-03",
+      "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "Alpamayo 推理式机器人导航",
+      "sum": "NVIDIA 用推理模型依据任务意图引导机器人移动。",
+      "ta": "机器人导航方向，与 TA 本职关联弱，速览即可。",
+      "src": "NVIDIA · 12-03",
+      "url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "交互 3D 资产需行为保证",
+      "sum": "SimSure 指出视觉逼真的 3D 资产在模拟交互中可能倾倒或自开门。",
+      "ta": "程序化生成的资产若用于交互，需关注物理合理性而非只看渲染效果。",
+      "src": "arXiv · cs.GR · 12-02",
+      "url": "https://arxiv.org/abs/2612.04156v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "v-Means 可解释聚类",
+      "sum": "提出可见且可解释的聚类算法，缓解 k-means 选 k 的困难。",
+      "ta": "通用聚类方法，与图形管线关联有限。",
+      "src": "arXiv · cs.GR · 12-02",
+      "url": "https://arxiv.org/abs/2612.02951v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "无人机重建田间植物表型",
+      "sum": "对比神经 3D 重建的几何质量而非渲染质量，用于田间植物性状测量。",
+      "ta": "植被方向可参考其以几何质量评估重建的思路。",
+      "src": "arXiv · cs.GR · 12-01",
+      "url": "https://arxiv.org/abs/2612.02831v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "HoliLight 统一光照理解与重打光",
+      "sum": "将光照理解、环境贴图估计与图像重打光整合为一个框架。",
+      "ta": "环境光照估计与重打光对材质/HDRI 工作流有参考价值。",
+      "src": "arXiv · cs.GR · 12-01",
+      "url": "https://arxiv.org/abs/2612.02776v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "VISTA-CAD 文本生成参数化 CAD",
+      "sum": "用视觉信息约束文本到参数化 CAD 生成，并做确定性验证减少几何错误。",
+      "ta": "偏 CAD 生成，与游戏资产管线关联间接。",
+      "src": "arXiv · cs.GR · 12-01",
+      "url": "https://arxiv.org/abs/2612.02631v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "DiffusionPOND 少步扩散在线 RL",
+      "sum": "面向少步扩散模型的可扩展在线强化学习方法。",
+      "ta": "通用扩散训练方法，未涉及游戏或实时渲染。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.03900"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "MLLM 提升 4D 运动理解",
+      "sum": "用问题对齐的相对轨迹改进多模态大模型的 4D 理解。",
+      "ta": "偏多模态理解，与 TA 工作流关联弱。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.04349"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "3AGameFactory 评测 LLM 做游戏",
+      "sum": "提出评估 LLM 真实游戏开发能力的基准 GameBench。",
+      "ta": "可了解 LLM 在游戏开发任务上的能力边界。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.01413"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "fwDiT 跨步特征前传加速",
+      "sum": "通过跨步特征前传增强扩散 Transformer。",
+      "ta": "扩散模型加速方向，未提实时渲染应用。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.02632"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "Synchro 视频世界模型",
+      "sum": "以视角-时间自回归学习统一视频世界模型。",
+      "ta": "世界模型方向，与引擎实时管线暂无直接关联。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.04228"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "Game408 长线叙事推理基准",
+      "sum": "评估在长时程叙事游戏世界中从线索推理到行动的能力。",
+      "ta": "偏游戏 AI 推理评测，与 TA 关联弱。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.35460"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "GameSWE 实时游戏运行时评测",
+      "sum": "在真实游戏运行时中评估编码智能体。",
+      "ta": "关注智能体与游戏运行时交互的评测方式即可。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.39516"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "STLoD-GS 时空 LOD 4D 高斯",
+      "sum": "按需测试时致密化的时空 LOD 4D 高斯泼溅方法。",
+      "ta": "LOD 与 4D 高斯结合，对动态场景表示与性能有参考意义。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.03230"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "AgentAssemble 自改进装配 3D 资产",
+      "sum": "用自改进智能体完成铰接式 3D 资产的装配。",
+      "ta": "程序化资产装配方向，可留意其对铰接结构的处理。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.40798"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "UnboundRun 实时无限跑酷世界",
+      "sum": "用 3D 可见性引导记忆生成实时无限跑酷世界。",
+      "ta": "实时程序化世界生成，与植被/场景程序化思路相关。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.02942"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "Crashtral 整车碰撞仿真基础模型",
+      "sum": "面向整车碰撞仿真的基础模型。",
+      "ta": "工业仿真方向，与游戏实时渲染无关。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.04257"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "免训练扩散 Transformer 结构化剪枝",
+      "sum": "无需训练即可对扩散 Transformer 做结构化剪枝。",
+      "ta": "模型压缩方向，未提实时渲染落地。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.40797"
+    },
+    {
+      "cat": "tech",
+      "imp": "mid",
+      "title": "育碧用 Snowdrop 重制雷曼 3D",
+      "sum": "Rayman Legends Retold 在 Snowdrop 中重建 2D 平台跳跃，Maya 绑定并手工制作 7000+ 动画片段。",
+      "ta": "可看其绑定与海量手工动画在引擎内的组织方式。",
+      "src": "80 Level · 12-04",
+      "url": "https://80.lv/articles/how-ubisoft-rebuilt-rayman-legends-in-3d-with-over-7-000-handcrafted-animations/"
+    },
+    {
+      "cat": "biz",
+      "imp": "mid",
+      "title": "Steam 八成新作难过 10 人",
+      "sum": "研究称超 80% Steam 新作同时在线未破 10 人，生成式 AI 与市场饱和加剧曝光难题。",
+      "ta": "行业环境信息，了解独立发行难度即可。",
+      "src": "80 Level · 12-03",
+      "url": "https://80.lv/articles/steam-discoverability-crisis-over-80-of-new-releases-never-pass-10-concurrent-players/"
+    },
+    {
+      "cat": "flow",
+      "imp": "mid",
+      "title": "HydroFX 2.0 GPU 水体求解进 Houdini",
+      "sum": "GPU 驱动的水体求解器 HydroFX 2.0 登陆 Houdini。",
+      "ta": "流体特效方向可关注其 GPU 求解性能与 Houdini 集成方式。",
+      "src": "80 Level · 12-03",
+      "url": "https://80.lv/articles/this-gpu-powered-water-solver-comes-to-houdini/"
+    },
+    {
+      "cat": "flow",
+      "imp": "lo",
+      "title": "Octoputs 模块化拖拽移动工具",
+      "sum": "Unity 拖拽交互工具，提供 40+ 可调修饰器构建移动系统。",
+      "ta": "偏玩法原型工具，与 TA 管线关联有限。",
+      "src": "80 Level · 12-03",
+      "url": "https://80.lv/articles/octoputs-modular-movement-drag-and-drop-toolkit-for-unity/"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "Google 推 AI 游戏工具 Pillowfort",
+      "sum": "Google 实验性工具 Pillowfort 号称数分钟内塑造可玩 2D 或 3D 游戏。",
+      "ta": "AI 生成游戏原型方向，可速览其能力边界。",
+      "src": "Game Developer · 12-03",
+      "url": "https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort"
+    },
     {
       "cat": "tech",
       "imp": "hi",
@@ -36,15 +271,6 @@ window.INTEL_RECENT = {
     {
       "cat": "gfx",
       "imp": "mid",
-      "title": "3D 资产外观连续编辑滑块",
-      "sum": "SteerSlider 用文本命名属性加单标量滑块，对生成 3D 资产做连续外观编辑。",
-      "ta": "程序化资产生成的可控性方向，可关注其属性解耦方式能否迁移到材质变体批量生成。",
-      "src": "arXiv · cs.GR · 12-01",
-      "url": "https://arxiv.org/abs/2612.01602v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
       "title": "神经 SDF 稀疏血管重建",
       "sum": "HTP 用 Hessian Tube 先验在神经 SDF 上重建稀疏标注的细分支血管结构。",
       "ta": "细长高分支结构的重建先验思路，对植被枝干、藤蔓类细几何的程序化建模有借鉴意义。",
@@ -68,15 +294,6 @@ window.INTEL_RECENT = {
       "ta": "免训练即插的几何估计思路，对扫描重建与场景几何预处理流程有潜在价值。",
       "src": "HuggingFace",
       "url": "https://huggingface.co/papers/2611.38227"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "扩散 Transformer 差分激活量化",
-      "sum": "Diff4Diff 为扩散 Transformer 提出差分激活量化方法。",
-      "ta": "量化推理优化，与实时渲染无直接关系，仅作模型部署侧速览。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.36272"
     },
     {
       "cat": "gfx",
@@ -1119,16 +1336,6 @@ window.INTEL_RECENT = {
       "url": "https://80.lv/articles/how-to-model-texture-ps1-style-character-in-blender/"
     },
     {
-      "cat": "biz",
-      "imp": "hi",
-      "rank": 1,
-      "title": "UE6 弃用蓝图与 Actor 框架",
-      "sum": "Epic 不再计划在 UE6 初期保留蓝图与 Actor Gameplay Framework，转向 AI 驱动工具。",
-      "ta": "直接影响 TA 工具链与团队工作流设计，需提前评估程序化/工具脚本的迁移路径。",
-      "src": "Game Developer · 11-23",
-      "url": "https://www.gamedeveloper.com/programming/unreal-engine-6-to-remove-blueprints-and-actor-gameplay-framework-from-the-beginning"
-    },
-    {
       "cat": "gfx",
       "imp": "hi",
       "rank": 2,
@@ -1606,213 +1813,6 @@ window.INTEL_RECENT = {
       "ta": "海量动画资产的生产管线与批量管理方式，对大规模程序化资产生成有参考价值。",
       "src": "80 Level · 11-18",
       "url": "https://80.lv/articles/rockstar-created-about-600-000-animations-for-npcs-in-gta-6/"
-    },
-    {
-      "cat": "biz",
-      "imp": "mid",
-      "title": "智能 NPC 数量致 GTA6 延期",
-      "sum": "彭博社披露，海量智能 NPC 是 GTA6 延期的原因之一。",
-      "ta": "了解大规模 AI 驱动 NPC 的性能与内容成本，可作为世界密度设计的参照。",
-      "src": "80 Level · 11-18",
-      "url": "https://80.lv/articles/enormous-number-of-smart-npcs-was-one-of-reasons-for-gta-6-delay/"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "PSN 在 GTA6 发售前宕机",
-      "sum": "PlayStation Network 在 GTA6 发售前数小时发生故障，部分玩家无法访问游戏与在线功能。",
-      "ta": "与制作技术无关，仅作行业动态速览。",
-      "src": "80 Level · 11-19",
-      "url": "https://80.lv/articles/psn-is-down-for-thousands-just-hours-before-gta-6-launches-on-ps5/"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "Dan Houser 回顾经典开发",
-      "sum": "Rockstar 联合创始人回忆 GTA3 盒图临时改动、Bully 开发困境等往事。",
-      "ta": "行业历史向内容，与当前技术工作关联弱。",
-      "src": "80 Level · 11-18",
-      "url": "https://80.lv/articles/rockstar-co-founder-looks-back-at-making-gta-3-bully-other-classics/"
-    },
-    {
-      "cat": "flow",
-      "imp": "mid",
-      "title": "RTX Spark 紧凑工作站发布",
-      "sum": "NVIDIA 联合华硕、戴尔、微星推出紧凑 RTX Spark 台式机，最高 128GB 统一内存，面向 3D、视频与本地 AI。",
-      "ta": "统一内存大容量机型对本地跑 3D 生成与大型场景预览的 TA 有实际选型意义。",
-      "src": "80 Level · 11-18",
-      "url": "https://80.lv/articles/nvidia-expands-rtx-spark-lineup-with-compact-desktops-for-developers-creators-and-ai-enthusiasts/"
-    },
-    {
-      "cat": "flow",
-      "imp": "mid",
-      "title": "Maya 接入 MCP 供 LLM 审计",
-      "sum": "社区发布 mcp-for-maya，让 LLM 代理检查与审计 Maya 场景，而非盲目编辑。",
-      "ta": "场景审计型 AI 代理是 DCC 工具链自动化的可行切入点，比直接生成更可控。",
-      "src": "Tech-Artists · 11-18",
-      "url": "https://www.tech-artists.org/t/mcp-for-maya-an-mcp-server-that-makes-llm-agents-inspect-audit-a-maya-scene-instead-of-editing-blind/18659"
-    },
-    {
-      "cat": "flow",
-      "imp": "mid",
-      "title": "SkinLayer Studio 分层蒙皮发布",
-      "sum": "SkinLayer Studio 发布，为 Maya（及 Max/Blender）提供分层式首轮蒙皮。",
-      "ta": "分层蒙皮思路可加速角色首轮绑定，间接影响角色资产管线效率。",
-      "src": "Tech-Artists · 11-18",
-      "url": "https://www.tech-artists.org/t/released-skinlayer-studio-layered-first-pass-skinning-for-maya-also-max-blender/18656"
-    },
-    {
-      "cat": "flow",
-      "imp": "lo",
-      "title": "开源 Maya 静态网格校验器",
-      "sum": "开源 Maya 静态网格校验工具，基于 Python/PySide，覆盖 2024–2026。",
-      "ta": "资产校验脚本是 TA 工具链常规件，可参考其检查项设计。",
-      "src": "Tech-Artists · 11-18",
-      "url": "https://www.tech-artists.org/t/open-source-maya-static-mesh-validator-python-pyside-2024-2026/18651"
-    },
-    {
-      "cat": "flow",
-      "imp": "mid",
-      "title": "MIRACO 2 扫描仪支持高斯泼溅",
-      "sum": "Revopoint MIRACO 2 便携 3D 扫描仪上线众筹，六种模式、精度 0.02mm、支持 3D 高斯泼溅与自动 Scan-to-CAD。",
-      "ta": "扫描端直接输出高斯泼溅，对植被/场景实拍重建进引擎的流程值得关注。",
-      "src": "80 Level · 11-18",
-      "url": "https://80.lv/articles/revopoint-s-miraco-2-combines-portable-3d-scanning-with-automated-scan-to-cad/"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "高斯泼溅水下渲染新方法",
-      "sum": "NIRJALA 用三路径光学与可逆物理，去除高斯泼溅中的水体干扰。",
-      "ta": "水下/介质渲染的光学分解思路，对水体特效与泼溅场景重建有参考。",
-      "src": "arXiv · cs.GR · 11-17",
-      "url": "https://arxiv.org/abs/2611.23450v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "神经启发的纹理分析合成",
-      "sum": "GramStatTexNet 提出高效可解释、受神经科学启发的纹理分析-合成方法。",
-      "ta": "可解释纹理合成对程序化植被材质与贴图生成有潜在借鉴。",
-      "src": "arXiv · cs.GR · 11-18",
-      "url": "https://arxiv.org/abs/2611.23755v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "运动扩散模型物理性检验",
-      "sum": "研究对比运动扩散模型激活与其自身干净样本估计，重新审视其物理属性探测结论。",
-      "ta": "方法论纠偏，与实时管线距离较远。",
-      "src": "arXiv · cs.GR · 11-18",
-      "url": "https://arxiv.org/abs/2611.24423v1"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "Game2Player 环境与玩家协同",
-      "sum": "Game2Player 通过环境与玩家协同开发，扩展视觉智能体的游戏体验规模。",
-      "ta": "游戏环境作为智能体训练场，与 NPC/玩法 AI 方向相关。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.24154"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "WorldRuler 可配置规则世界建模",
-      "sum": "WorldRuler 提出在可配置规则下进行交互式世界建模。",
-      "ta": "规则约束的世界模型，对程序化生成与可交互场景构建有启发。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.24869"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "可控视频生成世界模型 2.0",
-      "sum": "Code World Model 2.0 面向无限可控视频生成。",
-      "ta": "可控视频生成若成熟，可用于材质/特效预演与参考生成。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.22925"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "电影改编游戏评测基准",
-      "sum": "Movie2Game-Bench 提出超越可玩性的电影到游戏改编综合评测。",
-      "ta": "评测基准类工作，与制作技术关联弱。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.24669"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "Cosmos 双提示构建训练数据集",
-      "sum": "NVIDIA Cosmos 用两个提示构建可直接训练的物理 AI 数据集，覆盖稀有缺陷与夜间场景。",
-      "ta": "合成数据生成流程，与游戏实时渲染无直接关联。",
-      "src": "NVIDIA · 11-18",
-      "url": "https://developer.nvidia.com/blog/build-training-ready-physical-ai-datasets-with-two-prompts-in-nvidia-cosmos/"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "《光与影》叙事主管谈融资",
-      "sum": "《光与影：33号远征队》叙事主管 Jennifer Svedberg-Yen 希望改变游戏融资的优先级叙事。",
-      "ta": "行业融资话题，与 TA 工作无直接关系。",
-      "src": "Game Developer · 11-18",
-      "url": "https://www.gamedeveloper.com/design/clair-obscur-expedition-33-s-narrative-lead-wants-to-change-game-funding"
-    },
-    {
-      "cat": "flow",
-      "imp": "mid",
-      "title": "UE驱动Coachella广播级AR演出",
-      "sum": "虚幻引擎结合MetaHuman、广播AR与蜘蛛摄像机，将Anyma演出扩展为线上直播视觉。",
-      "ta": "可参考其MetaHuman+广播AR的实时管线组织方式，看大型直播场景下引擎侧如何撑住画面。",
-      "src": "Unreal Engine · 11-17",
-      "url": "https://www.unrealengine.com/spotlights/expanding-anymas-coachella-performance-into-broadcast-ar-with-unreal-engine"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "B-Rep图预训练统一CAD理解生成",
-      "sum": "BRepA用图结构对CAD边界表示做预训练，统一支撑分割与新形状生成任务。",
-      "ta": "程序化资产生成若涉及CAD来源模型，可关注其图表示如何兼顾理解与生成。",
-      "src": "arXiv · cs.GR · 11-17",
-      "url": "https://arxiv.org/abs/2611.22903v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "hi",
-      "title": "大规模高斯泼溅外存优化训练",
-      "sum": "DOOM-GS提出动态外存优化，突破图元超出显存时3DGS无法训练的限制。",
-      "ta": "大场景植被/地形级3DGS训练受显存卡脖子，这条直接给出外存方案，值得精读。",
-      "src": "arXiv · cs.GR · 11-17",
-      "url": "https://arxiv.org/abs/2611.22805v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "抗锯齿三角泼溅精确积分",
-      "sum": "ATS用逐图元精确积分解决三角泼溅的像素中心采样走样与小三角形剔除问题。",
-      "ta": "泼溅类表示的走样是实时渲染痛点，其积分式抗锯齿思路对splat管线有借鉴价值。",
-      "src": "arXiv · cs.GR · 11-17",
-      "url": "https://arxiv.org/abs/2611.22512v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "Vulkan统一3DGS训练至移动端",
-      "sum": "Cross3DGS基于Vulkan实现从工作站到移动设备的统一3DGS训练。",
-      "ta": "跨GPU/驱动差异的Vulkan实现细节，对想把3DGS训练搬到非CUDA设备的人有参考。",
-      "src": "arXiv · cs.GR · 11-17",
-      "url": "https://arxiv.org/abs/2611.22240v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "动画渲染引导高效Avatar重建",
-      "sum": "ARG-Avatar用动画-渲染引导，减少对模型容量与数据的依赖，实现快速前馈Avatar重建。",
-      "ta": "原文明确面向游戏与AR，数字人资产快速生成路线可关注其效率取舍。",
-      "src": "arXiv · cs.GR · 11-17",
-      "url": "https://arxiv.org/abs/2611.22207v1"
     }
   ]
 };
