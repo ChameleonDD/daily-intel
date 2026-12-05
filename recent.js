@@ -2,8 +2,189 @@
 // 与 data.js（仅今日新增）分离：data.js 是“今天有什么新的”，recent.js 是“近期攒了啥”。
 
 window.INTEL_RECENT = {
-  "updated": "2026-12-04 09:54",
+  "updated": "2026-12-05 16:54",
   "cards": [
+    {
+      "cat": "gfx",
+      "imp": "hi",
+      "rank": 1,
+      "title": "GenSS用生成模型做超采样",
+      "sum": "SIGGRAPH Asia 2026论文：从场景几何而非噪声起步，以追踪光引导，0.25spp出清晰路径追踪帧。",
+      "ta": "实时路径追踪的超低采样方案，值得评估能否替代或补充现有降噪/超分链路。",
+      "src": "AMD GPUOpen · 12-04",
+      "url": "https://gpuopen.com/learn/genss-generative-supersampling-research/"
+    },
+    {
+      "cat": "flow",
+      "imp": "mid",
+      "title": "Nodevember 2026程序化作品集",
+      "sum": "年度程序化艺术挑战赛作品精选合集发布。",
+      "ta": "程序化植被/材质工具的直接灵感来源，可看节点思路与构图手法。",
+      "src": "80 Level · 12-04",
+      "url": "https://80.lv/articles/nodevember-2026-highlights-from-annual-procedural-art-challenge/"
+    },
+    {
+      "cat": "flow",
+      "imp": "mid",
+      "title": "Substance做虹彩马赛克材质",
+      "sum": "用Substance 3D Designer制作带金饰的虹彩马赛克瓷砖，含不规则碎片与方向性反射。",
+      "ta": "可借鉴其碎片化+方向流的节点结构，迁移到建筑/装饰类材质。",
+      "src": "80 Level · 12-04",
+      "url": "https://80.lv/articles/how-to-create-an-iridescent-mosaic-tile-material-in-substance-3d-designer/"
+    },
+    {
+      "cat": "flow",
+      "imp": "lo",
+      "title": "Blender实体建模插件Solidia",
+      "sum": "NKZ Solidia把Blender变成CAD式实体建模工作区，可输出生产级四边面网格。",
+      "ta": "硬表面资产流程的潜在补充，关注其四边面重拓扑质量。",
+      "src": "80 Level · 12-04",
+      "url": "https://80.lv/articles/making-solidia-a-solid-modeling-blender-add-on-for-hard-surface-design/"
+    },
+    {
+      "cat": "biz",
+      "imp": "mid",
+      "title": "Godot主机移植工具免费开放",
+      "sum": "W4 Games将主机移植中间件捐给Godot基金会，开发者可免费使用。",
+      "ta": "引擎生态变化，若团队评估Godot需知移植门槛已降低。",
+      "src": "Game Developer · 12-04",
+      "url": "https://www.gamedeveloper.com/programming/godot-foundation-can-now-do-console-porting-without-going-through-w4"
+    },
+    {
+      "cat": "biz",
+      "imp": "mid",
+      "title": "PUBG之父工作室破产",
+      "sum": "Brendan Greene的PlayerUnknown Productions被荷兰法院宣告破产，地球级沙盒与Melba引擎搁置。",
+      "ta": "自研引擎项目的高风险案例，关注其地球级场景技术是否流出。",
+      "src": "80 Level · 12-05",
+      "url": "https://80.lv/articles/pubg-creator-s-studio-goes-bankrupt-leaving-its-earth-scale-sandbox-in-limbo/"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "单图重建CAD物体与房间",
+      "sum": "CADRoom3D前馈式从单图恢复CAD物体与房间结构，输出紧凑3D表示。",
+      "ta": "场景白盒/道具快速搭建的潜在工具，关注其CAD检索嵌入可用性。",
+      "src": "arXiv · cs.GR · 12-03",
+      "url": "https://arxiv.org/abs/2612.06233v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "视频扩散重做新视角合成",
+      "sum": "重新审视视频扩散模型的新视角合成适配，避免显式几何依赖与侵入式条件注入。",
+      "ta": "与3D生成/场景重建相关，可看其如何保留骨干原生表示。",
+      "src": "arXiv · cs.GR · 12-03",
+      "url": "https://arxiv.org/abs/2612.06207v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "USD-ECS运行时令牌化虚拟人",
+      "sum": "在USD-ECS运行时中用令牌化方式组合模块化虚拟人资产，支持实时定制与生成更新。",
+      "ta": "与UE的USD/资产管线思路相通，值得看其模块化组合与实时更新机制。",
+      "src": "arXiv · cs.GR · 12-03",
+      "url": "https://arxiv.org/abs/2612.05985v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "TopoRefine修原生3D网格",
+      "sum": "几何引导的拓扑精修，修复直接生成网格的细节缺失与表面缝隙。",
+      "ta": "3D生成资产进引擎前的清理环节，关注其对顶点分布的修正效果。",
+      "src": "arXiv · cs.GR · 12-03",
+      "url": "https://arxiv.org/abs/2612.05606v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "EditableWorlds免训练编辑世界",
+      "sum": "无需重训练，用自然语言对扩散生成世界做局部持久编辑。",
+      "ta": "程序化世界生成的可编辑性方向，关注局部编辑的持久一致性。",
+      "src": "arXiv · cs.GR · 12-03",
+      "url": "https://arxiv.org/abs/2612.05581v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "MetaHuman口型可读性微调",
+      "sum": "用自动唇读器作损失微调LatentSync 1.6，让游戏引擎MetaHuman角色口型可读。",
+      "ta": "数字人面部动画流程参考，注意其针对引擎角色的落地方式。",
+      "src": "arXiv · cs.GR · 12-03",
+      "url": "https://arxiv.org/abs/2612.05183v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "USDCraft v2物理类型建模",
+      "sum": "面向仿真的自改进物理类型程序化建模，生成日常物体。",
+      "ta": "程序化资产生成+物理属性标注，可关注其USD输出结构。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.03411"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "SpecWAM单卡一小时实时世界模型",
+      "sum": "用草稿-校正解码，在一张GPU一小时内训练出实时世界动作模型。",
+      "ta": "实时世界模型训练成本参考，与游戏内动态世界生成思路相关。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.05210"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "WBench-Long长时交互世界模型基准",
+      "sum": "提出从分钟到小时级的交互式世界模型评测基准。",
+      "ta": "若关注世界模型做场景生成，可看其长时一致性评测维度。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.05396"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "Lumine 2通玩3A游戏智能体",
+      "sum": "开源通用智能体，可完成全长3A游戏流程。",
+      "ta": "自动化测试/QA智能体的潜在方向，与渲染管线无直接关系。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.02332"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "LiteCa省显存扩散缓存",
+      "sum": "面向扩散加速的内存高效特征缓存方法。",
+      "ta": "扩散推理优化通用技巧，可留意其缓存策略是否可迁移到实时管线。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.06318"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "TensorLean形式化验证GPU内核",
+      "sum": "对生产级GPU内核做形式化验证。",
+      "ta": "Shader/计算内核正确性验证思路，硬核但离日常较远。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.05654"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "ANARI自动拆分并行渲染",
+      "sum": "ANARI自动拆分实现数据并行渲染，绕开单GPU显存上限。",
+      "ta": "科学可视化方向，超大场景分块渲染思路可参考。",
+      "src": "arXiv · cs.GR · 12-03",
+      "url": "https://arxiv.org/abs/2612.06267v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "QAPT面向VLM的路径追踪",
+      "sum": "为视觉语言模型设计问题感知路径追踪，平衡保真度与开销。",
+      "ta": "渲染作为AI训练/评测数据源，与游戏渲染管线关联较弱。",
+      "src": "arXiv · cs.GR · 12-03",
+      "url": "https://arxiv.org/abs/2612.06237v1"
+    },
     {
       "cat": "tech",
       "imp": "hi",
@@ -1632,187 +1813,6 @@ window.INTEL_RECENT = {
       "ta": "程序化流程的错误检测思路可类比到程序化生成工具的自检。",
       "src": "HuggingFace",
       "url": "https://huggingface.co/papers/2611.25567"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "视频扩散复用学潜在动作",
-      "sum": "复用视频扩散Transformer做自监督潜在动作学习。",
-      "ta": "潜在动作表征对动画/动作生成方向有潜在借鉴意义。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.26617"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "音频驱动流式虚拟形象",
-      "sum": "AURA提出音频驱动的流式虚拟形象生成方案。",
-      "ta": "实时虚拟形象方向，可关注其对角色表现管线的潜在影响。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.26540"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "育碧裁员166人",
-      "sum": "育碧在《刺客信条：影》相关工作室裁员166人。",
-      "ta": "行业收缩信号，速览即可。",
-      "src": "80 Level · 11-20",
-      "url": "https://80.lv/articles/ubisoft-lays-off-166-employees-across-studios-behind-assassin-s-creed-shadows/"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "Build a Rocket Boy陷债务",
-      "sum": "MindsEye开发商试图通过起诉差评摆脱8098万美元债务。",
-      "ta": "行业八卦速览。",
-      "src": "80 Level · 11-20",
-      "url": "https://80.lv/articles/mindseye-developers-build-a-rocket-boy-are-trying-to-get-out-of-their-usd80-98-million-debt/"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "GameStop批纯数字发行",
-      "sum": "GameStop CEO称全数字发行损害消费者利益。",
-      "ta": "发行渠道话题，速览即可。",
-      "src": "80 Level · 11-20",
-      "url": "https://80.lv/articles/gamestop-ceo-calls-out-digital-only-releases-amid-gta-6-hype/"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "Rockstar解释GTA6删飞镖",
-      "sum": "Rockstar称宁可不做也不做不够好的飞镖小游戏。",
-      "ta": "设计取舍观点，速览即可。",
-      "src": "80 Level · 11-20",
-      "url": "https://80.lv/articles/rockstar-explained-why-they-didn-t-add-the-darts-mini-game-in-gta-6/"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "高斯泼溅超分新方案AGSR",
-      "sum": "通过收缩投影协方差缓解高斯光栅化的带宽限制，提升3DGS细节。",
-      "ta": "3DGS渲染质量优化思路，可关注其对实时新视角合成的性能影响。",
-      "src": "arXiv · cs.GR · 11-19",
-      "url": "https://arxiv.org/abs/2611.25934v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "视频模型驱动交互游戏世界",
-      "sum": "ContextRenderer用视频生成模型渲染引擎场景，应对持续游玩中的动态条件。",
-      "ta": "生成式渲染与引擎场景表示结合的探索，值得关注交互式世界模型的渲染路径。",
-      "src": "arXiv · cs.GR · 11-19",
-      "url": "https://arxiv.org/abs/2611.25838v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "单视频重建可编辑网格场景",
-      "sum": "SceneAnything用智能体从单视频重建大规模可编辑3D网格场景。",
-      "ta": "程序化场景重建的agentic思路，对关卡/场景生成工具链有参考价值。",
-      "src": "arXiv · cs.GR · 11-19",
-      "url": "https://arxiv.org/abs/2611.25340v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "生成视频产出可重光照高斯",
-      "sum": "VideoRNG从生成视频模型得到可重光照神经高斯，突破固定烘焙外观限制。",
-      "ta": "可重光照高斯资产生成，对植被/道具资产的PBR与光照管线有潜在价值。",
-      "src": "arXiv · cs.GR · 11-19",
-      "url": "https://arxiv.org/abs/2611.25338v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "字形SVG转紧凑高斯资产",
-      "sum": "FFGaussType将字形与SVG几何前馈转换为紧凑高斯资产，用于场景内3D文字。",
-      "ta": "场景内3D文字/图标的高斯化方案，速览即可。",
-      "src": "arXiv · cs.GR · 11-19",
-      "url": "https://arxiv.org/abs/2611.26431v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "高斯分割的体积监督",
-      "sum": "提出体积监督方法改进3D高斯分割，指出掩码不等于物体本身。",
-      "ta": "3DGS分割精度相关，速览。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.21383"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "多模态大模型变身世界模型",
-      "sum": "WM^MLLM将多模态大模型改造为世界模型。",
-      "ta": "世界模型方向，与实时渲染关联未明，速览。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.24193"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "动作效果匹配提升世界模型",
-      "sum": "通过动作效果匹配让世界模型更忠实于动态变化。",
-      "ta": "世界模型动态保真度研究，速览。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.25980"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "智能体游玩经验驱动游戏设计",
-      "sum": "PlayCraft从智能体游玩经验出发设计有吸引力的游戏。",
-      "ta": "AI辅助游戏设计探索，速览。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.26624"
-    },
-    {
-      "cat": "flow",
-      "imp": "mid",
-      "title": "巧妙的权重绘制工具",
-      "sum": "展示一款改善角色形变的权重绘制工具。",
-      "ta": "角色绑定/权重工作流工具，值得看其交互设计思路。",
-      "src": "80 Level · 11-19",
-      "url": "https://80.lv/articles/clever-weight-painting-tool-for-better-character-deformations/"
-    },
-    {
-      "cat": "flow",
-      "imp": "lo",
-      "title": "蜘蛛侠黏墙模拟工作流",
-      "sum": "展示蜘蛛侠黏墙玩具模拟并分享作者工作流。",
-      "ta": "趣味模拟案例，速览。",
-      "src": "80 Level · 11-19",
-      "url": "https://80.lv/articles/this-spider-man-simulation-brings-back-memories-of-sticky-wall-crawler-toys/"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "1-bit城市建造游戏美术解析",
-      "sum": "四人独立团队谈1980年代Mac风格1-bit城市建造游戏的视觉与跨平台开发。",
-      "ta": "风格化美术与独立开发经验，速览。",
-      "src": "80 Level · 11-19",
-      "url": "https://80.lv/articles/making-a-1980s-macintosh-style-1-bit-city-builder-set-on-a-stormy-northern-island/"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "前Take-Two CEO看好游戏AI",
-      "sum": "前Take-Two CEO称西方消费者对游戏AI的接受只差一个「玩具总动员时刻」。",
-      "ta": "行业AI态度风向，速览。",
-      "src": "80 Level · 11-19",
-      "url": "https://80.lv/articles/former-take-two-ceo-believes-attitudes-toward-ai-in-video-games-will-improve/"
-    },
-    {
-      "cat": "biz",
-      "imp": "hi",
-      "rank": 2,
-      "title": "GTA6 为 NPC 做 60 万动画",
-      "sum": "Rockstar 为 GTA6 的 NPC 制作了约 60 万段动画，团队称如同在珠峰上建金字塔。",
-      "ta": "海量动画资产的生产管线与批量管理方式，对大规模程序化资产生成有参考价值。",
-      "src": "80 Level · 11-18",
-      "url": "https://80.lv/articles/rockstar-created-about-600-000-animations-for-npcs-in-gta-6/"
     }
   ]
 };
