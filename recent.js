@@ -2,8 +2,161 @@
 // 与 data.js（仅今日新增）分离：data.js 是“今天有什么新的”，recent.js 是“近期攒了啥”。
 
 window.INTEL_RECENT = {
-  "updated": "2026-12-06 16:40",
+  "updated": "2026-12-07 17:40",
   "cards": [
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "无UV接缝的热核纹理改进",
+      "sum": "CutTex用可学习切割与高度改进热核纹理，抑制锐利边界处的颜色渗漏。",
+      "ta": "关注其消除UV接缝与参数化畸变的思路，或可启发植被/硬表面材质在无UV流程下的表面外观表达。",
+      "src": "arXiv · cs.GR · 12-04",
+      "url": "https://arxiv.org/abs/2612.07945v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "单图非模态场景重建新法",
+      "sum": "ReGIC用互惠几何引导与图像层耦合，实现物理稳定的单图非模态场景重建。",
+      "ta": "关注其解决独立生成形状几何不兼容的思路，对程序化场景/资产拼装的几何一致性有参考价值。",
+      "src": "arXiv · cs.GR · 12-04",
+      "url": "https://arxiv.org/abs/2612.07983v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "极值轮廓参数化人体运动跟踪",
+      "sum": "用五条关节链与曲面体元描述人体，基于极值轮廓做多序列运动跟踪。",
+      "ta": "速览即可，属传统几何视觉方法，与实时管线关联有限。",
+      "src": "arXiv · cs.GR · 12-04",
+      "url": "https://arxiv.org/abs/2612.07108v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "眼动裸眼3D相位感知渲染",
+      "sum": "分离预测光学相位与残余不确定性，用有限子像素可见性评估串扰与信号失效。",
+      "ta": "速览即可，面向裸眼立体显示，与常规游戏渲染管线距离较远。",
+      "src": "arXiv · cs.GR · 12-04",
+      "url": "https://arxiv.org/abs/2612.06718v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "可玩电影世界的社会世界模型",
+      "sum": "提出社会世界模型方向，探索涌现故事与可玩电影化世界。",
+      "ta": "关注其“可玩世界”生成范式，对程序化世界与叙事驱动内容生成有启发。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.35062"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "数小时RPG的视频世界模型",
+      "sum": "PokéWorld训练视频世界模型以支撑数小时长的角色扮演游戏。",
+      "ta": "关注长时程一致性的视频世界模型，对实时可玩内容生成的长时稳定性有参考。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.07628"
+    },
+    {
+      "cat": "ai",
+      "imp": "hi",
+      "title": "从文本视频反推特效树",
+      "sum": "Inverse VFX从文本与视频中恢复可执行的特效效果树。",
+      "ta": "与特效本职强相关：关注其把视频特效逆向为可执行结构的方式，或可启发Niagara效果的程序化重建与复用。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.03822"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "长时程流式虚拟人参考切换",
+      "sum": "EasySwitch实现长时程一致流式虚拟人的灵活参考切换。",
+      "ta": "速览即可，偏虚拟人直播方向，与游戏TA工作流关联有限。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.05000"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "流式文本到动作生成",
+      "sum": "GC-Motion用粒度感知条件与接触引导解码实现流式文本到动作生成。",
+      "ta": "关注流式动作生成与接触引导，对角色动画与程序化动作系统有潜在参考。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.38624"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "流式交互共语动作生成",
+      "sum": "InterMo通过语音-动作交错实现流式交互式共语动作生成。",
+      "ta": "速览即可，偏虚拟人对话动画，与游戏TA日常关联较弱。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.38824"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "去噪预测编码生成世界模型",
+      "sum": "提出去噪预测编码，构建端到端生成式世界模型。",
+      "ta": "速览即可，属通用世界模型方法，原文未涉及游戏/实时渲染关联。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.07941"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "扩散推演匹配数据分布",
+      "sum": "提出让扩散模型推演结果匹配数据分布的训练思路。",
+      "ta": "速览即可，属通用扩散训练方法，与游戏管线无直接关联。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.05783"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "机器人可执行人体动作恢复",
+      "sum": "ExecHMR用双向对齐与过渡感知恢复机器人可执行的人体动作。",
+      "ta": "速览即可，偏机器人动作重定向，与游戏角色动画关联有限。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.38651"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "半透明色键素材合成三角抠像",
+      "sum": "提出合成三角抠像方法，用于半透明色键素材的提取。",
+      "ta": "关注半透明素材的抠像与合成，对特效素材制作与半透明层合成有参考价值。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.02063"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "视觉潜动态助力动作学习",
+      "sum": "超越生成建模，利用视觉潜动态进行动作学习。",
+      "ta": "速览即可，偏具身动作学习，与游戏TA关联较弱。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.07087"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "《Dispatch》第二季早期开发",
+      "sum": "AdHoc宣布《Dispatch》第二季进入早期开发，第一季选择将影响续作。",
+      "ta": "速览即可，纯行业动态，无技术信息。",
+      "src": "80 Level · 12-07",
+      "url": "https://80.lv/articles/dispatch-season-2-is-in-early-development-adhoc-announced/"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "下一部《真人快打》非重启",
+      "sum": "Ed Boon称下一部《真人快打》不是重启，或于下周TGA公布。",
+      "ta": "速览即可，纯行业动态，无技术信息。",
+      "src": "80 Level · 12-07",
+      "url": "https://80.lv/articles/next-mortal-kombat-won-t-be-a-reboot-says-ed-boon/"
+    },
     {
       "cat": "gfx",
       "imp": "hi",
@@ -221,15 +374,6 @@ window.INTEL_RECENT = {
       "ta": "机器人导航方向，与 TA 本职关联弱，速览即可。",
       "src": "NVIDIA · 12-03",
       "url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "交互 3D 资产需行为保证",
-      "sum": "SimSure 指出视觉逼真的 3D 资产在模拟交互中可能倾倒或自开门。",
-      "ta": "程序化生成的资产若用于交互，需关注物理合理性而非只看渲染效果。",
-      "src": "arXiv · cs.GR · 12-02",
-      "url": "https://arxiv.org/abs/2612.04156v1"
     },
     {
       "cat": "gfx",
@@ -1669,150 +1813,6 @@ window.INTEL_RECENT = {
       "ta": "世界模型方向，速览。",
       "src": "HuggingFace",
       "url": "https://huggingface.co/papers/2611.26516"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "ViDiHand2 视频扩散重建手部",
-      "sum": "融合视频扩散先验与手部几何，在野外场景重建 3D 手部动作。",
-      "ta": "动作捕捉方向，速览。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.30597"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "Fast-JEPA 潜空间世界模型",
-      "sum": "推进潜空间世界模型的成功-延迟前沿。",
-      "ta": "世界模型效率方向，速览。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.25927"
-    },
-    {
-      "cat": "flow",
-      "imp": "mid",
-      "title": "VRChat 星系着色器",
-      "sum": "把身体部位渲染成星系，可在其中放置行星或黑洞。",
-      "ta": "着色器创意实现，可参考其分层与遮罩思路。",
-      "src": "80 Level · 11-23",
-      "url": "https://80.lv/articles/this-vrchat-shader-turns-body-parts-into-beautiful-galaxies/"
-    },
-    {
-      "cat": "biz",
-      "imp": "mid",
-      "title": "25 款 UE 游戏获 TGA 提名",
-      "sum": "超过 25 款虚幻引擎游戏获 2026 年 TGA 提名。",
-      "ta": "行业风向参考，速览提名名单。",
-      "src": "Unreal Engine · 11-23",
-      "url": "https://www.unrealengine.com/news/over-25-unreal-engine-games-nominated-at-the-game-awards-2026"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "BioWare 关闭内幕披露",
-      "sum": "前龙腾世纪主创称 EA 给出糟糕选项，工作室选了最不坏的一个。",
-      "ta": "行业动态，速览。",
-      "src": "80 Level · 11-24",
-      "url": "https://80.lv/articles/ex-dragon-age-lead-on-what-led-to-bioware-s-closure/"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "暗光3DGS改用非均匀光照建模",
-      "sum": "VeilGS 用 Retinex 分解与 2D 基图表示暗部，替代单一色调曲线。",
-      "ta": "低光照扫描重建植被或场景时，可参考其按光源位置建模暗部的方式。",
-      "src": "arXiv · cs.GR · 11-20",
-      "url": "https://arxiv.org/abs/2611.27719v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "消费级显卡可跑4K 3DGS训练",
-      "sum": "PennyGS 优化各环节效率，在消费级 GPU 上实现全分辨率 4K 3DGS 训练。",
-      "ta": "若用手机扫描做植被或道具资产，这条降低了高分辨率重建的硬件门槛。",
-      "src": "arXiv · cs.GR · 11-20",
-      "url": "https://arxiv.org/abs/2611.27525v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "非结构网格并行多重网格求解器",
-      "sum": "ParaBMG 针对 GPU 几何处理中大规模演化稀疏线性系统提出并行块多重网格框架。",
-      "ta": "属底层求解器优化，与几何处理管线性能相关，可速览。",
-      "src": "arXiv · cs.GR · 11-20",
-      "url": "https://arxiv.org/abs/2611.27396v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "全身网格恢复保手部细节",
-      "sum": "CADENCE 做时序连贯的全身 SMPL-X 恢复，避免平滑时丢失手部动作。",
-      "ta": "涉及动捕与角色动画数据，与植被/特效本职关联弱，速览即可。",
-      "src": "arXiv · cs.GR · 11-19",
-      "url": "https://arxiv.org/abs/2611.26783v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "小样本区域化参数化头部模型",
-      "sum": "FACET 在有限身份数据下构建可 FACS 控制的区域化参数头部模型。",
-      "ta": "面向面部生产管线，与植被/特效方向关联不大。",
-      "src": "arXiv · cs.GR · 11-19",
-      "url": "https://arxiv.org/abs/2611.26773v1"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "非穿透世界模型",
-      "sum": "HuggingFace 收录论文 Non-penetrating World Models，摘要未提供。",
-      "ta": "仅标题信息，无法判断与实时渲染关联，速览。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.27963"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "视频编辑引入运动感知奖励",
-      "sum": "面向指令引导视频编辑的运动感知奖励建模，摘要未提供。",
-      "ta": "与游戏实时管线关联不明确，速览即可。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.22495"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "以交互为中心的世界模型做游戏",
-      "sum": "GameWM 探索用交互中心的世界模型构建下一代视频游戏。",
-      "ta": "关注世界模型如何服务游戏交互，与实时生成方向相关，值得一看。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.19247"
-    },
-    {
-      "cat": "flow",
-      "imp": "mid",
-      "title": "CADQuader 测试版可转 CAD 为网格",
-      "sum": "3DCoat 开发者推出 CADQuader 测试版，将 CAD 模型转换为多边形网格。",
-      "ta": "处理工业 CAD 资产转游戏网格时可关注其拓扑与减面质量。",
-      "src": "80 Level · 11-21",
-      "url": "https://80.lv/articles/3dcoat-dev-launches-new-tool-to-convert-cad-models-into-polygon-meshes/"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "流式世界模型验证转精炼",
-      "sum": "SpecWM把验证环节转为精炼，用于流式世界模型生成。",
-      "ta": "流式世界模型思路可关注其对实时生成与仿真场景的潜在影响。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.26211"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "程序化视频在线错误检测",
-      "sum": "面向指令条件程序化视频的在线错误检测方法。",
-      "ta": "程序化流程的错误检测思路可类比到程序化生成工具的自检。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.25567"
     }
   ]
 };

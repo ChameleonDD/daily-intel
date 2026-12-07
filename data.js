@@ -3,9 +3,9 @@
 // 排序：渲染引擎按 imp(hi>mid>lo) + rank + 日期 自动排，cards 顺序无所谓。
 
 window.INTEL_DATA = {
-  "date": "2026年12月6日 · 周日",
+  "date": "2026年12月7日 · 周一",
   "tagline": "为留存而读，不为刷新而读",
-  "todayHtml": "今日暂无新内容（近期热点此前已读过）。X 动态见下方，或点「近期」翻看本周热点。",
+  "todayHtml": "今天值得停下精读的有：<em>从文本视频反推特效树</em>。其余按重要性自动排序，红色优先。",
   "channels": [
     {
       "key": "x",
@@ -125,6 +125,159 @@ window.INTEL_DATA = {
       "handle": "@poolio",
       "who": "Ben Poole · 06-11",
       "url": "https://x.com/arena/status/2065112147093545333"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "无UV接缝的热核纹理改进",
+      "sum": "CutTex用可学习切割与高度改进热核纹理，抑制锐利边界处的颜色渗漏。",
+      "ta": "关注其消除UV接缝与参数化畸变的思路，或可启发植被/硬表面材质在无UV流程下的表面外观表达。",
+      "src": "arXiv · cs.GR · 12-04",
+      "url": "https://arxiv.org/abs/2612.07945v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "单图非模态场景重建新法",
+      "sum": "ReGIC用互惠几何引导与图像层耦合，实现物理稳定的单图非模态场景重建。",
+      "ta": "关注其解决独立生成形状几何不兼容的思路，对程序化场景/资产拼装的几何一致性有参考价值。",
+      "src": "arXiv · cs.GR · 12-04",
+      "url": "https://arxiv.org/abs/2612.07983v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "极值轮廓参数化人体运动跟踪",
+      "sum": "用五条关节链与曲面体元描述人体，基于极值轮廓做多序列运动跟踪。",
+      "ta": "速览即可，属传统几何视觉方法，与实时管线关联有限。",
+      "src": "arXiv · cs.GR · 12-04",
+      "url": "https://arxiv.org/abs/2612.07108v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "眼动裸眼3D相位感知渲染",
+      "sum": "分离预测光学相位与残余不确定性，用有限子像素可见性评估串扰与信号失效。",
+      "ta": "速览即可，面向裸眼立体显示，与常规游戏渲染管线距离较远。",
+      "src": "arXiv · cs.GR · 12-04",
+      "url": "https://arxiv.org/abs/2612.06718v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "可玩电影世界的社会世界模型",
+      "sum": "提出社会世界模型方向，探索涌现故事与可玩电影化世界。",
+      "ta": "关注其“可玩世界”生成范式，对程序化世界与叙事驱动内容生成有启发。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.35062"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "数小时RPG的视频世界模型",
+      "sum": "PokéWorld训练视频世界模型以支撑数小时长的角色扮演游戏。",
+      "ta": "关注长时程一致性的视频世界模型，对实时可玩内容生成的长时稳定性有参考。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.07628"
+    },
+    {
+      "cat": "ai",
+      "imp": "hi",
+      "title": "从文本视频反推特效树",
+      "sum": "Inverse VFX从文本与视频中恢复可执行的特效效果树。",
+      "ta": "与特效本职强相关：关注其把视频特效逆向为可执行结构的方式，或可启发Niagara效果的程序化重建与复用。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.03822"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "长时程流式虚拟人参考切换",
+      "sum": "EasySwitch实现长时程一致流式虚拟人的灵活参考切换。",
+      "ta": "速览即可，偏虚拟人直播方向，与游戏TA工作流关联有限。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.05000"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "流式文本到动作生成",
+      "sum": "GC-Motion用粒度感知条件与接触引导解码实现流式文本到动作生成。",
+      "ta": "关注流式动作生成与接触引导，对角色动画与程序化动作系统有潜在参考。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.38624"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "流式交互共语动作生成",
+      "sum": "InterMo通过语音-动作交错实现流式交互式共语动作生成。",
+      "ta": "速览即可，偏虚拟人对话动画，与游戏TA日常关联较弱。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.38824"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "去噪预测编码生成世界模型",
+      "sum": "提出去噪预测编码，构建端到端生成式世界模型。",
+      "ta": "速览即可，属通用世界模型方法，原文未涉及游戏/实时渲染关联。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.07941"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "扩散推演匹配数据分布",
+      "sum": "提出让扩散模型推演结果匹配数据分布的训练思路。",
+      "ta": "速览即可，属通用扩散训练方法，与游戏管线无直接关联。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.05783"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "机器人可执行人体动作恢复",
+      "sum": "ExecHMR用双向对齐与过渡感知恢复机器人可执行的人体动作。",
+      "ta": "速览即可，偏机器人动作重定向，与游戏角色动画关联有限。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.38651"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "半透明色键素材合成三角抠像",
+      "sum": "提出合成三角抠像方法，用于半透明色键素材的提取。",
+      "ta": "关注半透明素材的抠像与合成，对特效素材制作与半透明层合成有参考价值。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.02063"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "视觉潜动态助力动作学习",
+      "sum": "超越生成建模，利用视觉潜动态进行动作学习。",
+      "ta": "速览即可，偏具身动作学习，与游戏TA关联较弱。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.07087"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "《Dispatch》第二季早期开发",
+      "sum": "AdHoc宣布《Dispatch》第二季进入早期开发，第一季选择将影响续作。",
+      "ta": "速览即可，纯行业动态，无技术信息。",
+      "src": "80 Level · 12-07",
+      "url": "https://80.lv/articles/dispatch-season-2-is-in-early-development-adhoc-announced/"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "下一部《真人快打》非重启",
+      "sum": "Ed Boon称下一部《真人快打》不是重启，或于下周TGA公布。",
+      "ta": "速览即可，纯行业动态，无技术信息。",
+      "src": "80 Level · 12-07",
+      "url": "https://80.lv/articles/next-mortal-kombat-won-t-be-a-reboot-says-ed-boon/"
     }
   ],
   "flashbackTitle": "",
