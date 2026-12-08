@@ -2,8 +2,199 @@
 // 与 data.js（仅今日新增）分离：data.js 是“今天有什么新的”，recent.js 是“近期攒了啥”。
 
 window.INTEL_RECENT = {
-  "updated": "2026-12-07 17:40",
+  "updated": "2026-12-08 19:46",
   "cards": [
+    {
+      "cat": "gfx",
+      "imp": "hi",
+      "rank": 1,
+      "title": "冻结扩散模型变可控渲染器",
+      "sum": "AMD GPUOpen 介绍 SIGGRAPH Asia 2026 的 DAGS，将冻结图像扩散模型转为可控渲染器。",
+      "ta": "关注它如何从噪声路径追踪输入独立操控几何与外观，与实时降噪/生成式渲染管线思路直接相关。",
+      "src": "AMD GPUOpen · 12-07",
+      "url": "https://gpuopen.com/learn/dags-generative-rendering-research/"
+    },
+    {
+      "cat": "ai",
+      "imp": "hi",
+      "rank": 2,
+      "title": "Vidu S3 主打实时交互与游戏",
+      "sum": "Vidu S3 论文标题强调实时交互、编辑与代码驱动的游戏生成。",
+      "ta": "标题直接点名实时与游戏，值得看其交互延迟与编辑方式是否能接入引擎侧工作流。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.05429"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "单图重建视觉物理一致场景",
+      "sum": "VibeShaping 从单视图图像重建兼顾视觉对齐与物理稳定性的组合式 3D 场景。",
+      "ta": "可关注其如何平衡外观拟合与物理约束，对程序化场景摆放与碰撞合理性有参考价值。",
+      "src": "arXiv · cs.GR · 12-07",
+      "url": "https://arxiv.org/abs/2612.11034v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "3D 资产面向下游任务分部件",
+      "sum": "TaskPart 将生成的单一融合 3D 表面按下游任务需求分解为部件。",
+      "ta": "生成资产常是整块网格，部件化对绑定、植被/道具拆分与后续工具链处理有直接意义。",
+      "src": "arXiv · cs.GR · 12-07",
+      "url": "https://arxiv.org/abs/2612.11164v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "动物毛发基于发丝重建新法",
+      "sum": "PatchLocks 用几何条件化的 patch 扩散先验重建动物毛发发丝，避开人类头发共享头皮图限制。",
+      "ta": "毛发/植被类发丝重建思路可借鉴，关注其多视角优化成本是否比逐只数小时优化更低。",
+      "src": "arXiv · cs.GR · 12-07",
+      "url": "https://arxiv.org/abs/2612.10527v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "蒙皮权重姿态插值平滑优化",
+      "sum": "PIS 提出姿态插值平滑性指标，用于精修自动绑定产生的蒙皮权重。",
+      "ta": "针对 LBS 糖纸伪影的权重精修，对角色/植被骨骼动画质量与自动绑定流程有实用价值。",
+      "src": "arXiv · cs.GR · 12-07",
+      "url": "https://arxiv.org/abs/2612.10443v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "前馈 3DGS 覆盖感知支架精修",
+      "sum": "CoReSplat 为前馈 3D 高斯泼溅提出覆盖感知的 scaffold 精修方法。",
+      "ta": "3DGS 质量与覆盖问题直接影响场景重建资产可用性，可关注其是否利于实时渲染部署。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.05662"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "视频转可编辑参数化 CAD",
+      "sum": "VidCADeau 结合人类相机运动，从视频生成可执行的 CadQuery 程序。",
+      "ta": "关注其从观测推断建模操作的能力，对硬表面资产参数化重建流程有启发。",
+      "src": "arXiv · cs.GR · 12-07",
+      "url": "https://arxiv.org/abs/2612.10776v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "可微半空间基元紧凑 CSG 抽象",
+      "sum": "用可微半空间基元做 3D 形状 CSG 抽象，在紧凑参数与精度间取平衡。",
+      "ta": "程序化建模与形状抽象思路可速览，关注其参数规模是否适合运行时生成。",
+      "src": "arXiv · cs.GR · 12-07",
+      "url": "https://arxiv.org/abs/2612.10607v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "单图化身建模为神经动力系统",
+      "sum": "将单图 3D 化身建模为神经动力系统，使服装随运动与环境自然响应。",
+      "ta": "服装动态响应思路可速览，与角色布料模拟方向相关但偏离线重建。",
+      "src": "arXiv · cs.GR · 12-07",
+      "url": "https://arxiv.org/abs/2612.10476v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "统一几何与运动的服装重建",
+      "sum": "DressFlow 联合恢复服装细节几何与稠密跨帧运动，弥补现有采集数据缺失。",
+      "ta": "布料动态数据采集与重建，可速览其对物理参数估计的潜在用途。",
+      "src": "arXiv · cs.GR · 12-07",
+      "url": "https://arxiv.org/abs/2612.10442v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "扁平点云 Transformer 主干",
+      "sum": "JPT 用固定空间分辨率与通道宽度的标准注意力构建扁平点云 Transformer。",
+      "ta": "点云处理去专用结构的思路可速览，与 3D 资产理解后端相关。",
+      "src": "arXiv · cs.GR · 12-07",
+      "url": "https://arxiv.org/abs/2612.11389v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "连续域条带切割图像缩放",
+      "sum": "书法切割在连续图像域用条带切割替代像素缝，实现内容感知缩放。",
+      "ta": "纹理/贴图内容感知缩放思路可速览，与 TA 日常贴图处理关联较弱。",
+      "src": "arXiv · cs.GR · 12-07",
+      "url": "https://arxiv.org/abs/2612.11431v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "先规划物体运动再生成像素",
+      "sum": "提出在像素生成前先规划物体运动的图生视频方法。",
+      "ta": "运动先验对可控视频生成有意义，可关注其是否利于引擎内预演或特效参考生成。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.10531"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "多模态多保真世界建模数据集",
+      "sum": "WorldRender 提供面向代理条件世界建模的多模态多保真数据集。",
+      "ta": "世界模型数据构建可速览，关注其代理条件是否可用于引擎内场景模拟。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.11702"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "多主体视频运动轨迹身份解耦",
+      "sum": "MoTIF 对多主体视频生成中的运动、轨迹与身份进行分解。",
+      "ta": "多主体可控生成可速览，与特效/角色参考视频制作有间接关联。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.10066"
+    },
+    {
+      "cat": "flow",
+      "imp": "mid",
+      "title": "Substance 复刻经典灰塑料质感",
+      "sum": "教程分享在 Substance 3D Painter 中还原经典 PlayStation 灰色塑料材质的方法。",
+      "ta": "硬表面塑料材质制作细节可作材质库参考，关注其粗糙度与磨损层搭建思路。",
+      "src": "80 Level · 12-08",
+      "url": "https://80.lv/articles/how-to-make-realistic-gray-plastic-texture-of-the-classic-playstation-console-in-substance-3d-painter/"
+    },
+    {
+      "cat": "flow",
+      "imp": "mid",
+      "title": "Aseprite 获类 Blender 3D 编辑器",
+      "sum": "新工具为 Aseprite 加入类 Blender 的 3D 编辑器，支持模型绘制与展开。",
+      "ta": "像素工作流接入 3D 绘制/UV 展开，对贴图与低模资产流程有工具链参考价值。",
+      "src": "80 Level · 12-07",
+      "url": "https://80.lv/articles/aseprite-gets-blender-like-3d-editor-with-this-new-tool/"
+    },
+    {
+      "cat": "biz",
+      "imp": "mid",
+      "title": "RuneScape 升级画面并测 Vulkan",
+      "sum": "Jagex 谈在保留经典风格前提下更新 Gielinor 视觉，并测试 Vulkan 支持。",
+      "ta": "老项目渲染后端迁移到 Vulkan 的实践，对管线兼容与视觉保真取舍有参考。",
+      "src": "80 Level · 12-08",
+      "url": "https://80.lv/articles/how-jagex-is-updating-runescape-without-losing-its-old-school-charm/"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "2026 游戏业忠诚度创新低",
+      "sum": "InGame Job 报告显示欧洲游戏业在持续裁员下从业者忠诚度创纪录走低。",
+      "ta": "行业环境速览，涉及薪资、AI 采用与工作条件，与个人职业判断相关。",
+      "src": "80 Level · 12-07",
+      "url": "https://80.lv/articles/in-2026-games-industry-loyalty-hits-record-low-amid-ongoing-layoffs/"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "Ananta 定档 2027 年 1 月",
+      "sum": "都市开放世界 RPG Ananta 将于 2027 年 1 月 15 日登陆 PS5，公布新实机。",
+      "ta": "开放世界新作动态速览，可留意其都市场景与动作系统的呈现水准。",
+      "src": "PlayStation Blog · 12-08",
+      "url": "https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/"
+    },
     {
       "cat": "gfx",
       "imp": "mid",
@@ -30,15 +221,6 @@ window.INTEL_RECENT = {
       "ta": "速览即可，属传统几何视觉方法，与实时管线关联有限。",
       "src": "arXiv · cs.GR · 12-04",
       "url": "https://arxiv.org/abs/2612.07108v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "眼动裸眼3D相位感知渲染",
-      "sum": "分离预测光学相位与残余不确定性，用有限子像素可见性评估串扰与信号失效。",
-      "ta": "速览即可，面向裸眼立体显示，与常规游戏渲染管线距离较远。",
-      "src": "arXiv · cs.GR · 12-04",
-      "url": "https://arxiv.org/abs/2612.06718v1"
     },
     {
       "cat": "ai",
@@ -178,15 +360,6 @@ window.INTEL_RECENT = {
     },
     {
       "cat": "flow",
-      "imp": "mid",
-      "title": "Substance做虹彩马赛克材质",
-      "sum": "用Substance 3D Designer制作带金饰的虹彩马赛克瓷砖，含不规则碎片与方向性反射。",
-      "ta": "可借鉴其碎片化+方向流的节点结构，迁移到建筑/装饰类材质。",
-      "src": "80 Level · 12-04",
-      "url": "https://80.lv/articles/how-to-create-an-iridescent-mosaic-tile-material-in-substance-3d-designer/"
-    },
-    {
-      "cat": "flow",
       "imp": "lo",
       "title": "Blender实体建模插件Solidia",
       "sum": "NKZ Solidia把Blender变成CAD式实体建模工作区，可输出生产级四边面网格。",
@@ -211,15 +384,6 @@ window.INTEL_RECENT = {
       "ta": "自研引擎项目的高风险案例，关注其地球级场景技术是否流出。",
       "src": "80 Level · 12-05",
       "url": "https://80.lv/articles/pubg-creator-s-studio-goes-bankrupt-leaving-its-earth-scale-sandbox-in-limbo/"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "单图重建CAD物体与房间",
-      "sum": "CADRoom3D前馈式从单图恢复CAD物体与房间结构，输出紧凑3D表示。",
-      "ta": "场景白盒/道具快速搭建的潜在工具，关注其CAD检索嵌入可用性。",
-      "src": "arXiv · cs.GR · 12-03",
-      "url": "https://arxiv.org/abs/2612.06233v1"
     },
     {
       "cat": "ai",
@@ -509,15 +673,6 @@ window.INTEL_RECENT = {
       "ta": "工业仿真方向，与游戏实时渲染无关。",
       "src": "HuggingFace",
       "url": "https://huggingface.co/papers/2612.04257"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "免训练扩散 Transformer 结构化剪枝",
-      "sum": "无需训练即可对扩散 Transformer 做结构化剪枝。",
-      "ta": "模型压缩方向，未提实时渲染落地。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.40797"
     },
     {
       "cat": "tech",
@@ -1659,160 +1814,6 @@ window.INTEL_RECENT = {
       "ta": "低多边形风格化流程，速览即可。",
       "src": "80 Level · 11-24",
       "url": "https://80.lv/articles/how-to-model-texture-ps1-style-character-in-blender/"
-    },
-    {
-      "cat": "gfx",
-      "imp": "hi",
-      "rank": 2,
-      "title": "EVE 高端 AO 技术开放使用",
-      "sum": "CORTAO 由 Fenris Creations 开发者个人项目开发，已用于 EVE: Frontier 并对外开放。",
-      "ta": "可评估该 AO 方案在 UE 管线中的接入成本与性能收益。",
-      "src": "Game Developer · 11-23",
-      "url": "https://www.gamedeveloper.com/programming/devs-can-now-utilize-high-end-ambient-occlusion-technique-seen-in-eve-frontier"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "HoloSplat 实时人体重建流式传输",
-      "sum": "面向实时自由视角人体视频流，需逐帧重建、带宽受限并在轻量客户端 GPU 解码。",
-      "ta": "关注其带宽预算与客户端解码开销，对实时角色管线有参考价值。",
-      "src": "arXiv · cs.GR · 11-23",
-      "url": "https://arxiv.org/abs/2611.31140v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "DiffSimp 可微网格简化",
-      "sum": "将网格简化纳入上游可微优化，减少后处理简化带来的误差。",
-      "ta": "低模生成与 LOD 流程可借鉴其把简化误差纳入优化的思路。",
-      "src": "arXiv · cs.GR · 11-23",
-      "url": "https://arxiv.org/abs/2611.31018v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "LMnOP 剪枝 3D 高斯泼溅",
-      "sum": "用 leave-many-out 重要性评分剪枝高斯，降低百万级高斯的存储与渲染成本。",
-      "ta": "高斯泼溅剪枝直接影响实时渲染开销，可关注其重要性评分策略。",
-      "src": "arXiv · cs.GR · 11-23",
-      "url": "https://arxiv.org/abs/2611.30102v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "STAC++ 流式重建缓存压缩",
-      "sum": "免训练即插即用框架，压缩并复用空间记忆以支持无界场景长期重建。",
-      "ta": "流式重建的内存管理思路对大规模场景工具有参考。",
-      "src": "arXiv · cs.GR · 11-21",
-      "url": "https://arxiv.org/abs/2611.28793v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "RoomTokens 室内场景合成",
-      "sum": "在结构化 token 上做掩码扩散，兼顾物体语义、朝向与房间几何约束。",
-      "ta": "程序化场景生成的表示方法，可关注其碰撞与边界约束处理。",
-      "src": "arXiv · cs.GR · 11-23",
-      "url": "https://arxiv.org/abs/2611.30219v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "Tri-DNO 三维人物交互生成",
-      "sum": "用三边扩散噪声优化生成 3D 人物物体交互，重点解决手部抓握真实性。",
-      "ta": "角色动画与交互生成方向，速览即可。",
-      "src": "arXiv · cs.GR · 11-23",
-      "url": "https://arxiv.org/abs/2611.30607v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "CrownFusion 牙冠几何图像生成",
-      "sum": "用几何图像加潜扩散生成 3D 牙冠，替代点云表示。",
-      "ta": "几何图像编码思路可参考，但应用域偏医疗。",
-      "src": "arXiv · cs.GR · 11-23",
-      "url": "https://arxiv.org/abs/2611.31128v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "视觉扩散模型学习最优落子",
-      "sum": "视觉扩散模型可在不显式搜索的情况下预测序列推理任务中的下一步。",
-      "ta": "与图形管线关联弱，速览。",
-      "src": "arXiv · cs.GR · 11-23",
-      "url": "https://arxiv.org/abs/2611.30879v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "周期 B 样条插值节点优化",
-      "sum": "针对偶数次周期 B 样条插值，提出公平优化的交错节点选择方法。",
-      "ta": "CAGD 基础算法，曲线工具开发时可参考。",
-      "src": "arXiv · cs.GR · 11-23",
-      "url": "https://arxiv.org/abs/2611.30717v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "动画角色身体动态少样本推断",
-      "sum": "仅凭首帧与动作指令，视觉世界模型可推断不同角色的身体动态差异。",
-      "ta": "角色动画方向，速览。",
-      "src": "arXiv · cs.GR · 11-21",
-      "url": "https://arxiv.org/abs/2611.28842v1"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "3AGameFactory 智能绑定与动作生成",
-      "sum": "面向多样 3D 资产的智能体绑定与可靠复杂动作生成。",
-      "ta": "绑定与动作生成自动化，与 TA 资产管线强相关，值得关注。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.30013"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "GameAnything 从灵感生成可玩游戏",
-      "sum": "从任意灵感出发生成可玩的游戏世界。",
-      "ta": "程序化世界生成方向，关注其可玩性与生成管线。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.29238"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "GameDojo 实时交互智能体基准",
-      "sum": "在电子游戏中评测实时交互智能体的基准。",
-      "ta": "实时交互评测框架，可关注其与游戏引擎的对接方式。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.30771"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "AutoPILOT 实时游玩视觉智能体",
-      "sum": "面向实时游玩的视觉智能体框架。",
-      "ta": "实时游戏智能体方向，速览其延迟与推理开销。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.28202"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "Motion Mamba 2.0 长程人形控制",
-      "sum": "自回归扩散 Mamba 用于长程人形控制。",
-      "ta": "角色控制方向，速览。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.29897"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "Plan4D 可规划 4D 世界生成",
-      "sum": "生成可规划的 4D 世界。",
-      "ta": "世界模型方向，速览。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.26516"
     }
   ]
 };
