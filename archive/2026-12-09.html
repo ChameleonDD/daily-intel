@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TA 技术情报 · 为留存而读</title>
+<style>
+  :root{
+    --paper:#f7f5f0;
+    --card:#fffefb;
+    --ink:#23211c;
+    --sub:#6f6a5e;
+    --hint:#a8a294;
+    --line:#e7e2d6;
+    --line2:#d8d2c4;
+    --hi:#c2452f;
+    --mid:#c98a1e;
+    --lo:#5f8a3a;
+    --save:#9a6cff;
+    --saveink:#5b3ec9;
+    --c-x:#8a4fb0;
+    --font:"Songti SC","Source Han Serif SC",Georgia,"PingFang SC","Microsoft YaHei",serif;
+    --sans:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+
+  .top{position:sticky;top:0;z-index:20;background:rgba(247,245,240,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .top-in{max-width:760px;margin:0 auto;padding:14px 22px;display:flex;align-items:center;gap:14px}
+  .mark{width:30px;height:30px;border-radius:8px;background:var(--ink);color:var(--paper);font-family:var(--font);display:flex;align-items:center;justify-content:center;font-size:15px;flex:0 0 auto}
+  .top h1{font-family:var(--font);font-size:18px;font-weight:600;letter-spacing:.5px}
+  .top .meta{font-size:12px;color:var(--hint);margin-top:1px}
+  .savebtn{margin-left:auto;font-size:12.5px;color:var(--saveink);background:#f1ecff;border:1px solid #e2d8ff;padding:6px 13px;border-radius:20px;cursor:pointer;display:flex;align-items:center;gap:5px}
+  .savebtn b{font-weight:600}
+
+  .stalebar{max-width:760px;margin:14px auto 0;padding:0 22px}
+  .stalebox{background:#fbe7e3;border:1px solid #eebcb0;border-radius:6px;padding:11px 15px;font-family:var(--sans);font-size:12.5px;color:#9a3c25;line-height:1.6}
+  .stalebox b{font-weight:600}
+
+  .filters{max-width:760px;margin:0 auto;padding:16px 22px 4px;display:flex;gap:8px;flex-wrap:wrap}
+  .f{font-size:13px;color:var(--sub);background:transparent;border:1px solid var(--line2);padding:6px 14px;border-radius:18px;cursor:pointer;transition:.15s;display:inline-flex;align-items:center;gap:6px}
+  .f:hover{border-color:var(--ink);color:var(--ink)}
+  .f.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+  .f .dotmini{width:7px;height:7px;border-radius:50%}
+  .f .num{font-size:11px;opacity:.6}
+
+  .stream{max-width:760px;margin:0 auto;padding:18px 22px 80px}
+
+  .daysum{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--ink);border-radius:4px;padding:18px 20px;margin-bottom:26px}
+  .daysum .k{font-family:var(--sans);font-size:11px;letter-spacing:1.5px;color:var(--hint);text-transform:uppercase;margin-bottom:8px}
+  .daysum p{font-family:var(--font);font-size:16px;line-height:1.85;color:var(--ink)}
+  .daysum em{font-style:normal;background:linear-gradient(transparent 62%,#fff0a6 62%);padding:0 2px}
+
+  .secline{display:flex;align-items:center;gap:10px;margin:32px 0 14px}
+  .secline .dot{width:9px;height:9px;border-radius:50%;flex:0 0 auto}
+  .secline .lbl{font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.5px;color:var(--ink)}
+  .secline .cnt{font-family:var(--sans);font-size:11px;color:var(--hint)}
+  .secline .ln{flex:1;height:1px;background:var(--line)}
+
+  .card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:18px 20px 16px 22px;margin-bottom:14px;transition:.18s;overflow:hidden}
+  .card:hover{border-color:var(--line2);transform:translateY(-1px)}
+  .card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px}
+  .card.hi::before{background:var(--hi)} .card.mid::before{background:var(--mid)} .card.lo::before{background:var(--lo)}
+
+  .c-row1{display:flex;align-items:center;gap:9px;margin-bottom:9px}
+  .imp{font-family:var(--sans);font-size:10.5px;font-weight:600;padding:2px 7px;border-radius:4px;letter-spacing:.5px;display:inline-flex;align-items:center;gap:4px}
+  .imp::before{content:"";width:6px;height:6px;border-radius:50%}
+  .imp.hi{color:var(--hi);background:#f7e7e3}.imp.hi::before{background:var(--hi)}
+  .imp.mid{color:var(--mid);background:#f7eed8}.imp.mid::before{background:var(--mid)}
+  .imp.lo{color:var(--lo);background:#e9f1df}.imp.lo::before{background:var(--lo)}
+  .chtag{font-family:var(--sans);font-size:11px;color:var(--sub);display:inline-flex;align-items:center;gap:5px}
+  .chtag .cdot{width:7px;height:7px;border-radius:50%;flex:0 0 auto}
+  .src{font-family:var(--sans);font-size:11px;color:var(--hint);margin-left:auto}
+  .xhandle{font-family:var(--sans);font-size:11.5px;font-weight:600;color:var(--c-x);display:inline-flex;align-items:center;gap:5px}
+  .xhandle::before{content:"𝕏";font-size:12px;color:var(--c-x);font-weight:700}
+  .xwho{font-family:var(--sans);font-size:11px;color:var(--hint);margin-left:auto}
+
+  .c-title{font-family:var(--font);font-size:20px;font-weight:600;line-height:1.4;letter-spacing:.3px}
+  .c-sum{font-family:var(--font);font-size:15px;line-height:1.8;color:#403c33;margin-top:8px}
+
+  .c-ta{margin-top:12px;background:#f3f0e8;border-radius:5px;padding:10px 13px;display:flex;gap:9px}
+  .c-ta .lab{font-family:var(--sans);font-size:11px;font-weight:600;color:#7a5a14;background:#f0e2bf;border-radius:4px;padding:2px 7px;height:fit-content;flex:0 0 auto;letter-spacing:.5px}
+  .c-ta .txt{font-family:var(--sans);font-size:13px;line-height:1.65;color:#5a5142}
+
+  .c-foot{display:flex;align-items:center;margin-top:13px;padding-top:11px;border-top:1px dashed var(--line2)}
+  .keep{font-family:var(--sans);font-size:12.5px;color:var(--sub);background:transparent;border:none;cursor:pointer;display:flex;align-items:center;gap:6px;padding:3px 0}
+  .keep .ic{width:15px;height:15px;border:1.5px solid var(--hint);border-radius:4px;display:flex;align-items:center;justify-content:center;transition:.15s}
+  .keep:hover .ic{border-color:var(--saveink)}
+  .keep.kept .ic{background:var(--save);border-color:var(--save)}
+  .keep.kept .ic::after{content:"✓";color:#fff;font-size:11px}
+  .keep.kept{color:var(--saveink)}
+  .link{margin-left:auto;font-family:var(--sans);font-size:12px;color:var(--hint);text-decoration:none}
+  .link:hover{color:var(--ink)}
+
+  .review{position:fixed;right:0;top:0;bottom:0;width:340px;max-width:88vw;background:var(--card);border-left:1px solid var(--line2);transform:translateX(100%);transition:.28s;z-index:30;display:flex;flex-direction:column}
+  .review.open{transform:none;box-shadow:-12px 0 40px rgba(0,0,0,.08)}
+  .rv-h{padding:18px 20px;border-bottom:1px solid var(--line);display:flex;align-items:center}
+  .rv-h h3{font-family:var(--font);font-size:16px;font-weight:600}
+  .rv-h .x{margin-left:auto;cursor:pointer;color:var(--hint);font-size:20px;line-height:1;background:none;border:none}
+  .rv-note{font-family:var(--sans);font-size:11.5px;color:var(--hint);padding:10px 20px;line-height:1.6;border-bottom:1px solid var(--line)}
+  .rv-list{flex:1;overflow-y:auto;padding:8px 14px}
+  .rv-item{border:1px solid var(--line);border-radius:5px;padding:11px 12px;margin-bottom:9px}
+  .rv-item .t{font-family:var(--font);font-size:14px;font-weight:600;line-height:1.4}
+  .rv-item .when{font-family:var(--sans);font-size:11px;color:var(--lo);margin-top:5px;display:flex;align-items:center;gap:5px}
+  .rv-empty{font-family:var(--sans);font-size:13px;color:var(--hint);text-align:center;padding:40px 20px;line-height:1.7}
+  .mask{position:fixed;inset:0;background:rgba(35,33,28,.18);z-index:25;opacity:0;pointer-events:none;transition:.2s}
+  .mask.on{opacity:1;pointer-events:auto}
+
+  .srcbar{max-width:760px;margin:0 auto;padding:0 22px}
+  .srcbox{background:#f1ede4;border:1px solid var(--line);border-radius:6px;padding:13px 16px;font-family:var(--sans);font-size:11.5px;color:var(--sub);line-height:1.7}
+  .srcbox b{color:var(--ink);font-weight:600}
+  .srcbox .miss{color:#b5502f}
+
+  .end{text-align:center;font-family:var(--sans);font-size:11.5px;color:var(--hint);margin-top:24px;line-height:1.7}
+  @media(max-width:560px){.c-title{font-size:18px}.daysum p{font-size:15px}}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="top-in">
+    <div class="mark">識</div>
+    <div>
+      <h1>TA 技术情报</h1>
+      <div class="meta" id="metaLine">为留存而读，不为刷新而读</div>
+    </div>
+    <button class="savebtn" id="openRv">复习清单 <b id="rvCount">0</b></button>
+  </div>
+</div>
+
+<div class="stalebar" id="staleBar" style="display:none">
+  <div class="stalebox"><b>X 登录态已过期</b> —— 本期 X 动态沿用上次抓取的数据。需运行 <b>x_login.py</b> 重新登录一次，下次即可自动更新。</div>
+</div>
+
+<div class="filters" id="filters"></div>
+
+<main class="stream" id="stream"></main>
+
+<div class="mask" id="mask"></div>
+<aside class="review" id="review">
+  <div class="rv-h"><h3>复习清单</h3><button class="x" id="closeRv">×</button></div>
+  <div class="rv-note">收藏的卡片会进入间隔重复队列：1天 → 7天 → 14天 → 30天。这是和普通日报最大的区别——读过不等于记住。</div>
+  <div class="rv-list" id="rvList"><div class="rv-empty" id="rvEmpty">还没有收藏。<br>读到"该停下精读"的卡片时，点一下"收藏入复习"。</div></div>
+</aside>
+
+<!-- 数据层：自动化每天只重写这一个文件 -->
+<script>
+// daily-intel 数据层 —— 由 run.py 自动生成，请勿手改。
+// 骨架 index.html 永不动；此文件每天重写。
+// 排序：渲染引擎按 imp(hi>mid>lo) + rank + 日期 自动排，cards 顺序无所谓。
+
+window.INTEL_DATA = {
+  "date": "2026年12月9日 · 周三",
+  "tagline": "为留存而读，不为刷新而读",
+  "todayHtml": "今天值得停下精读的有：<em>GS-Filter 抗锯齿高斯泼溅</em> / <em>神经纹理压缩可字节压缩</em> / <em>单图自动场景布光</em>。其余按重要性自动排序，红色优先。",
+  "channels": [
+    {
+      "key": "x",
+      "name": "X 动态",
+      "color": "#8a4fb0",
+      "desc": "你关注的大佬 · 近期本人发布"
+    },
+    {
+      "key": "tech",
+      "name": "游戏技术",
+      "color": "#6a52a3",
+      "desc": "虚幻 / 实时渲染 / 美术工作流"
+    },
+    {
+      "key": "flow",
+      "name": "TA 工作流",
+      "color": "#b06a2e",
+      "desc": "Tech-Artists 论坛 · 工具/管线实操"
+    },
+    {
+      "key": "biz",
+      "name": "游戏行业",
+      "color": "#3f8a6e",
+      "desc": "工作室 / 商业 / 发行"
+    },
+    {
+      "key": "gfx",
+      "name": "图形学前沿",
+      "color": "#2f7d8a",
+      "desc": "arXiv / SIGGRAPH 论文"
+    },
+    {
+      "key": "ai",
+      "name": "AI 技术",
+      "color": "#3b6fb0",
+      "desc": "仅保留与游戏/实时/3D 相关"
+    }
+  ],
+  "cards": [
+    {
+      "cat": "x",
+      "imp": "hi",
+      "rank": 2,
+      "title": "Looman加Nanite优化课",
+      "sum": "Tom Looman 给优化课新增两节 Nanite 课：拆解 kitbash 网格 overdraw 与 500 个空 Shading Bin 修复。",
+      "ta": "原文是 Nanite VisBuffer/overdraw 与 Shading Bin 优化实战，与你正在做的 Nanite A/B 性能对比直接相关。",
+      "handle": "@t_looman",
+      "who": "Tom Looman · 06-25",
+      "url": "https://x.com/t_looman/status/2070126139482247654"
+    },
+    {
+      "cat": "x",
+      "imp": "hi",
+      "title": "UE5.8正式发布带AI集成",
+      "sum": "UE5.8 上线，终端内 Claude/Codex 经 MCP 全控编辑器，可摆放道具、程序化生成城市、调灯光。",
+      "ta": "原文是 UE5.8 发布及 AI 接入编辑器，含程序化生成与 MCP 控制，与你用 MCP 跑 UE 工作流直接相关。",
+      "handle": "@SebAaltonen",
+      "who": "转发 · 06-17",
+      "url": "https://x.com/Grummz/status/2067322819814527179"
+    },
+    {
+      "cat": "x",
+      "imp": "hi",
+      "title": "UE5.8实验性网格地形",
+      "sum": "UE5.8 新增实验性 Mesh Terrain，不再受限高度图，支持世界分区流送与协作分块。",
+      "ta": "原文是 UE5.8 Mesh Terrain 实验特性，摆脱 heightfield 限制，与你的地形导入/植被填充管线直接相关。",
+      "handle": "@SebAaltonen",
+      "who": "转发 · 06-17",
+      "url": "https://x.com/UnrealEngine/status/2067249231887225179"
+    },
+    {
+      "cat": "x",
+      "imp": "hi",
+      "title": "单图生成完整3D几何",
+      "sum": "World Tracing：输入一张图，物体/场景/动态世界以完整几何浮现，每点追溯回像素。",
+      "ta": "原文是单图到完整3D几何的生成，若稳定，对快速搭场景白模和资产原型有直接价值。",
+      "handle": "@BenMildenhall",
+      "who": "Ben Mildenhall · 06-12",
+      "url": "https://x.com/HaoZhang623/status/2065455226791002472"
+    },
+    {
+      "cat": "x",
+      "imp": "mid",
+      "title": "World Labs放三篇3D生成",
+      "sum": "Ben Mildenhall 团队一次分享三篇新论文，借大规模生成模型与 2D 先验生成 3D 内容。",
+      "ta": "原文是借 2D 先验做 3D 内容生成的三篇研究，与你关注的程序化/AI 辅助资产生成方向相关。",
+      "handle": "@BenMildenhall",
+      "who": "Ben Mildenhall · 06-12",
+      "url": "https://x.com/theworldlabs/status/2065466830052098058"
+    },
+    {
+      "cat": "x",
+      "imp": "mid",
+      "title": "Epic布道师呼吁设性能岗",
+      "sum": "Ari Arnbjörnsson 在 Unreal Fest 见到职衔含 Performance 的人，呼吁工作室专设性能优化岗。",
+      "ta": "原文是 Epic 布道师主张把性能优化制度化、贯穿研发全程，做引擎性能调优时值得参考其团队配置观点。",
+      "handle": "@flassari",
+      "who": "Ari Arnbjörnsson · 06-24",
+      "url": "https://x.com/flassari/status/2069690018059211176"
+    },
+    {
+      "cat": "x",
+      "imp": "mid",
+      "title": "Codex群驱动机器人研究",
+      "sum": "Jim Fan 发布 ENPIRE：给 8 个 Codex agent 一队机器人加 GPU 和 token 预算自主解任务。",
+      "ta": "原文是 AI agent 集群自主驱动真实机器人的实验，关注 AI 进开发/生产管线的可看其调度思路。",
+      "handle": "@DrJimFan",
+      "who": "Jim Fan · 06-16",
+      "url": "https://x.com/DrJimFan/status/2066921736369766762"
+    },
+    {
+      "cat": "x",
+      "imp": "lo",
+      "title": "Gemini视频模型登顶Arena",
+      "sum": "Gemini Omni Flash 在 Video Arena 文生/图生视频双榜登顶，文生视频大幅领先 Veo 3.1。",
+      "ta": "原文是视频生成模型榜单更新，视频生成迭代速度可作为 AI 生成素材能力上限的参照。",
+      "handle": "@poolio",
+      "who": "Ben Poole · 06-11",
+      "url": "https://x.com/arena/status/2065112147093545333"
+    },
+    {
+      "cat": "gfx",
+      "imp": "hi",
+      "rank": 1,
+      "title": "GS-Filter 抗锯齿高斯泼溅",
+      "sum": "提出神经滤波方案，抑制3DGS在焦距或距离变化时的针状伪影。",
+      "ta": "3DGS实时渲染的锯齿伪影是落地痛点，滤波思路可直接借鉴到你的植被泼溅管线。",
+      "src": "arXiv · cs.GR · 12-08",
+      "url": "https://arxiv.org/abs/2612.12680v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "hi",
+      "rank": 2,
+      "title": "神经纹理压缩可字节压缩",
+      "sum": "提出可字节压缩的特征网格，降低游戏高分辨率纹理包体。",
+      "ta": "直击游戏包体与纹理内存，NTC在引擎内的两种部署方式值得细读。",
+      "src": "arXiv · cs.GR · 12-08",
+      "url": "https://arxiv.org/abs/2612.12666v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "hi",
+      "rank": 3,
+      "title": "单图自动场景布光",
+      "sum": "用图像模型给未打光渲染视图打光，再反解出可复现的灯光。",
+      "ta": "把布光从手工迭代变成反解问题，对场景灯光工具链有直接启发。",
+      "src": "arXiv · cs.GR · 12-08",
+      "url": "https://arxiv.org/abs/2612.12511v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "实时生成式渲染新框架",
+      "sum": "EdenLive 支持从任意视觉参考做实时生成式渲染。",
+      "ta": "实时生成式渲染若成立，会重塑材质与后处理的表现边界，值得跟踪。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.11880"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "稀疏化实现实时视频编辑",
+      "sum": "面向 Minimax-H3 的稀疏化方案，推动实时视频编辑。",
+      "ta": "稀疏化是实时化的通用杠杆，可对照你 Niagara 与后处理的性能取舍。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.13358"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "逐射线深度增强前馈3DGS",
+      "sum": "用逐射线深度分布改进前馈式3D高斯泼溅渲染质量。",
+      "ta": "前馈3DGS的渲染质量提升，与程序化植被的泼溅表达路线相关。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.13496"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "稀疏航拍生成城市网格",
+      "sum": "MetroMesh 通过几何锚定的掩码体素补全，从稀疏航拍生成城市网格。",
+      "ta": "城市级程序化生成与体素补全，对大规模场景搭建工具有参考价值。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.13005"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "真实捕捉转可交互世界",
+      "sum": "SimNet++ 从真实场景重建几何与物理结构，生成可交互世界。",
+      "ta": "几何加物理结构的联合重建，是程序化场景与物理交互的交叉点。",
+      "src": "arXiv · cs.GR · 12-08",
+      "url": "https://arxiv.org/abs/2612.13621v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "3D场景可迁移编辑方向",
+      "sum": "TAG-Edit3D 用自适应几何引导学习可迁移的3D场景编辑方向。",
+      "ta": "单参考图跨视角编辑，关注其如何保持几何与无关内容不变。",
+      "src": "arXiv · cs.GR · 12-08",
+      "url": "https://arxiv.org/abs/2612.13320v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "任意亏格网格多立方体分割",
+      "sum": "提出面向任意亏格网格的鲁棒多立方体分割流水线。",
+      "ta": "多立方体映射是硬表面重拓扑基础，工具链层面可速览。",
+      "src": "arXiv · cs.GR · 12-07",
+      "url": "https://arxiv.org/abs/2612.12154v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "频谱追踪加速扩散采样",
+      "sum": "用频谱追踪替代手工选频，加速扩散模型渐进分辨率采样。",
+      "ta": "扩散加速偏AI生成侧，与实时渲染管线关联有限，速览即可。",
+      "src": "arXiv · cs.GR · 12-07",
+      "url": "https://arxiv.org/abs/2612.12113v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "视觉程序统一视频生成控制",
+      "sum": "Program2Video 用视觉程序作为统一词汇，实现可控视频生成。",
+      "ta": "程序化控制思路与你的程序化生成工作流同源，可看其控制粒度。",
+      "src": "arXiv · cs.GR · 12-08",
+      "url": "https://arxiv.org/abs/2612.13678v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "端侧高效图像生成编辑",
+      "sum": "DreamLite2 用混合扩散Transformer实现端侧图像生成与编辑。",
+      "ta": "端侧效率优化思路可参考，但与引擎渲染无直接关系。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.12225"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "世界模型需要多少记忆",
+      "sum": "探讨世界模型所需记忆容量的问题。",
+      "ta": "世界模型记忆机制偏研究，暂与实时渲染管线距离较远。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.13504"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "单步扩散动态高斯混合",
+      "sum": "GauBlend 用单步扩散构建动态高斯混合，实现单样本可动头部头像。",
+      "ta": "高斯混合加扩散的组合，对角色类泼溅表达有间接参考。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.38753"
+    },
+    {
+      "cat": "flow",
+      "imp": "mid",
+      "title": "Blender 复刻旗帜VFX",
+      "sum": "分享快速制作发光飘动旗帜动画的 Blender 教程。",
+      "ta": "发光飘动旗帜的做法可直接迁移到植被风动与发光特效的快速原型。",
+      "src": "80 Level · 12-09",
+      "url": "https://80.lv/articles/learn-to-recreate-elreda-s-flag-vfx-from-the-zenless-zone-zero-prophecy-music-video/"
+    },
+    {
+      "cat": "flow",
+      "imp": "mid",
+      "title": "免费蜘蛛侠漫画着色器",
+      "sum": "作者免费发布受蜘蛛侠宇宙启发的 Blender 漫画着色器。",
+      "ta": "风格化着色器是材质表现的好样本，可拆解其描边与色阶实现。",
+      "src": "80 Level · 12-09",
+      "url": "https://80.lv/articles/grab-this-free-spider-verse-inspired-comic-shader-for-blender/"
+    },
+    {
+      "cat": "flow",
+      "imp": "lo",
+      "title": "Clip Studio 可画3D头部",
+      "sum": "Clip Studio Paint 更新支持直接在3D头部模型上绘制。",
+      "ta": "3D贴图绘制流程改进，对角色纹理工作流有小幅参考。",
+      "src": "80 Level · 12-09",
+      "url": "https://80.lv/articles/clip-studio-paint-s-latest-update-lets-you-paint-on-3d-head-models/"
+    },
+    {
+      "cat": "flow",
+      "imp": "lo",
+      "title": "UE 助力叙事设计师作品集",
+      "sum": "案例讲述叙事设计师如何借虚幻引擎扩展技能、打造作品集。",
+      "ta": "偏职业成长向，可速览了解 UE 在非技术岗的用法。",
+      "src": "Game Developer · 12-08",
+      "url": "https://www.gamedeveloper.com/programming/how-unreal-engine-helped-this-narrative-designer-build-a-strong-portfolio-piece"
+    },
+    {
+      "cat": "biz",
+      "imp": "mid",
+      "title": "育碧开发者暗藏反AI信息",
+      "sum": "《雷曼》新作内含隐藏代码，触发抗议用AI取代人类开发者的文本。",
+      "ta": "反映一线开发者对AI的态度，值得留意团队协作与工具引入的舆情。",
+      "src": "Game Developer · 12-08",
+      "url": "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title"
+    },
+    {
+      "cat": "biz",
+      "imp": "mid",
+      "title": "Pardo 工作室上线即关停",
+      "sum": "Rob Pardo 创立的 Bonfire Studios 在首作发售11天后宣布关闭。",
+      "ta": "十年老将工作室速亡，提醒关注项目风险与团队稳定性。",
+      "src": "Game Developer · 12-08",
+      "url": "https://www.gamedeveloper.com/pc/blizzard-vet-rob-pardo-s-studio-announces-shutdown-eleven-days-after-game-launch"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "索尼设定光盘订单终期",
+      "sum": "据报道索尼为新 PlayStation 光盘订单设定最终日期。",
+      "ta": "实体媒介退场影响包体与资产分发策略，可速览。",
+      "src": "80 Level · 12-09",
+      "url": "https://80.lv/articles/sony-reportedly-sets-final-date-for-new-playstation-disc-orders/"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "GTA6 领跑 BAFTA 提名",
+      "sum": "GTA6 获 BAFTA 游戏奖17个奖项中11项提名。",
+      "ta": "行业风向标，速览即可，无技术信息。",
+      "src": "80 Level · 12-09",
+      "url": "https://80.lv/articles/gta-6-gets-nominated-in-11-out-of-17-bafta-games-awards-2027-categories/"
+    }
+  ],
+  "flashbackTitle": "",
+  "sources": {
+    "ok": [
+      "Unreal Engine",
+      "NVIDIA",
+      "PlayStation Blog",
+      "AMD GPUOpen",
+      "arXiv · cs.GR",
+      "HuggingFace",
+      "80 Level",
+      "Game Developer",
+      "Tech-Artists",
+      "X（沿用上次本机抓取）"
+    ],
+    "missed": "未覆盖：Blender 开发博客。"
+  },
+  "xStale": false
+};
+
+</script>
+
+<script>
+// ============ 渲染引擎：读 INTEL_DATA 动态生成页面 ============
+(function(){
+  const D = window.INTEL_DATA || {cards:[],channels:[],sources:{ok:[],missed:""}};
+  const esc = s => String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+  const impLabel = {hi:"停下精读", mid:"值得关注", lo:"速览"};
+
+  // 顶部日期
+  document.getElementById('metaLine').textContent = (D.date? D.date+" · " : "") + (D.tagline||"为留存而读，不为刷新而读");
+
+  // X 过期提示
+  if(D.xStale) document.getElementById('staleBar').style.display = 'block';
+
+  // 频道定义查表（用于卡片上的领域小标签）
+  const chMap = {};
+  D.channels.forEach(ch=>{ chMap[ch.key]=ch; });
+
+  // ---- 主排序：重要性优先（hi>mid>lo），同档内按日期新→旧 ----
+  // total / 频道计数都只统计「今日」卡片，回顾(flashback)卡不计入。
+  const total = D.cards.filter(c=>!c.flashback).length;
+  const impRank = {hi:0, mid:1, lo:2};
+  // 从 src / who 里提取 "MM-DD" 做日期排序键；无日期的排在同档末尾
+  function dateKey(c){
+    const s = (c.who||c.src||"");
+    const m = s.match(/(\d{1,2})-(\d{1,2})/);
+    if(!m) return -1;                       // 无日期：最旧
+    return parseInt(m[1],10)*100 + parseInt(m[2],10);
+  }
+  const ordered = D.cards.map((c,i)=>({c,i})).sort((a,b)=>{
+    const ra=impRank[a.c.imp]??1, rb=impRank[b.c.imp]??1;
+    if(ra!==rb) return ra-rb;               // 1) 重要性档：hi>mid>lo
+    // 2) 「今日头条」手动置顶：rank 越小越靠前（没填 rank 的视为很大）
+    const ka = (a.c.rank==null?9999:a.c.rank), kb=(b.c.rank==null?9999:b.c.rank);
+    if(ka!==kb) return ka-kb;
+    const da=dateKey(a.c), db=dateKey(b.c);
+    if(da!==db) return db-da;               // 3) 日期新→旧
+    return a.i-b.i;                          // 4) 原始顺序兜底（稳定）
+  }).map(x=>x.c);
+
+  // 频道计数（过滤条仍按频道，保留领域检索入口）
+  const byCat = {};
+  D.cards.forEach(c=>{ if(!c.flashback) (byCat[c.cat] = byCat[c.cat]||[]).push(c); });
+  const activeChannels = D.channels.filter(ch => (byCat[ch.key]||[]).length>0);
+
+  // 重要性分档计数（用于分档分隔线）
+  const impLabelMap = {hi:"停下精读", mid:"值得关注", lo:"速览快讯"};
+  const impDescMap  = {hi:"今天最该花时间的几条", mid:"扫到再决定要不要展开", lo:"知道有这回事即可"};
+  const impColorMap = {hi:"#c2452f", mid:"#c98a1e", lo:"#5f8a3a"};
+
+  // ---- 过滤条 ----
+  const filters = document.getElementById('filters');
+  let fhtml = `<button class="f on" data-f="all">全部 <span class="num">${total}</span></button>`;
+  activeChannels.forEach(ch=>{
+    fhtml += `<button class="f" data-f="${ch.key}"><span class="dotmini" style="background:${ch.color}"></span>${esc(ch.name)} <span class="num">${byCat[ch.key].length}</span></button>`;
+  });
+  fhtml += `<button class="f" data-f="kept">★ 已收藏</button>`;
+  filters.innerHTML = fhtml;
+
+  // ---- 卡片渲染 ----
+  function cardHtml(c){
+    const imp = c.imp||"mid";
+    const ch = chMap[c.cat] || {name:"", color:"#a8a294"};
+    // 领域小标签：色点 + 频道名，放在重要性徽标右边，让一眼知道这条属于哪个领域
+    const chTag = `<span class="chtag"><span class="cdot" style="background:${ch.color}"></span>${esc(ch.name)}</span>`;
+    // 来源行：X 卡片用 handle 样式，网页源用 .src
+    let metaRow;
+    if(c.handle){
+      metaRow = `<span class="xhandle">${esc(c.handle)}</span><span class="xwho">${esc(c.who||"")}</span>`;
+    }else{
+      metaRow = `<span class="src">${esc(c.src||"")}</span>`;
+    }
+    return `<article class="card ${imp}${c.flashback?' isFlashback':''}" data-cat="${c.cat}" data-flashback="${c.flashback?1:0}">
+      <div class="c-row1"><span class="imp ${imp}">${impLabel[imp]||"值得关注"}</span>${chTag}${metaRow}</div>
+      <div class="c-title">${esc(c.title)}</div>
+      <div class="c-sum">${esc(c.sum)}</div>
+      <div class="c-ta"><span class="lab">TA 视角</span><span class="txt">${esc(c.ta)}</span></div>
+      <div class="c-foot"><button class="keep"><span class="ic"></span>收藏入复习</button><a class="link" href="${esc(c.url||'#')}" target="_blank">原文 ↗</a></div>
+    </article>`;
+  }
+
+  const stream = document.getElementById('stream');
+  let html = "";
+
+  // 今日一句
+  if(D.todayHtml){
+    html += `<div class="daysum" data-cat="sum"><div class="k">今日一句</div><p>${D.todayHtml}</p></div>`;
+  }
+
+  // 按重要性分档渲染（默认视图）：hi → mid → lo，每档一条分隔线，档内已按日期新→旧
+  // 回顾卡片(flashback)不参与三档，单独成栏放最后。
+  ["hi","mid","lo"].forEach(level=>{
+    const list = ordered.filter(c=>!c.flashback && (c.imp||"mid")===level);
+    if(!list.length) return;
+    html += `<div class="secline" data-imp="${level}"><span class="dot" style="background:${impColorMap[level]}"></span><span class="lbl">${impLabelMap[level]}</span><span class="cnt">${list.length} 条 · ${impDescMap[level]}</span><span class="ln"></span></div>`;
+    list.forEach(c=> html += cardHtml(c));
+  });
+
+  // 回顾栏：今日新增少时，run.py 会补几条「前几天最爆的」并打 flashback 标记
+  const fbList = ordered.filter(c=>c.flashback);
+  if(fbList.length){
+    const fbTitle = D.flashbackTitle || "来回顾下前几天的";
+    html += `<div class="secline flashback" data-imp="flashback"><span class="dot" style="background:#9a6cff"></span><span class="lbl">${esc(fbTitle)}</span><span class="cnt">${fbList.length} 条 · 趁手感还在，复习一遍</span><span class="ln"></span></div>`;
+    fbList.forEach(c=> html += cardHtml(c));
+  }
+
+  // 信息源说明
+  if(D.sources){
+    const ok = (D.sources.ok||[]).map(esc).join(" · ");
+    html += `<div class="srcbar"><div class="srcbox"><b>本期信息源（${(D.sources.ok||[]).length} 个抓取成功）：</b>${ok}`;
+    if(D.sources.missed) html += `<br><span class="miss">未覆盖：${esc(D.sources.missed)}</span>`;
+    html += `</div></div>`;
+  }
+
+  html += `<div class="end">今日 ${total} 条 · 按重要性排序，最该停下的在最前；卡片上的色点标注所属领域<br>内容均来自原媒体，本站仅作摘要整理与回链</div>`;
+  stream.innerHTML = html;
+
+  // ============ 交互：过滤 / 收藏 / 复习抽屉（与原版逻辑一致） ============
+  const cards = ()=>[...document.querySelectorAll('.card')];
+  const seclines = ()=>[...document.querySelectorAll('.secline')];
+  const srcbar = document.querySelector('.srcbar');
+  const daysum = document.querySelector('.daysum');
+
+  filters.addEventListener('click',e=>{
+    const b=e.target.closest('.f'); if(!b)return;
+    [...filters.children].forEach(x=>x.classList.toggle('on',x===b));
+    const f=b.dataset.f;
+    cards().forEach(c=>{
+      const isFb = c.dataset.flashback==='1';
+      let show;
+      if(isFb){
+        // 回顾卡只在「全部」和「已收藏(且已收藏)」视图露出，不混进具体频道筛选
+        show = f==='all' ? true : f==='kept' ? c.classList.contains('isKept') : false;
+      }else{
+        show = f==='all' ? true : f==='kept' ? c.classList.contains('isKept') : c.dataset.cat===f;
+      }
+      c.style.display = show ? '' : 'none';
+    });
+    // 分隔线是「重要性分档」：只在「全部」视图显示；点频道/已收藏时隐藏，卡片连续平铺
+    seclines().forEach(s=>{ s.style.display = (f==='all') ? 'flex' : 'none'; });
+    if(daysum) daysum.style.display = (f==='all')?'block':'none';
+    if(srcbar) srcbar.style.display = (f==='all')?'block':'none';
+  });
+
+  const rvList=document.getElementById('rvList'), rvEmpty=document.getElementById('rvEmpty'), rvCount=document.getElementById('rvCount');
+  let kept=0;
+  document.querySelectorAll('.keep').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      const card=btn.closest('.card');
+      const on=btn.classList.toggle('kept');
+      card.classList.toggle('isKept',on);
+      btn.lastChild.textContent = on? ' 已在复习队列' : '收藏入复习';
+      if(on){
+        kept++;
+        const t=card.querySelector('.c-title').textContent;
+        const div=document.createElement('div');
+        div.className='rv-item'; div.dataset.title=t;
+        div.innerHTML='<div class="t">'+t+'</div><div class="when">● 下次回看：明天</div>';
+        rvList.appendChild(div);
+      }else{
+        kept--;
+        const t=card.querySelector('.c-title').textContent;
+        const it=[...rvList.querySelectorAll('.rv-item')].find(x=>x.dataset.title===t);
+        if(it) it.remove();
+      }
+      rvCount.textContent=kept;
+      rvEmpty.style.display = kept? 'none':'block';
+    });
+  });
+
+  const review=document.getElementById('review'), mask=document.getElementById('mask');
+  const open=()=>{review.classList.add('open');mask.classList.add('on')};
+  const close=()=>{review.classList.remove('open');mask.classList.remove('on')};
+  document.getElementById('openRv').onclick=open;
+  document.getElementById('closeRv').onclick=close;
+  mask.onclick=close;
+})();
+</script>
+</body>
+</html>
