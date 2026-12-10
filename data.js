@@ -3,9 +3,9 @@
 // 排序：渲染引擎按 imp(hi>mid>lo) + rank + 日期 自动排，cards 顺序无所谓。
 
 window.INTEL_DATA = {
-  "date": "2026年12月9日 · 周三",
+  "date": "2026年12月10日 · 周四",
   "tagline": "为留存而读，不为刷新而读",
-  "todayHtml": "今天值得停下精读的有：<em>GS-Filter 抗锯齿高斯泼溅</em> / <em>神经纹理压缩可字节压缩</em> / <em>单图自动场景布光</em>。其余按重要性自动排序，红色优先。",
+  "todayHtml": "今天值得停下精读的有：<em>AMD开源四面体笼渲染</em> / <em>智能体闭环做Real2Sim</em> / <em>生成网格自动重拓扑</em>。其余按重要性自动排序，红色优先。",
   "channels": [
     {
       "key": "x",
@@ -130,211 +130,193 @@ window.INTEL_DATA = {
       "cat": "gfx",
       "imp": "hi",
       "rank": 1,
-      "title": "GS-Filter 抗锯齿高斯泼溅",
-      "sum": "提出神经滤波方案，抑制3DGS在焦距或距离变化时的针状伪影。",
-      "ta": "3DGS实时渲染的锯齿伪影是落地痛点，滤波思路可直接借鉴到你的植被泼溅管线。",
-      "src": "arXiv · cs.GR · 12-08",
-      "url": "https://arxiv.org/abs/2612.12680v1"
+      "title": "AMD开源四面体笼渲染",
+      "sum": "AMD WorldMotion TetCageAPI 源码上线 GPUOpen，含两个笼构建器与五个光追示例。",
+      "ta": "动画几何的四面体笼包裹可用于形变代理与碰撞，DX/Vulkan 光追示例可直接对照实现。",
+      "src": "AMD GPUOpen · 12-09",
+      "url": "https://gpuopen.com/learn/amd-worldmotion-tetcageapi/"
     },
     {
-      "cat": "gfx",
+      "cat": "ai",
       "imp": "hi",
       "rank": 2,
-      "title": "神经纹理压缩可字节压缩",
-      "sum": "提出可字节压缩的特征网格，降低游戏高分辨率纹理包体。",
-      "ta": "直击游戏包体与纹理内存，NTC在引擎内的两种部署方式值得细读。",
-      "src": "arXiv · cs.GR · 12-08",
-      "url": "https://arxiv.org/abs/2612.12666v1"
+      "title": "智能体闭环做Real2Sim",
+      "sum": "AHa-3D 让编码智能体写 Blender 程序，渲染比对后迭代修正，实现照片视频重建场景。",
+      "ta": "程序化场景生成的新范式：渲染-比对-编辑闭环，可借鉴到工具链自动搭建与验证。",
+      "src": "arXiv · cs.GR · 12-09",
+      "url": "https://arxiv.org/abs/2612.15487v1"
     },
     {
       "cat": "gfx",
       "imp": "hi",
       "rank": 3,
-      "title": "单图自动场景布光",
-      "sum": "用图像模型给未打光渲染视图打光，再反解出可复现的灯光。",
-      "ta": "把布光从手工迭代变成反解问题，对场景灯光工具链有直接启发。",
-      "src": "arXiv · cs.GR · 12-08",
-      "url": "https://arxiv.org/abs/2612.12511v1"
+      "title": "生成网格自动重拓扑",
+      "sum": "LCQRemesh 为动画做环线约束的四边面重网格，把稠密三角网格转成可动画拓扑。",
+      "ta": "直击生成资产落地痛点：边环约束的四边化是绑定与形变的前置，值得评估接入管线。",
+      "src": "arXiv · cs.GR · 12-09",
+      "url": "https://arxiv.org/abs/2612.14255v1"
     },
     {
       "cat": "gfx",
       "imp": "mid",
-      "title": "实时生成式渲染新框架",
-      "sum": "EdenLive 支持从任意视觉参考做实时生成式渲染。",
-      "ta": "实时生成式渲染若成立，会重塑材质与后处理的表现边界，值得跟踪。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.11880"
+      "title": "紧凑高斯体可视化",
+      "sum": "VolGauss 学习紧凑高斯表示，相机导航高效渲染且快速响应传输函数编辑。",
+      "ta": "体渲染的表示与传输函数交互思路，可参考其自适应分配策略。",
+      "src": "arXiv · cs.GR · 12-09",
+      "url": "https://arxiv.org/abs/2612.15337v1"
     },
     {
       "cat": "gfx",
       "imp": "mid",
-      "title": "稀疏化实现实时视频编辑",
-      "sum": "面向 Minimax-H3 的稀疏化方案，推动实时视频编辑。",
-      "ta": "稀疏化是实时化的通用杠杆，可对照你 Niagara 与后处理的性能取舍。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.13358"
+      "title": "辐射度求解新解法",
+      "sum": "提出两种确定性辐射度求解方法，含可证明收敛的负光遮挡处理。",
+      "ta": "全局光照离线/预计算方向的数学进展，关注负光遮挡收敛性对漫反射 GI 的意义。",
+      "src": "arXiv · cs.GR · 12-09",
+      "url": "https://arxiv.org/abs/2612.14693v1"
     },
     {
       "cat": "gfx",
       "imp": "mid",
-      "title": "逐射线深度增强前馈3DGS",
-      "sum": "用逐射线深度分布改进前馈式3D高斯泼溅渲染质量。",
-      "ta": "前馈3DGS的渲染质量提升，与程序化植被的泼溅表达路线相关。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.13496"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "稀疏航拍生成城市网格",
-      "sum": "MetroMesh 通过几何锚定的掩码体素补全，从稀疏航拍生成城市网格。",
-      "ta": "城市级程序化生成与体素补全，对大规模场景搭建工具有参考价值。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.13005"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "真实捕捉转可交互世界",
-      "sum": "SimNet++ 从真实场景重建几何与物理结构，生成可交互世界。",
-      "ta": "几何加物理结构的联合重建，是程序化场景与物理交互的交叉点。",
-      "src": "arXiv · cs.GR · 12-08",
-      "url": "https://arxiv.org/abs/2612.13621v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "3D场景可迁移编辑方向",
-      "sum": "TAG-Edit3D 用自适应几何引导学习可迁移的3D场景编辑方向。",
-      "ta": "单参考图跨视角编辑，关注其如何保持几何与无关内容不变。",
-      "src": "arXiv · cs.GR · 12-08",
-      "url": "https://arxiv.org/abs/2612.13320v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "任意亏格网格多立方体分割",
-      "sum": "提出面向任意亏格网格的鲁棒多立方体分割流水线。",
-      "ta": "多立方体映射是硬表面重拓扑基础，工具链层面可速览。",
-      "src": "arXiv · cs.GR · 12-07",
-      "url": "https://arxiv.org/abs/2612.12154v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "频谱追踪加速扩散采样",
-      "sum": "用频谱追踪替代手工选频，加速扩散模型渐进分辨率采样。",
-      "ta": "扩散加速偏AI生成侧，与实时渲染管线关联有限，速览即可。",
-      "src": "arXiv · cs.GR · 12-07",
-      "url": "https://arxiv.org/abs/2612.12113v1"
+      "title": "高斯子空间形变重建",
+      "sum": "Evolving Gaussian Subspace 用自适应蒙皮权重做基于物理的形变重建逆仿真。",
+      "ta": "低维子空间加速逆仿真，蒙皮权重自适应思路对形变代理有参考价值。",
+      "src": "arXiv · cs.GR · 12-09",
+      "url": "https://arxiv.org/abs/2612.14247v1"
     },
     {
       "cat": "ai",
       "imp": "mid",
-      "title": "视觉程序统一视频生成控制",
-      "sum": "Program2Video 用视觉程序作为统一词汇，实现可控视频生成。",
-      "ta": "程序化控制思路与你的程序化生成工作流同源，可看其控制粒度。",
-      "src": "arXiv · cs.GR · 12-08",
-      "url": "https://arxiv.org/abs/2612.13678v1"
+      "title": "3D重建智能体基准",
+      "sum": "AgentReconArena 评测 VLM 智能体做 3D 重建，输出可编辑物体组成的结构化场景。",
+      "ta": "关注其评测维度：可编辑结构化场景正是内容生产管线想要的输出形态。",
+      "src": "arXiv · cs.GR · 12-09",
+      "url": "https://arxiv.org/abs/2612.15179v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "高斯头部风格化编辑",
+      "sum": "Editability Map 引导 4D 高斯头部替身形变，保留身份与表情动作做风格迁移。",
+      "ta": "风格化与动作保真的解耦手段，对角色资产风格化流程有借鉴。",
+      "src": "arXiv · cs.GR · 12-09",
+      "url": "https://arxiv.org/abs/2612.14733v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "高斯泼溅不确定性校准",
+      "sum": "为 3D 高斯泼溅做保形不确定性校准，量化重建结果的置信度。",
+      "ta": "扫描资产质量评估可用置信度做筛选，减少人工挑拣。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.15426"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "参考图驱动仿真渲染",
+      "sum": "RobotDLSS 从参考图像做 sim-to-real 渲染迁移。",
+      "ta": "仿真到真实的渲染域迁移思路，与实时渲染降噪/超分命名相近但目标不同，注意区分。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.14021"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "具身仿真200倍加速",
+      "sum": "SpatialRT 为照片级具身仿真提供超 200 倍加速。",
+      "ta": "大规模仿真吞吐优化思路，可关注其加速结构设计。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.14607"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "掩码几何世界模型",
+      "sum": "MaskWM 以掩码派生几何做物体中心的世界建模。",
+      "ta": "物体级几何表示对场景程序化搭建与可编辑性有启发。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.07627"
     },
     {
       "cat": "ai",
       "imp": "lo",
-      "title": "端侧高效图像生成编辑",
-      "sum": "DreamLite2 用混合扩散Transformer实现端侧图像生成与编辑。",
-      "ta": "端侧效率优化思路可参考，但与引擎渲染无直接关系。",
+      "title": "场景图引导视频扩散",
+      "sum": "用场景图引导视频扩散模型生成。",
+      "ta": "结构化条件控制生成的思路，速览即可。",
       "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.12225"
+      "url": "https://huggingface.co/papers/2611.37241"
     },
     {
       "cat": "ai",
       "imp": "lo",
-      "title": "世界模型需要多少记忆",
-      "sum": "探讨世界模型所需记忆容量的问题。",
-      "ta": "世界模型记忆机制偏研究，暂与实时渲染管线距离较远。",
+      "title": "文生图扩散蒸馏新法",
+      "sum": "条件吸引与边缘排斥的扩散蒸馏方法。",
+      "ta": "蒸馏加速方向，与实时生成相关但非直接管线技术。",
       "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.13504"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "单步扩散动态高斯混合",
-      "sum": "GauBlend 用单步扩散构建动态高斯混合，实现单样本可动头部头像。",
-      "ta": "高斯混合加扩散的组合，对角色类泼溅表达有间接参考。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.38753"
+      "url": "https://huggingface.co/papers/2612.14481"
     },
     {
       "cat": "flow",
       "imp": "mid",
-      "title": "Blender 复刻旗帜VFX",
-      "sum": "分享快速制作发光飘动旗帜动画的 Blender 教程。",
-      "ta": "发光飘动旗帜的做法可直接迁移到植被风动与发光特效的快速原型。",
-      "src": "80 Level · 12-09",
-      "url": "https://80.lv/articles/learn-to-recreate-elreda-s-flag-vfx-from-the-zenless-zone-zero-prophecy-music-video/"
+      "title": "迪士尼机器人步态框架",
+      "sum": "StyleWarp 用少量动画师手作步态循环生成可控速度的风格化运动。",
+      "ta": "少量动画样本驱动程序化运动，与动画/程序化生成工具链思路相通。",
+      "src": "80 Level · 12-10",
+      "url": "https://80.lv/articles/disney-research-develops-new-framework-for-more-controllable-robot-movement/"
     },
     {
       "cat": "flow",
       "imp": "mid",
-      "title": "免费蜘蛛侠漫画着色器",
-      "sum": "作者免费发布受蜘蛛侠宇宙启发的 Blender 漫画着色器。",
-      "ta": "风格化着色器是材质表现的好样本，可拆解其描边与色阶实现。",
-      "src": "80 Level · 12-09",
-      "url": "https://80.lv/articles/grab-this-free-spider-verse-inspired-comic-shader-for-blender/"
+      "title": "18K三角面榴弹发射器",
+      "sum": "作者详解 18,000 三角面 M79 道具建模，用高度细节在 Painter 做旧油污。",
+      "ta": "武器道具的做旧与面数控制参考，Substance 高度细节流程可复用。",
+      "src": "80 Level · 12-10",
+      "url": "https://80.lv/articles/3d-modeling-weathering-18k-triangle-m79-grenade-launcher-prop/"
     },
     {
       "cat": "flow",
       "imp": "lo",
-      "title": "Clip Studio 可画3D头部",
-      "sum": "Clip Studio Paint 更新支持直接在3D头部模型上绘制。",
-      "ta": "3D贴图绘制流程改进，对角色纹理工作流有小幅参考。",
-      "src": "80 Level · 12-09",
-      "url": "https://80.lv/articles/clip-studio-paint-s-latest-update-lets-you-paint-on-3d-head-models/"
-    },
-    {
-      "cat": "flow",
-      "imp": "lo",
-      "title": "UE 助力叙事设计师作品集",
-      "sum": "案例讲述叙事设计师如何借虚幻引擎扩展技能、打造作品集。",
-      "ta": "偏职业成长向，可速览了解 UE 在非技术岗的用法。",
-      "src": "Game Developer · 12-08",
-      "url": "https://www.gamedeveloper.com/programming/how-unreal-engine-helped-this-narrative-designer-build-a-strong-portfolio-piece"
+      "title": "星战剧集VFX拆解",
+      "sum": "VFX 布局师分享《安多》镜头如何由视效团队制作。",
+      "ta": "影视视效镜头布局拆解，可速览参考。",
+      "src": "80 Level · 12-10",
+      "url": "https://80.lv/articles/vfx-layout-artist-on-disney-s-star-wars-series-shared-a-vfx-breakdown/"
     },
     {
       "cat": "biz",
       "imp": "mid",
-      "title": "育碧开发者暗藏反AI信息",
-      "sum": "《雷曼》新作内含隐藏代码，触发抗议用AI取代人类开发者的文本。",
-      "ta": "反映一线开发者对AI的态度，值得留意团队协作与工具引入的舆情。",
-      "src": "Game Developer · 12-08",
-      "url": "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title"
-    },
-    {
-      "cat": "biz",
-      "imp": "mid",
-      "title": "Pardo 工作室上线即关停",
-      "sum": "Rob Pardo 创立的 Bonfire Studios 在首作发售11天后宣布关闭。",
-      "ta": "十年老将工作室速亡，提醒关注项目风险与团队稳定性。",
-      "src": "Game Developer · 12-08",
-      "url": "https://www.gamedeveloper.com/pc/blizzard-vet-rob-pardo-s-studio-announces-shutdown-eleven-days-after-game-launch"
+      "title": "沙特基金拟合并EA",
+      "sum": "报道称沙特私人投资基金寻求将 EA 与 Savvy Games Group 合并。",
+      "ta": "行业格局级变动，关注对引擎与工具链生态的潜在影响。",
+      "src": "Game Developer · 12-09",
+      "url": "https://www.gamedeveloper.com/business/report-saudi-private-investment-fund-seeks-to-merge-electronic-arts-with-savvy-games-group"
     },
     {
       "cat": "biz",
       "imp": "lo",
-      "title": "索尼设定光盘订单终期",
-      "sum": "据报道索尼为新 PlayStation 光盘订单设定最终日期。",
-      "ta": "实体媒介退场影响包体与资产分发策略，可速览。",
-      "src": "80 Level · 12-09",
-      "url": "https://80.lv/articles/sony-reportedly-sets-final-date-for-new-playstation-disc-orders/"
+      "title": "Paradox用AI做测试",
+      "sum": "Paradox Tinto 工作室经理称用 AI 做崩溃调试、测试与内容写作。",
+      "ta": "AI 进入 QA 与内容生产环节的实例，速览。",
+      "src": "80 Level · 12-10",
+      "url": "https://80.lv/articles/apparently-paradox-uses-ai-to-debug-crashes-write-content-perform-testing-much-more/"
     },
     {
       "cat": "biz",
       "imp": "lo",
-      "title": "GTA6 领跑 BAFTA 提名",
-      "sum": "GTA6 获 BAFTA 游戏奖17个奖项中11项提名。",
-      "ta": "行业风向标，速览即可，无技术信息。",
-      "src": "80 Level · 12-09",
-      "url": "https://80.lv/articles/gta-6-gets-nominated-in-11-out-of-17-bafta-games-awards-2027-categories/"
+      "title": "KOTOR重制预告泄露",
+      "sum": "Xbox 商店早期列表出现《星球大战 KOTOR》重制预告，Saber 开发。",
+      "ta": "行业动态速览。",
+      "src": "80 Level · 12-10",
+      "url": "https://80.lv/articles/star-wars-kotor-remake-trailer-has-reportedly-surfaced-online/"
+    },
+    {
+      "cat": "tech",
+      "imp": "lo",
+      "title": "NCCL运行时诊断",
+      "sum": "NVIDIA 发布 NCCL 运行时诊断，加速排查多卡多节点通信问题。",
+      "ta": "分布式训练/渲染集群排障工具，速览备用。",
+      "src": "NVIDIA · 12-09",
+      "url": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/"
     }
   ],
   "flashbackTitle": "",
