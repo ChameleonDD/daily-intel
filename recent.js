@@ -2,8 +2,72 @@
 // 与 data.js（仅今日新增）分离：data.js 是“今天有什么新的”，recent.js 是“近期攒了啥”。
 
 window.INTEL_RECENT = {
-  "updated": "2026-12-12 00:15",
+  "updated": "2026-12-12 23:30",
   "cards": [
+    {
+      "cat": "biz",
+      "imp": "mid",
+      "title": "TGA2026公布32款PS新作",
+      "sum": "PlayStation官方汇总TGA 2026上公布的32款将登陆PS平台的新作与预告。",
+      "ta": "可快速扫一遍新作名单，判断哪些项目可能涉及植被/特效管线需求。",
+      "src": "PlayStation Blog · 12-11",
+      "url": "https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/"
+    },
+    {
+      "cat": "biz",
+      "imp": "mid",
+      "title": "TGA2026新作揭晓汇总",
+      "sum": "80 Level盘点TGA 2026最佳新作揭晓，含BioShock新作、Injustice 3等。",
+      "ta": "新作阵容速览，可留意哪些3A项目后续会放出渲染/特效技术分享。",
+      "src": "80 Level · 12-11",
+      "url": "https://80.lv/articles/best-new-game-reveals-from-the-game-awards-2026/"
+    },
+    {
+      "cat": "biz",
+      "imp": "hi",
+      "rank": 1,
+      "title": "GTA6横扫TGA2026",
+      "sum": "Rockstar的GTA6在TGA 2026几乎包揽所有提名奖项，行业格局一边倒。",
+      "ta": "行业级事件，GTA6的开放世界渲染与规模技术仍是实时图形标杆，值得持续跟踪其技术分享。",
+      "src": "Game Developer · 12-11",
+      "url": "https://www.gamedeveloper.com/console/untitled"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "开发者TGA呼吁政治诉求",
+      "sum": "多位开发者在TGA现场呼吁Free Palestine，Xbox回应抵制行动。",
+      "ta": "行业舆情，与TA技术工作无直接关联，速览即可。",
+      "src": "Game Developer · 12-11",
+      "url": "https://www.gamedeveloper.com/business/multiple-devs-call-for-free-palestine-at-game-awards-bucking-years-long-trend"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "非付费玩家也能变现",
+      "sum": "文章讨论以非打断式游戏内广告把非付费玩家转化为新收入来源。",
+      "ta": "商业化思路，与渲染/工具链无关，仅作行业背景了解。",
+      "src": "80 Level · 12-11",
+      "url": "https://80.lv/articles/you-re-missing-money-non-paying-players-can-still-be-a-revenue-stream/"
+    },
+    {
+      "cat": "tech",
+      "imp": "lo",
+      "title": "实时画平台本地合作游戏",
+      "sum": "Linebound让玩家实时绘制平台，合作抵达出口。",
+      "ta": "实时绘制平台涉及运行时几何生成，可留意其实现思路，但信息量有限。",
+      "src": "80 Level · 12-12",
+      "url": "https://80.lv/articles/this-local-co-op-game-challenges-you-to-draw-platforms-in-real-time/"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "直到黎明2配乐与作曲公布",
+      "sum": "PlayStation公布Until Dawn 2作曲与原声细节，并展示新实机。",
+      "ta": "音频向资讯，与TA渲染/特效方向关联弱，速览。",
+      "src": "PlayStation Blog · 12-12",
+      "url": "https://blog.playstation.com/2026/12/11/the-music-of-until-dawn-2-composer-revealed-soundtrack-detailed/"
+    },
     {
       "cat": "tech",
       "imp": "hi",
@@ -1757,69 +1821,6 @@ window.INTEL_RECENT = {
       "ta": "免序列化的网格生成思路，关注其对拓扑连通性建模的方式。",
       "src": "arXiv · cs.GR · 11-27",
       "url": "https://arxiv.org/abs/2611.36991v1"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "Edit2MeshGS场景编辑兼重建",
-      "sum": "Edit2MeshGS用2D高斯泼溅桥接3D场景编辑与网格重建。",
-      "ta": "编辑后仍能可靠重建网格，关注其避免几何退化与残留结构的策略。",
-      "src": "arXiv · cs.GR · 11-26",
-      "url": "https://arxiv.org/abs/2611.36186v1"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "MeshAxiom可编程世界3D栈",
-      "sum": "MeshAxiom提出面向智能体的可编程世界3D基础栈。",
-      "ta": "程序化世界生成的基础设施思路，可速览其资产与场景的组织范式。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.36484"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "MaLiang从数字绘制可玩游戏世界",
-      "sum": "MaLiang从数值输入绘制出可交互的游戏世界。",
-      "ta": "程序化世界生成方向，关注其从抽象输入到可玩场景的映射方式。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.35782"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "MemoRenderer几何对齐记忆渲染",
-      "sum": "MemoRenderer用几何对齐记忆做代码驱动的生成式世界渲染。",
-      "ta": "生成式世界渲染中的几何一致性保持，值得看其记忆机制设计。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.37359"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "FiatLux视频重打光",
-      "sum": "FiatLux用光图与互易光照学习实现视频重打光。",
-      "ta": "视频重打光方案，可关注其对光照一致性与互易性的建模。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.35735"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "交互视频世界持久外观",
-      "sum": "A Mesh to Remember为交互式视频世界提供持久外观的网格表示。",
-      "ta": "交互视频世界的时序外观一致性，速览其网格承载外观的思路。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.32445"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "ICAD网格反推CAD程序",
-      "sum": "ICAD用搜索式算法从三角网格重建CAD程序，可在桌面CPU运行。",
-      "ta": "逆向重建管线，关注其基元检测与多阶段流程的精度效率平衡。",
-      "src": "arXiv · cs.GR · 11-27",
-      "url": "https://arxiv.org/abs/2611.37246v1"
     }
   ]
 };

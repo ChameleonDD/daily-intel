@@ -5,7 +5,7 @@
 window.INTEL_DATA = {
   "date": "2026年12月12日 · 周六",
   "tagline": "为留存而读，不为刷新而读",
-  "todayHtml": "今天值得停下精读的有：<em>虚幻引擎5.9正式发布</em> / <em>MetaHuman 5.9随引擎更新</em> / <em>神经纹理压缩支持各向异性过滤</em>。其余按重要性自动排序，红色优先。",
+  "todayHtml": "今天值得停下精读的有：<em>GTA6横扫TGA2026</em>。其余按重要性自动排序，红色优先。",
   "channels": [
     {
       "key": "x",
@@ -127,222 +127,68 @@ window.INTEL_DATA = {
       "url": "https://x.com/arena/status/2065112147093545333"
     },
     {
-      "cat": "tech",
+      "cat": "biz",
+      "imp": "mid",
+      "title": "TGA2026公布32款PS新作",
+      "sum": "PlayStation官方汇总TGA 2026上公布的32款将登陆PS平台的新作与预告。",
+      "ta": "可快速扫一遍新作名单，判断哪些项目可能涉及植被/特效管线需求。",
+      "src": "PlayStation Blog · 12-11",
+      "url": "https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/"
+    },
+    {
+      "cat": "biz",
+      "imp": "mid",
+      "title": "TGA2026新作揭晓汇总",
+      "sum": "80 Level盘点TGA 2026最佳新作揭晓，含BioShock新作、Injustice 3等。",
+      "ta": "新作阵容速览，可留意哪些3A项目后续会放出渲染/特效技术分享。",
+      "src": "80 Level · 12-11",
+      "url": "https://80.lv/articles/best-new-game-reveals-from-the-game-awards-2026/"
+    },
+    {
+      "cat": "biz",
       "imp": "hi",
       "rank": 1,
-      "title": "虚幻引擎5.9正式发布",
-      "sum": "UE5.9将更多工作流搬进编辑器，扩展Python脚本、Unreal Assistant与MCP、Unreal Canvas资产生成。",
-      "ta": "重点看Python自动化与MCP/Assistant接入，植被工具与程序化流程可考虑迁移到编辑器内脚本链路。",
-      "src": "Unreal Engine · 12-10",
-      "url": "https://forums.unrealengine.com/t/unreal-engine-5-9-released/2880274"
+      "title": "GTA6横扫TGA2026",
+      "sum": "Rockstar的GTA6在TGA 2026几乎包揽所有提名奖项，行业格局一边倒。",
+      "ta": "行业级事件，GTA6的开放世界渲染与规模技术仍是实时图形标杆，值得持续跟踪其技术分享。",
+      "src": "Game Developer · 12-11",
+      "url": "https://www.gamedeveloper.com/console/untitled"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "开发者TGA呼吁政治诉求",
+      "sum": "多位开发者在TGA现场呼吁Free Palestine，Xbox回应抵制行动。",
+      "ta": "行业舆情，与TA技术工作无直接关联，速览即可。",
+      "src": "Game Developer · 12-11",
+      "url": "https://www.gamedeveloper.com/business/multiple-devs-call-for-free-palestine-at-game-awards-bucking-years-long-trend"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "非付费玩家也能变现",
+      "sum": "文章讨论以非打断式游戏内广告把非付费玩家转化为新收入来源。",
+      "ta": "商业化思路，与渲染/工具链无关，仅作行业背景了解。",
+      "src": "80 Level · 12-11",
+      "url": "https://80.lv/articles/you-re-missing-money-non-paying-players-can-still-be-a-revenue-stream/"
     },
     {
       "cat": "tech",
-      "imp": "hi",
-      "rank": 2,
-      "title": "MetaHuman 5.9随引擎更新",
-      "sum": "UE5.9同步带来MetaHuman工具链的多项更新与改进。",
-      "ta": "角色相关流程需核对MetaHuman版本兼容性，与5.9项目升级一并评估。",
-      "src": "Unreal Engine · 12-10",
-      "url": "https://forums.unrealengine.com/t/metahuman-5-9-released/2880278"
-    },
-    {
-      "cat": "biz",
-      "imp": "mid",
-      "title": "UE5.9启用新EULA",
-      "sum": "5.9附带新版最终用户许可协议，目标是更易使用、修改与分享引擎改动。",
-      "ta": "涉及引擎源码改动与分发的工作室需确认新条款对自定义分支的影响。",
-      "src": "Unreal Engine · 12-10",
-      "url": "https://www.unrealengine.com/news/whats-changing-in-the-unreal-engine-eula-with-5-9"
-    },
-    {
-      "cat": "gfx",
-      "imp": "hi",
-      "title": "神经纹理压缩支持各向异性过滤",
-      "sum": "SIGGRAPH Asia 2026的AF-NTC用像素足迹尺寸形状方向，每次解码返回单个无噪滤波值。",
-      "ta": "纹理压缩与采样质量直接相关，值得评估NTC在开放世界地表/植被贴图上的可行性。",
-      "src": "AMD GPUOpen · 12-10",
-      "url": "https://gpuopen.com/learn/af-ntc-anisotropic-filtering-research/"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "EEVEE新增材质光照节点",
-      "sum": "EEVEE引入新特性，为NPR工作流提供对着色的完全艺术控制。",
-      "ta": "做卡通/风格化植被或特效时可参考其光照节点拆分思路。",
-      "src": "Blender 开发博客 · 12-11",
-      "url": "https://code.blender.org/2026/12/material-lighting-nodes-eevee/"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "3DGS视角效用场建模",
-      "sum": "Splat2View将视角效用建模为连续场，结合渲染可靠性与物体代表性。",
-      "ta": "做3DGS场景采集与展示时，可关注其视角质量评估对重建管线的启发。",
-      "src": "arXiv · cs.GR · 12-10",
-      "url": "https://arxiv.org/abs/2612.16209v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "4K前馈3DGS重建",
-      "sum": "4K4World实现4K分辨率的前馈式逼真3D高斯泼溅。",
-      "ta": "前馈重建分辨率提升，对扫描类资产与场景快速原型有潜在价值。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.01299"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "流式3DGS加Token记忆检索",
-      "sum": "提出带Token记忆检索的前馈长序列流式3DGS方法。",
-      "ta": "长序列流式重建思路可关注，与大规模场景增量重建相关。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.17335"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "高斯光线追踪提取折射容器内物体",
-      "sum": "VITRO用高斯光线追踪提取封闭在折射容器中的物体。",
-      "ta": "折射与高斯渲染结合，对玻璃/液体类特效的离线参考有启发。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.17345"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "神经布料模拟自交早期预防",
-      "sum": "EPIC在神经布料模拟中通过早期预防处理自交，避免小穿插演变为深层缠结。",
-      "ta": "布料自交是角色与植被交互常见问题，可关注其早期检测策略。",
-      "src": "arXiv · cs.GR · 12-10",
-      "url": "https://arxiv.org/abs/2612.16189v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "多物体神经刚体组合仿真",
-      "sum": "PhysDuo用点云组合式神经模拟器，兼顾自接触与成对接触动力学。",
-      "ta": "组合式神经仿真对破碎/道具物理有参考价值。",
-      "src": "arXiv · cs.GR · 12-10",
-      "url": "https://arxiv.org/abs/2612.16958v1"
-    },
-    {
-      "cat": "gfx",
       "imp": "lo",
-      "title": "3D编码综述发布",
-      "sum": "综述将3D内容表示为可执行程序，覆盖表示、方法、基准与应用。",
-      "ta": "想了解程序化3D生成结构化路线可速览。",
-      "src": "arXiv · cs.GR · 12-10",
-      "url": "https://arxiv.org/abs/2612.17181v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "B-Rep转CAD序列重建",
-      "sum": "VeriReconFormer以图元特征解耦与显式拓扑长度，从B-Rep重建可编辑CAD序列。",
-      "ta": "与程序化建模/资产参数化相关，速览即可。",
-      "src": "arXiv · cs.GR · 12-10",
-      "url": "https://arxiv.org/abs/2612.16564v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "结构化SVG生成方法",
-      "sum": "StruC通过轮廓潜变量流，从栅格图恢复形状、着色与绘制顺序的可编辑SVG。",
-      "ta": "矢量化思路对UI/贴图流程有边缘参考价值。",
-      "src": "arXiv · cs.GR · 12-09",
-      "url": "https://arxiv.org/abs/2612.15910v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "动态截面重建4D神经SDF",
-      "sum": "DynaSlice从动态平面截面重建多类4D神经SDF表面。",
-      "ta": "偏科学可视化，速览。",
-      "src": "arXiv · cs.GR · 12-09",
-      "url": "https://arxiv.org/abs/2612.15779v1"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "生成式视频渲染的物体锚定",
-      "sum": "Object Anchor提出以实例为中心的生成式视频渲染扩展方法。",
-      "ta": "实例级可控生成对资产预览与镜头预演有潜在用途。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.14777"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "指令引导角色动画",
-      "sum": "Beyond Motion Copying用指令对比实现指令引导的角色动画。",
-      "ta": "角色动画生成可控性提升，值得关注与动捕管线的结合点。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.15464"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "点轨迹驱动的视频运动编辑",
-      "sum": "提出基于点轨迹的智能体式视频运动编辑方法。",
-      "ta": "运动编辑思路可速览，与特效参考视频制作弱相关。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.17336"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "多人世界模型生成世界状态",
-      "sum": "DONK用生成式世界状态构建多人世界模型。",
-      "ta": "偏研究向，速览。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.17162"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "代码即像素的图像扩散",
-      "sum": "Code as Pixels用语言模型程序改进图像扩散生成。",
-      "ta": "与TA日常关联弱，速览。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.17346"
-    },
-    {
-      "cat": "flow",
-      "imp": "mid",
-      "title": "UE中制作二战飞行员模型",
-      "sum": "Anton Komarov讲解用Marvelous Designer做救生衣与降落伞布料压力，并在UE混合新旧帆布质感。",
-      "ta": "布料压力与磨损材质混合的具体做法，可借鉴到服装类资产流程。",
-      "src": "80 Level · 12-11",
-      "url": "https://80.lv/articles/how-to-build-game-ready-3d-model-of-wwii-raf-pilot-in-unreal-engine/"
-    },
-    {
-      "cat": "flow",
-      "imp": "mid",
-      "title": "UE复刻Arcane手绘环境",
-      "sum": "Juyeon Lee用手绘漫反射贴图还原Arcane画风，并用太阳角度驱动昼夜到日落的光照变化。",
-      "ta": "手绘贴图加光照角度驱动的风格化场景，对风格化植被与场景打光有参考。",
-      "src": "80 Level · 12-11",
-      "url": "https://80.lv/articles/recreating-a-painterly-arcane-environment-in-unreal-engine/"
-    },
-    {
-      "cat": "flow",
-      "imp": "lo",
-      "title": "Blender风格化Shader工具包",
-      "sum": "MANI NPR工具包用于制作动漫、卡通、漫画与手绘风格。",
-      "ta": "NPR着色参考，速览。",
-      "src": "80 Level · 12-11",
-      "url": "https://80.lv/articles/ultimate-stylized-shader-lookdev-toolkit-for-blender/"
+      "title": "实时画平台本地合作游戏",
+      "sum": "Linebound让玩家实时绘制平台，合作抵达出口。",
+      "ta": "实时绘制平台涉及运行时几何生成，可留意其实现思路，但信息量有限。",
+      "src": "80 Level · 12-12",
+      "url": "https://80.lv/articles/this-local-co-op-game-challenges-you-to-draw-platforms-in-real-time/"
     },
     {
       "cat": "biz",
       "imp": "lo",
-      "title": "ESA呼吁美国游戏税收抵免",
-      "sum": "ESA发公开信游说国会，为游戏业争取与好莱坞同类的税收抵免。",
-      "ta": "行业政策动向，速览。",
-      "src": "Game Developer · 12-10",
-      "url": "https://www.gamedeveloper.com/business/the-esa-seeks-a-u-s-video-game-tax-credit"
+      "title": "直到黎明2配乐与作曲公布",
+      "sum": "PlayStation公布Until Dawn 2作曲与原声细节，并展示新实机。",
+      "ta": "音频向资讯，与TA渲染/特效方向关联弱，速览。",
+      "src": "PlayStation Blog · 12-12",
+      "url": "https://blog.playstation.com/2026/12/11/the-music-of-until-dawn-2-composer-revealed-soundtrack-detailed/"
     }
   ],
   "flashbackTitle": "",
