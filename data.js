@@ -3,9 +3,9 @@
 // 排序：渲染引擎按 imp(hi>mid>lo) + rank + 日期 自动排，cards 顺序无所谓。
 
 window.INTEL_DATA = {
-  "date": "2026年12月12日 · 周六",
+  "date": "2026年12月13日 · 周日",
   "tagline": "为留存而读，不为刷新而读",
-  "todayHtml": "今天值得停下精读的有：<em>GTA6横扫TGA2026</em>。其余按重要性自动排序，红色优先。",
+  "todayHtml": "今日暂无新内容（近期热点此前已读过）。X 动态见下方，或点「近期」翻看本周热点。",
   "channels": [
     {
       "key": "x",
@@ -125,70 +125,6 @@ window.INTEL_DATA = {
       "handle": "@poolio",
       "who": "Ben Poole · 06-11",
       "url": "https://x.com/arena/status/2065112147093545333"
-    },
-    {
-      "cat": "biz",
-      "imp": "mid",
-      "title": "TGA2026公布32款PS新作",
-      "sum": "PlayStation官方汇总TGA 2026上公布的32款将登陆PS平台的新作与预告。",
-      "ta": "可快速扫一遍新作名单，判断哪些项目可能涉及植被/特效管线需求。",
-      "src": "PlayStation Blog · 12-11",
-      "url": "https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/"
-    },
-    {
-      "cat": "biz",
-      "imp": "mid",
-      "title": "TGA2026新作揭晓汇总",
-      "sum": "80 Level盘点TGA 2026最佳新作揭晓，含BioShock新作、Injustice 3等。",
-      "ta": "新作阵容速览，可留意哪些3A项目后续会放出渲染/特效技术分享。",
-      "src": "80 Level · 12-11",
-      "url": "https://80.lv/articles/best-new-game-reveals-from-the-game-awards-2026/"
-    },
-    {
-      "cat": "biz",
-      "imp": "hi",
-      "rank": 1,
-      "title": "GTA6横扫TGA2026",
-      "sum": "Rockstar的GTA6在TGA 2026几乎包揽所有提名奖项，行业格局一边倒。",
-      "ta": "行业级事件，GTA6的开放世界渲染与规模技术仍是实时图形标杆，值得持续跟踪其技术分享。",
-      "src": "Game Developer · 12-11",
-      "url": "https://www.gamedeveloper.com/console/untitled"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "开发者TGA呼吁政治诉求",
-      "sum": "多位开发者在TGA现场呼吁Free Palestine，Xbox回应抵制行动。",
-      "ta": "行业舆情，与TA技术工作无直接关联，速览即可。",
-      "src": "Game Developer · 12-11",
-      "url": "https://www.gamedeveloper.com/business/multiple-devs-call-for-free-palestine-at-game-awards-bucking-years-long-trend"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "非付费玩家也能变现",
-      "sum": "文章讨论以非打断式游戏内广告把非付费玩家转化为新收入来源。",
-      "ta": "商业化思路，与渲染/工具链无关，仅作行业背景了解。",
-      "src": "80 Level · 12-11",
-      "url": "https://80.lv/articles/you-re-missing-money-non-paying-players-can-still-be-a-revenue-stream/"
-    },
-    {
-      "cat": "tech",
-      "imp": "lo",
-      "title": "实时画平台本地合作游戏",
-      "sum": "Linebound让玩家实时绘制平台，合作抵达出口。",
-      "ta": "实时绘制平台涉及运行时几何生成，可留意其实现思路，但信息量有限。",
-      "src": "80 Level · 12-12",
-      "url": "https://80.lv/articles/this-local-co-op-game-challenges-you-to-draw-platforms-in-real-time/"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "直到黎明2配乐与作曲公布",
-      "sum": "PlayStation公布Until Dawn 2作曲与原声细节，并展示新实机。",
-      "ta": "音频向资讯，与TA渲染/特效方向关联弱，速览。",
-      "src": "PlayStation Blog · 12-12",
-      "url": "https://blog.playstation.com/2026/12/11/the-music-of-until-dawn-2-composer-revealed-soundtrack-detailed/"
     }
   ],
   "flashbackTitle": "",
