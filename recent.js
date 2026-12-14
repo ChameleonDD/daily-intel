@@ -2,8 +2,116 @@
 // 与 data.js（仅今日新增）分离：data.js 是“今天有什么新的”，recent.js 是“近期攒了啥”。
 
 window.INTEL_RECENT = {
-  "updated": "2026-12-13 22:18",
+  "updated": "2026-12-14 23:27",
   "cards": [
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "扩散模型蒸馏实时虚拟人",
+      "sum": "将音频驱动说话头扩散模型蒸馏为6.6M参数自回归虚拟人，实现实时交互。",
+      "ta": "关注其蒸馏配方能否迁移到游戏内实时面部动画与虚拟人管线。",
+      "src": "arXiv · cs.GR · 12-11",
+      "url": "https://arxiv.org/abs/2612.18661v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "FLAME加入肌肉物理驱动",
+      "sum": "MyoFLAME为FLAME统计人脸模型引入逆物理肌肉激活，解释面部形变成因。",
+      "ta": "参数化人脸模型增加解剖层，可用于更可信的面部动画与表演捕捉。",
+      "src": "arXiv · cs.GR · 12-11",
+      "url": "https://arxiv.org/abs/2612.18467v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "6G沉浸通信几何令牌传输",
+      "sum": "VGTT以前馈视觉几何令牌传输，同步3D物理世界与数字孪生。",
+      "ta": "实时几何属性传输思路，可留意其对远程渲染/数字孪生同步的启发。",
+      "src": "arXiv · cs.GR · 12-11",
+      "url": "https://arxiv.org/abs/2612.18012v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "图像自动转刺绣针迹文件",
+      "sum": "EmbroiderAnything从自然图像生成机器可读刺绣针迹文件，免手工数字化。",
+      "ta": "图像到结构化工艺数据的生成思路，可类比程序化纹理/图案生成流程。",
+      "src": "arXiv · cs.GR · 12-10",
+      "url": "https://arxiv.org/abs/2612.17744v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "帧感知稀疏注意力加速视频扩散",
+      "sum": "Frame Attention提出帧感知稀疏注意力，提升视频扩散生成效率。",
+      "ta": "视频扩散推理加速方案，对实时视频生成与特效管线有参考价值。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.16349"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "视频生成管线评估诊断框架",
+      "sum": "Vibrics用于评估、诊断并改进视频生成管线。",
+      "ta": "可作为评估视频生成工具链质量的参考框架。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.12662"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "实时直播角色替换",
+      "sum": "Loxi-Edit实现实时参考引导的角色替换，面向直播视频流。",
+      "ta": "实时视频角色替换技术，可关注其在虚拟主播/实时特效中的应用潜力。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.12697"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "度量代理几何估计",
+      "sum": "MAGE利用偶然标尺进行度量级代理几何估计。",
+      "ta": "度量级几何估计对场景重建与资产制作有潜在参考。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.17342"
+    },
+    {
+      "cat": "flow",
+      "imp": "lo",
+      "title": "巨手神游戏原型技术解析",
+      "sum": "80 Level介绍Osuika巨手神游戏原型的概念与技术细节。",
+      "ta": "可速览其原型实现思路，寻找交互与视觉表现灵感。",
+      "src": "80 Level · 12-14",
+      "url": "https://80.lv/articles/this-weird-god-game-lets-you-play-as-giant-hand/"
+    },
+    {
+      "cat": "flow",
+      "imp": "mid",
+      "title": "Wētā FX融合定格与数字VFX",
+      "sum": "Wētā FX与LAIKA分享在定格动画《Wildwood》中融合数字VFX的细节。",
+      "ta": "数字VFX与定格实拍融合的流程细节，对混合管线与材质匹配有参考。",
+      "src": "80 Level · 12-14",
+      "url": "https://80.lv/articles/how-w-t-fx-brought-digital-vfx-to-laika-s-stop-motion-film-wildwood/"
+    },
+    {
+      "cat": "biz",
+      "imp": "mid",
+      "title": "生化奇兵重制扩展销魂城",
+      "sum": "艺术总监透露重制版将扩展销魂城、现代化战斗，并用新技术呈现场景。",
+      "ta": "关注其用现代技术重建经典场景的美术与渲染方向。",
+      "src": "80 Level · 12-14",
+      "url": "https://80.lv/articles/bioshock-remake-will-expand-rapture-modernize-combat-more/"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "任天堂eShop封杀低质山寨",
+      "sum": "任天堂更新eShop指南，禁止缺乏审核与质量控制的低质山寨游戏。",
+      "ta": "平台质量门槛收紧，对独立团队上线策略有影响。",
+      "src": "Game Developer · 12-14",
+      "url": "https://www.gamedeveloper.com/console/nintendo-appears-to-update-eshop-guidelines-to-bar-extremely-low-effort-games"
+    },
     {
       "cat": "biz",
       "imp": "mid",
@@ -1710,117 +1818,6 @@ window.INTEL_RECENT = {
       "ta": "外观感知渲染与世界模型结合，对实时渲染替代方案有探索价值。",
       "src": "HuggingFace",
       "url": "https://huggingface.co/papers/2611.41277"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "IrisMix 分层扩散妆容迁移",
-      "sum": "基于分层扩散的可组合妆容迁移与编辑。",
-      "ta": "角色面部贴图/妆容方向，关联有限，速览。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.35956"
-    },
-    {
-      "cat": "flow",
-      "imp": "mid",
-      "title": "对抗式程序化建模学建筑室内",
-      "sum": "用对抗式方法学习生成建筑室内布局的程序。",
-      "ta": "程序化生成室内布局，对关卡/场景PCG工具有直接参考价值。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.40922"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "SE-JEPA 自演化潜世界模型",
-      "sum": "提出自演化的潜空间世界模型。",
-      "ta": "世界模型研究动向，速览。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.39434"
-    },
-    {
-      "cat": "flow",
-      "imp": "mid",
-      "title": "Blender 新增节点式多物理仿真",
-      "sum": "Flo-Dynamics框架支持火水烟、布料与刚体的GPU节点式仿真。",
-      "ta": "节点式多物理仿真，可作植被/流体特效的离线预演与资产制作参考。",
-      "src": "80 Level · 12-01",
-      "url": "https://80.lv/articles/blender-gets-new-node-based-multiphysics-simulation-framework/"
-    },
-    {
-      "cat": "flow",
-      "imp": "mid",
-      "title": "Unity URP 全息效果Shader教程",
-      "sum": "用Shader Graph在URP中制作两种程序化全息效果。",
-      "ta": "程序化实时特效的可定制做法，跨引擎思路可迁移到Niagara/材质。",
-      "src": "80 Level · 12-01",
-      "url": "https://80.lv/articles/how-to-create-hologram-effects-in-unity-urp-with-shader-graph/"
-    },
-    {
-      "cat": "biz",
-      "imp": "mid",
-      "title": "Valve取消明年2月Steam新品节",
-      "sum": "因AI生成游戏涌入导致提交积压，Valve取消2月Next Fest并承诺改进。",
-      "ta": "平台审核与AI内容洪流的行业信号，影响独立发行节奏。",
-      "src": "Game Developer · 12-01",
-      "url": "https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "腾讯旗下Yager申请破产",
-      "sum": "德国工作室Yager在多年波折项目后向当局申请破产。",
-      "ta": "行业动态，与本職工作无直接关联，速览。",
-      "src": "Game Developer · 11-30",
-      "url": "https://www.gamedeveloper.com/business/german-studio-yager-files-for-bankruptcy-after-a-quarter-century"
-    },
-    {
-      "cat": "gfx",
-      "imp": "hi",
-      "rank": 1,
-      "title": "4D椭球体精确体渲染",
-      "sum": "4EVER用4D椭球体沿光线积分，解决4D高斯体视频的闪烁与混叠。",
-      "ta": "体视频重建的精确积分方案，可关注其对动态场景时序稳定性的处理思路。",
-      "src": "arXiv · cs.GR · 11-27",
-      "url": "https://arxiv.org/abs/2611.37956v1"
-    },
-    {
-      "cat": "ai",
-      "imp": "hi",
-      "rank": 2,
-      "title": "Kiln异步流生成美术网格",
-      "sum": "Kiln用异步扩散流在保持拓扑完整下做局部编辑与复杂度控制。",
-      "ta": "面向美术的网格生成+局部编辑，值得看其拓扑保持与显式复杂度控制机制。",
-      "src": "arXiv · cs.GR · 11-27",
-      "url": "https://arxiv.org/abs/2611.37349v1"
-    },
-    {
-      "cat": "ai",
-      "imp": "hi",
-      "rank": 3,
-      "title": "PlantWeaver生成可仿真植物群",
-      "sum": "LLM智能体从文本生成植物学可信、可直接仿真的植物种群。",
-      "ta": "与植被工具方向强相关，重点看其物种参数化与仿真就绪资产的生成管线。",
-      "src": "arXiv · cs.GR · 11-27",
-      "url": "https://arxiv.org/abs/2611.36896v1"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "TOPFlow低模顶点生成",
-      "sum": "TOPFlow用树状八叉树占用后验流生成低模网格顶点。",
-      "ta": "低模顶点生成的稀疏八叉树表示，可参考其保持局部几何一致性的做法。",
-      "src": "arXiv · cs.GR · 11-27",
-      "url": "https://arxiv.org/abs/2611.37005v1"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "Rattan结构化离散流生成网格",
-      "sum": "Rattan用结构化离散流直接学习变基数顶点集与连通性的分布。",
-      "ta": "免序列化的网格生成思路，关注其对拓扑连通性建模的方式。",
-      "src": "arXiv · cs.GR · 11-27",
-      "url": "https://arxiv.org/abs/2611.36991v1"
     }
   ]
 };

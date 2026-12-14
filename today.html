@@ -150,9 +150,9 @@
 // 排序：渲染引擎按 imp(hi>mid>lo) + rank + 日期 自动排，cards 顺序无所谓。
 
 window.INTEL_DATA = {
-  "date": "2026年12月13日 · 周日",
+  "date": "2026年12月14日 · 周一",
   "tagline": "为留存而读，不为刷新而读",
-  "todayHtml": "今日暂无新内容（近期热点此前已读过）。X 动态见下方，或点「近期」翻看本周热点。",
+  "todayHtml": "今天值得停下精读的有：<em>扩散模型蒸馏实时虚拟人</em> / <em>FLAME加入肌肉物理驱动</em> / <em>6G沉浸通信几何令牌传输</em>。其余按重要性自动排序，红色优先。",
   "channels": [
     {
       "key": "x",
@@ -272,6 +272,114 @@ window.INTEL_DATA = {
       "handle": "@poolio",
       "who": "Ben Poole · 06-11",
       "url": "https://x.com/arena/status/2065112147093545333"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "扩散模型蒸馏实时虚拟人",
+      "sum": "将音频驱动说话头扩散模型蒸馏为6.6M参数自回归虚拟人，实现实时交互。",
+      "ta": "关注其蒸馏配方能否迁移到游戏内实时面部动画与虚拟人管线。",
+      "src": "arXiv · cs.GR · 12-11",
+      "url": "https://arxiv.org/abs/2612.18661v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "FLAME加入肌肉物理驱动",
+      "sum": "MyoFLAME为FLAME统计人脸模型引入逆物理肌肉激活，解释面部形变成因。",
+      "ta": "参数化人脸模型增加解剖层，可用于更可信的面部动画与表演捕捉。",
+      "src": "arXiv · cs.GR · 12-11",
+      "url": "https://arxiv.org/abs/2612.18467v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "6G沉浸通信几何令牌传输",
+      "sum": "VGTT以前馈视觉几何令牌传输，同步3D物理世界与数字孪生。",
+      "ta": "实时几何属性传输思路，可留意其对远程渲染/数字孪生同步的启发。",
+      "src": "arXiv · cs.GR · 12-11",
+      "url": "https://arxiv.org/abs/2612.18012v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "图像自动转刺绣针迹文件",
+      "sum": "EmbroiderAnything从自然图像生成机器可读刺绣针迹文件，免手工数字化。",
+      "ta": "图像到结构化工艺数据的生成思路，可类比程序化纹理/图案生成流程。",
+      "src": "arXiv · cs.GR · 12-10",
+      "url": "https://arxiv.org/abs/2612.17744v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "帧感知稀疏注意力加速视频扩散",
+      "sum": "Frame Attention提出帧感知稀疏注意力，提升视频扩散生成效率。",
+      "ta": "视频扩散推理加速方案，对实时视频生成与特效管线有参考价值。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.16349"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "视频生成管线评估诊断框架",
+      "sum": "Vibrics用于评估、诊断并改进视频生成管线。",
+      "ta": "可作为评估视频生成工具链质量的参考框架。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.12662"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "实时直播角色替换",
+      "sum": "Loxi-Edit实现实时参考引导的角色替换，面向直播视频流。",
+      "ta": "实时视频角色替换技术，可关注其在虚拟主播/实时特效中的应用潜力。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.12697"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "度量代理几何估计",
+      "sum": "MAGE利用偶然标尺进行度量级代理几何估计。",
+      "ta": "度量级几何估计对场景重建与资产制作有潜在参考。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.17342"
+    },
+    {
+      "cat": "flow",
+      "imp": "lo",
+      "title": "巨手神游戏原型技术解析",
+      "sum": "80 Level介绍Osuika巨手神游戏原型的概念与技术细节。",
+      "ta": "可速览其原型实现思路，寻找交互与视觉表现灵感。",
+      "src": "80 Level · 12-14",
+      "url": "https://80.lv/articles/this-weird-god-game-lets-you-play-as-giant-hand/"
+    },
+    {
+      "cat": "flow",
+      "imp": "mid",
+      "title": "Wētā FX融合定格与数字VFX",
+      "sum": "Wētā FX与LAIKA分享在定格动画《Wildwood》中融合数字VFX的细节。",
+      "ta": "数字VFX与定格实拍融合的流程细节，对混合管线与材质匹配有参考。",
+      "src": "80 Level · 12-14",
+      "url": "https://80.lv/articles/how-w-t-fx-brought-digital-vfx-to-laika-s-stop-motion-film-wildwood/"
+    },
+    {
+      "cat": "biz",
+      "imp": "mid",
+      "title": "生化奇兵重制扩展销魂城",
+      "sum": "艺术总监透露重制版将扩展销魂城、现代化战斗，并用新技术呈现场景。",
+      "ta": "关注其用现代技术重建经典场景的美术与渲染方向。",
+      "src": "80 Level · 12-14",
+      "url": "https://80.lv/articles/bioshock-remake-will-expand-rapture-modernize-combat-more/"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "任天堂eShop封杀低质山寨",
+      "sum": "任天堂更新eShop指南，禁止缺乏审核与质量控制的低质山寨游戏。",
+      "ta": "平台质量门槛收紧，对独立团队上线策略有影响。",
+      "src": "Game Developer · 12-14",
+      "url": "https://www.gamedeveloper.com/console/nintendo-appears-to-update-eshop-guidelines-to-bar-extremely-low-effort-games"
     }
   ],
   "flashbackTitle": "",
