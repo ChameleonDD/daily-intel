@@ -2,8 +2,171 @@
 // 与 data.js（仅今日新增）分离：data.js 是“今天有什么新的”，recent.js 是“近期攒了啥”。
 
 window.INTEL_RECENT = {
-  "updated": "2026-12-14 23:27",
+  "updated": "2026-12-16 04:08",
   "cards": [
+    {
+      "cat": "tech",
+      "imp": "hi",
+      "rank": 1,
+      "title": "DX着色器模型6.10与RTX几何",
+      "sum": "NVIDIA汇总DirectX Agility SDK 1.621、SM 6.10与RTX Mega Geometry三项游戏开发更新。",
+      "ta": "SM 6.10与Mega Geometry直接关系着色器与几何管线，值得评估对UE5渲染路径的影响。",
+      "src": "NVIDIA · 12-15",
+      "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/"
+    },
+    {
+      "cat": "flow",
+      "imp": "mid",
+      "title": "UE面部绑定工作坊免费开放",
+      "sum": "Epic开发者社区免费开放五天Face Rig Workshop，含项目文件可自建面部绑定。",
+      "ta": "面部绑定流程与项目文件可直接参考，适合角色管线搭建时对照学习。",
+      "src": "Unreal Engine · 12-15",
+      "url": "https://www.unrealengine.com/learning/learn-face-rigging-in-unreal-engine-with-the-face-rig-workshop"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "各向异性反射神经表面渲染",
+      "sum": "ShinySDF提出神经表面渲染方法，重建各向异性反射材质的外观。",
+      "ta": "各向异性高光与切线框架的联合建模，对材质表现与重建管线有参考价值。",
+      "src": "arXiv · cs.GR · 12-14",
+      "url": "https://arxiv.org/abs/2612.22592v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "解耦外观与运动的动态高斯",
+      "sum": "DAMN-GS将运动围绕场景结构组织，让细节图元共享紧凑变形场，降低逐帧计算。",
+      "ta": "动态GS的运动计算与外观密度解耦，对实时动态场景的性能优化思路有启发。",
+      "src": "arXiv · cs.GR · 12-14",
+      "url": "https://arxiv.org/abs/2612.22321v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "小模型以代码生成3D资产",
+      "sum": "Dust提出Sand3D建模语言与结构化训练数据，让小开源模型写出3D资产程序。",
+      "ta": "程序化生成3D资产的代码化路线，与植被/场景工具链的自动化方向相关。",
+      "src": "arXiv · cs.GR · 12-13",
+      "url": "https://arxiv.org/abs/2612.20963v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "可微参数曲面水密网格重建",
+      "sum": "VoxWeave通过可微参数曲面从多视角图像重建水密网格。",
+      "ta": "水密网格对物理模拟与下游管线关键，重建质量值得关注。",
+      "src": "arXiv · cs.GR · 12-13",
+      "url": "https://arxiv.org/abs/2612.20533v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "插画角色自动绑定动画",
+      "sum": "Waifu2D以代理系统为插画角色生成可响应输入的动画，替代手工分层绑定。",
+      "ta": "2D角色绑定自动化，对VTuber与2D游戏角色动画管线有直接参考。",
+      "src": "arXiv · cs.GR · 12-12",
+      "url": "https://arxiv.org/abs/2612.20310v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "无流体模拟的冲浪平衡控制",
+      "sum": "论文提出不依赖水体模拟的冲浪式平衡控制方法，降低流体环境控制成本。",
+      "ta": "流体环境角色控制的低成本替代方案，对水体交互玩法有参考。",
+      "src": "arXiv · cs.GR · 12-12",
+      "url": "https://arxiv.org/abs/2612.20106v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "文本驱动人形动作扩散",
+      "sum": "论文将文本驱动人形控制建模为动作扩散，减少对独立跟踪器的依赖。",
+      "ta": "动作生成与跟踪解耦的思路，对角色动画管线有参考价值。",
+      "src": "arXiv · cs.GR · 12-14",
+      "url": "https://arxiv.org/abs/2612.22772v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "矢量插画笔画区域耦合生成",
+      "sum": "CelVec提出耦合笔画与色区的矢量插画生成方法，输出可编辑矢量图。",
+      "ta": "可编辑矢量资产生成，对2D美术与UI资产流程有潜在参考。",
+      "src": "arXiv · cs.GR · 12-14",
+      "url": "https://arxiv.org/abs/2612.21794v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "声学浮雕神经逆向设计",
+      "sum": "论文用神经逆向设计生成声学扩散浮雕，兼顾散射效果与视觉外观。",
+      "ta": "几何与声学性能联合优化，对场景装饰几何的程序化设计有启发。",
+      "src": "arXiv · cs.GR · 12-13",
+      "url": "https://arxiv.org/abs/2612.20825v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "掌上全身动作导演系统",
+      "sum": "PocketTAKE支持用中英文描述与定时姿态或关键帧来导演全身动作。",
+      "ta": "关键帧+文本的动作导演方式，对动画预演与动作生成工具设计有参考。",
+      "src": "arXiv · cs.GR · 12-13",
+      "url": "https://arxiv.org/abs/2612.20783v1"
+    },
+    {
+      "cat": "tech",
+      "imp": "mid",
+      "title": "Unity浅水模拟实现教程",
+      "sum": "Jan Mróz分享Unity中实现简单高效浅水模拟的分步教程。",
+      "ta": "浅水模拟的轻量实现思路，对水体特效与性能取舍有直接参考。",
+      "src": "80 Level · 12-15",
+      "url": "https://80.lv/articles/how-to-implement-basic-shallow-water-simulation-in-unity/"
+    },
+    {
+      "cat": "flow",
+      "imp": "lo",
+      "title": "UE5巫师风奇幻集市城镇",
+      "sum": "Julian Cutrone展示UE5奇幻集市城镇环境并附详细拆解。",
+      "ta": "环境搭建与材质拆解，可参考其场景组织与氛围处理。",
+      "src": "80 Level · 12-15",
+      "url": "https://80.lv/articles/explore-this-beautiful-the-witcher-inspired-fantasy-market-town-in-ue5/"
+    },
+    {
+      "cat": "flow",
+      "imp": "lo",
+      "title": "指环王剧集VFX拆解",
+      "sum": "DNEG发布《指环王：力量之戒》第三季VFX拆解，含CG环境、熔岩特效与军队模拟。",
+      "ta": "熔岩FX与大规模模拟的拆解，对流体特效与群集模拟有参考。",
+      "src": "80 Level · 12-15",
+      "url": "https://80.lv/articles/dneg-released-a-vfx-breakdown-for-season-3-of-the-lord-of-the-rings-the-rings-of-power/"
+    },
+    {
+      "cat": "flow",
+      "imp": "lo",
+      "title": "流放之路2触手动画手K",
+      "sum": "《流放之路2》动画师展示全手工制作的触手动画作品。",
+      "ta": "手工触手动画的节奏与形变处理，对生物类动画有参考。",
+      "src": "80 Level · 12-15",
+      "url": "https://80.lv/articles/path-of-exile-2-animator-shows-his-tentacle-animation-work/"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "日本手机法半年开发者现状",
+      "sum": "调查显示日本手机法实施半年后，九成应用公司仍未使用新支付通道。",
+      "ta": "平台支付政策变化影响发行与商业化，速览即可。",
+      "src": "80 Level · 12-15",
+      "url": "https://80.lv/articles/six-months-under-japan-s-smartphone-act-what-developers-actually-did/"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "nWay宣布关闭工作室",
+      "sum": "《恐龙战队》开发商nWay在下架两款作品后宣布全面关闭。",
+      "ta": "行业动态速览，与TA工作无直接关联。",
+      "src": "Game Developer · 12-14",
+      "url": "https://www.gamedeveloper.com/business/power-rangers-battle-for-the-grid-developer-nway-shutting-down"
+    },
     {
       "cat": "gfx",
       "imp": "mid",
@@ -280,15 +443,6 @@ window.INTEL_RECENT = {
     {
       "cat": "gfx",
       "imp": "lo",
-      "title": "3D编码综述发布",
-      "sum": "综述将3D内容表示为可执行程序，覆盖表示、方法、基准与应用。",
-      "ta": "想了解程序化3D生成结构化路线可速览。",
-      "src": "arXiv · cs.GR · 12-10",
-      "url": "https://arxiv.org/abs/2612.17181v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
       "title": "B-Rep转CAD序列重建",
       "sum": "VeriReconFormer以图元特征解耦与显式拓扑长度，从B-Rep重建可编辑CAD序列。",
       "ta": "与程序化建模/资产参数化相关，速览即可。",
@@ -357,15 +511,6 @@ window.INTEL_RECENT = {
       "ta": "与TA日常关联弱，速览。",
       "src": "HuggingFace",
       "url": "https://huggingface.co/papers/2612.17346"
-    },
-    {
-      "cat": "flow",
-      "imp": "mid",
-      "title": "UE中制作二战飞行员模型",
-      "sum": "Anton Komarov讲解用Marvelous Designer做救生衣与降落伞布料压力，并在UE混合新旧帆布质感。",
-      "ta": "布料压力与磨损材质混合的具体做法，可借鉴到服装类资产流程。",
-      "src": "80 Level · 12-11",
-      "url": "https://80.lv/articles/how-to-build-game-ready-3d-model-of-wwii-raf-pilot-in-unreal-engine/"
     },
     {
       "cat": "flow",
@@ -531,15 +676,6 @@ window.INTEL_RECENT = {
       "ta": "武器道具的做旧与面数控制参考，Substance 高度细节流程可复用。",
       "src": "80 Level · 12-10",
       "url": "https://80.lv/articles/3d-modeling-weathering-18k-triangle-m79-grenade-launcher-prop/"
-    },
-    {
-      "cat": "flow",
-      "imp": "lo",
-      "title": "星战剧集VFX拆解",
-      "sum": "VFX 布局师分享《安多》镜头如何由视效团队制作。",
-      "ta": "影视视效镜头布局拆解，可速览参考。",
-      "src": "80 Level · 12-10",
-      "url": "https://80.lv/articles/vfx-layout-artist-on-disney-s-star-wars-series-shared-a-vfx-breakdown/"
     },
     {
       "cat": "biz",
@@ -1683,141 +1819,6 @@ window.INTEL_RECENT = {
       "ta": "动作编辑思路可关注，但与实时引擎工作流暂无直接接口。",
       "src": "arXiv · cs.GR · 11-30",
       "url": "https://arxiv.org/abs/2611.40463v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "高斯光线追踪支持广角重建",
-      "sum": "提出面向广角镜头的高斯光线追踪方法，弥补光栅化在广角下的不足。",
-      "ta": "广角/鱼眼相机下的3DGS重建，对扫描类资产与全景采集有实用价值。",
-      "src": "arXiv · cs.GR · 11-30",
-      "url": "https://arxiv.org/abs/2611.40342v1"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "Holosoma 人形全身动作追踪开源",
-      "sum": "面向Unitree G1的开源可复现全身动作追踪器。",
-      "ta": "机器人动捕方向，与游戏动画管线关联有限，速览即可。",
-      "src": "arXiv · cs.GR · 11-30",
-      "url": "https://arxiv.org/abs/2611.40248v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "Warp-2DGS 可学习扭曲核",
-      "sum": "为2D高斯泼溅引入可学习扭曲核，缓解边缘与细节过平滑。",
-      "ta": "2DGS高频几何细节恢复的改进，对扫描植被/硬表面重建质量有参考。",
-      "src": "arXiv · cs.GR · 11-29",
-      "url": "https://arxiv.org/abs/2611.40152v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "批量增量势接触加速机器人",
-      "sum": "共享结构而非决策的批量IPC，加速可变形操作轨迹求解。",
-      "ta": "物理接触求解加速，与游戏布料/柔体有间接关联，速览。",
-      "src": "arXiv · cs.GR · 11-29",
-      "url": "https://arxiv.org/abs/2611.39802v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "JADE 可编辑次表面散射",
-      "sum": "在Radiant Foam上重建可编辑散射介质，实现半透明外观编辑。",
-      "ta": "可编辑SSS对皮肤/植被叶片等半透明材质离线到实时迁移有启发。",
-      "src": "arXiv · cs.GR · 11-29",
-      "url": "https://arxiv.org/abs/2611.39801v1"
-    },
-    {
-      "cat": "flow",
-      "imp": "lo",
-      "title": "Scribe3D 从VR草图直出3D",
-      "sum": "免训练将VR草图坐标直接转为可编辑3D部件程序，不经2D中转。",
-      "ta": "程序化建模的交互式输入路径，对关卡/道具快速原型有潜在价值。",
-      "src": "arXiv · cs.GR · 11-29",
-      "url": "https://arxiv.org/abs/2611.39576v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "Hodge分解引导整数锥优化",
-      "sum": "用Hodge分解分离平滑扇与纯旋涡，改进曲面参数化整数锥选择。",
-      "ta": "参数化/UV展开的几何处理底层方法，偏学术，速览。",
-      "src": "arXiv · cs.GR · 11-29",
-      "url": "https://arxiv.org/abs/2611.39518v1"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "AAAWorld 单提示生成3A有多远",
-      "sum": "评测单条提示词生成3A级游戏世界的当前能力边界。",
-      "ta": "直接对标3A内容生成，值得看其评测维度与失败案例。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.38800"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "Eidetic Code World Model",
-      "sum": "提出一种代码世界模型论文，摘要信息有限。",
-      "ta": "信息不足，仅记录标题，速览。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.28878"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "Mundo 可定制世界模型",
-      "sum": "面向可定制化的世界模型研究。",
-      "ta": "世界模型方向，与程序化世界生成有潜在关联，值得关注。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.37932"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "GuaVAE 引导对齐VAE训练",
-      "sum": "面向潜扩散的端到端引导对齐VAE训练方法。",
-      "ta": "生成模型底层训练技巧，与TA日常无直接接口，速览。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.41506"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "ZETA 面向3A游戏的实时AGI",
-      "sum": "提出面向前沿3A游戏的零号具身任务智能体。",
-      "ta": "标题直指3A游戏内智能体，值得看其任务框架与引擎集成方式。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.36517"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "ThinkerBell 先理解再生成",
-      "sum": "面向轨迹条件视频动作编辑的先理解后生成框架。",
-      "ta": "视频动作编辑，与实时动画管线关联弱，速览。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.40295"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "PAN 2 概念与感知联合建模",
-      "sum": "联合概念与感知建模以支持世界模拟与推演推理。",
-      "ta": "世界模拟推理方向，偏研究，速览。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.38268"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "Ref-Renderer 超越几何代理",
-      "sum": "用外观感知的视频世界替代几何代理进行渲染。",
-      "ta": "外观感知渲染与世界模型结合，对实时渲染替代方案有探索价值。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.41277"
     }
   ]
 };
