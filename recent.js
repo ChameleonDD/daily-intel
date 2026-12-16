@@ -2,8 +2,143 @@
 // 与 data.js（仅今日新增）分离：data.js 是“今天有什么新的”，recent.js 是“近期攒了啥”。
 
 window.INTEL_RECENT = {
-  "updated": "2026-12-16 04:08",
+  "updated": "2026-12-16 20:12",
   "cards": [
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "高斯表面重建引入投影法线场",
+      "sum": "PNFSurf用投影法线场引导多视角重建，缓解弱纹理与遮挡下的几何歧义。",
+      "ta": "3DGS场景重建的几何质量提升，可关注其对弱纹理植被/地形表面的处理。",
+      "src": "arXiv · cs.GR · 12-15",
+      "url": "https://arxiv.org/abs/2612.24706v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "CAD装配生成引入机械关系评测",
+      "sum": "MATE-CAD基准同时评估零件几何与机械连接关系，含411个完整装配体。",
+      "ta": "程序化生成资产若涉及装配结构，可参考其评测维度而非只看外观。",
+      "src": "arXiv · cs.GR · 12-15",
+      "url": "https://arxiv.org/abs/2612.24648v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "全合一图像复原保真优先训练",
+      "sum": "FF-AdaIR面向LoViF挑战赛，在未知退化类型下统一处理模糊、低光、雾雨雪。",
+      "ta": "离线素材修复与贴图清理可参考其无标签退化处理思路。",
+      "src": "arXiv · cs.GR · 12-15",
+      "url": "https://arxiv.org/abs/2612.24556v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "视频扩散模型可控合成流体运动",
+      "sum": "用视频扩散模型为风景图生成可控流体运动，应对复杂多样的流态。",
+      "ta": "与Niagara流体特效的参考素材生成相关，可关注其运动可控性。",
+      "src": "arXiv · cs.GR · 12-15",
+      "url": "https://arxiv.org/abs/2612.24213v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "LargeGS支持大规模无人机场景训练",
+      "sum": "针对数千张重叠航拍图，突破单卡显存限制训练3DGS大场景。",
+      "ta": "大世界植被/地形重建的显存瓶颈方案，值得看其分块与调度策略。",
+      "src": "arXiv · cs.GR · 12-15",
+      "url": "https://arxiv.org/abs/2612.23870v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "稀疏视角断层重建加几何约束",
+      "sum": "Tomori用保几何高斯细化约束稀疏视角CT重建，缓解欠定问题。",
+      "ta": "非RGB模态的高斯重建思路，可作几何约束方法的旁证参考。",
+      "src": "arXiv · cs.GR · 12-15",
+      "url": "https://arxiv.org/abs/2612.23843v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "跨机器人运动重定向新方法",
+      "sum": "XRetarget迁移连杆朝向与足部接触时序，适配不同体型与运动学结构。",
+      "ta": "角色动画重定向的接触时序约束思路，可迁移到不同体型角色。",
+      "src": "arXiv · cs.GR · 12-15",
+      "url": "https://arxiv.org/abs/2612.23821v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "图生3D生成器隐含相机位姿",
+      "sum": "CamTrace发现TRELLIS类生成器的交叉注意力已编码相机位姿，可用于场景摆放。",
+      "ta": "AI生成资产入场景的自动对齐问题，这条给出免额外求解的线索。",
+      "src": "arXiv · cs.GR · 12-14",
+      "url": "https://arxiv.org/abs/2612.22282v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "按需生长的智能体世界模型",
+      "sum": "Just-in-Time Worlds提出随探索路径按需生成的世界模型。",
+      "ta": "程序化世界生成的新范式，可关注其增量生成的组织方式。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.22951"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "单世界模型输出手姿与相机轨迹",
+      "sum": "Anneal从第一人称视频的单世界模型同时输出手部姿态、相机轨迹与动作语言。",
+      "ta": "第一人称动画与相机轨迹生成的联合建模，可作动捕替代思路参考。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.24835"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "龙卷风摧毁特效基于真实航拍",
+      "sum": "Alvaro Cavero的Pyro模拟参考真实无人机素材，呈现龙卷风破坏场景。",
+      "ta": "Pyro大尺度破坏特效的参考案例，值得看其尺度感与碎片处理。",
+      "src": "80 Level · 12-16",
+      "url": "https://80.lv/articles/take-a-look-at-this-insanely-realistic-tornado-destruction-vfx-scene/"
+    },
+    {
+      "cat": "flow",
+      "imp": "lo",
+      "title": "骑士归城场景的复杂布光解析",
+      "sum": "作者分享用眼神传递矛盾情绪、以布光突出场景二元性，并坚持用Blender 3.6。",
+      "ta": "布光与情绪表达的案例拆解，可看其灯光分层与版本取舍理由。",
+      "src": "80 Level · 12-16",
+      "url": "https://80.lv/articles/making-an-intricately-lit-painterly-scene-of-a-knight-returning-to-her-castle/"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "s&box转为免费游玩",
+      "sum": "Facepunch宣布Garry's Mod继任者s&box免费开放，并移除香肠人。",
+      "ta": "UGC平台生态变动，关注其对创作者工具链与脚本生态的影响。",
+      "src": "80 Level · 12-16",
+      "url": "https://80.lv/articles/garry-s-mod-successor-s-box-is-now-free-to-play/"
+    },
+    {
+      "cat": "biz",
+      "imp": "mid",
+      "title": "Epic高管称AI数月可造GTA6级游戏",
+      "sum": "Epic COO认为AI可承担大部分开发流程，人类负责打磨乐趣，Sweeney表示认同。",
+      "ta": "引擎方对AI生产流程的公开表态，可留意其对工具链路线的影响。",
+      "src": "80 Level · 12-16",
+      "url": "https://80.lv/articles/epic-coo-says-ai-could-build-a-game-like-gta-6-game-in-months/"
+    },
+    {
+      "cat": "flow",
+      "imp": "lo",
+      "title": "布娃娃物理游戏做成百万创作者经济",
+      "sum": "Melon Sandbox从2D布娃娃游戏发展为含Lua脚本、多人物理与创作者商店的平台。",
+      "ta": "物理沙盒加脚本扩展的UGC模式，可看其物理与脚本接口设计。",
+      "src": "80 Level · 12-15",
+      "url": "https://80.lv/articles/how-melon-sandbox-went-from-ragdoll-physics-to-a-usd1-37-million-creator-economy/"
+    },
     {
       "cat": "tech",
       "imp": "hi",
@@ -40,15 +175,6 @@ window.INTEL_RECENT = {
       "ta": "动态GS的运动计算与外观密度解耦，对实时动态场景的性能优化思路有启发。",
       "src": "arXiv · cs.GR · 12-14",
       "url": "https://arxiv.org/abs/2612.22321v1"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "小模型以代码生成3D资产",
-      "sum": "Dust提出Sand3D建模语言与结构化训练数据，让小开源模型写出3D资产程序。",
-      "ta": "程序化生成3D资产的代码化路线，与植被/场景工具链的自动化方向相关。",
-      "src": "arXiv · cs.GR · 12-13",
-      "url": "https://arxiv.org/abs/2612.20963v1"
     },
     {
       "cat": "gfx",
@@ -945,15 +1071,6 @@ window.INTEL_RECENT = {
     },
     {
       "cat": "gfx",
-      "imp": "mid",
-      "title": "视频转可编辑参数化 CAD",
-      "sum": "VidCADeau 结合人类相机运动，从视频生成可执行的 CadQuery 程序。",
-      "ta": "关注其从观测推断建模操作的能力，对硬表面资产参数化重建流程有启发。",
-      "src": "arXiv · cs.GR · 12-07",
-      "url": "https://arxiv.org/abs/2612.10776v1"
-    },
-    {
-      "cat": "gfx",
       "imp": "lo",
       "title": "可微半空间基元紧凑 CSG 抽象",
       "sum": "用可微半空间基元做 3D 形状 CSG 抽象，在紧凑参数与精度间取平衡。",
@@ -1702,123 +1819,6 @@ window.INTEL_RECENT = {
       "ta": "零安装的程序化纹理/光照工具，适合快速做材质原型与植被贴图试验。",
       "src": "80 Level · 12-02",
       "url": "https://80.lv/articles/free-browser-based-procedural-toolkit-for-lighting-texturing/"
-    },
-    {
-      "cat": "flow",
-      "imp": "mid",
-      "title": "自写涂抹拖影运动模糊系统",
-      "sum": "Theodore Daley 拆解 YMA Painterly 着色器下的风格化高速追车，含自写 smear/streak 运动模糊。",
-      "ta": "自写运动模糊+风格化着色器的组合思路，对做风格化特效与后期拖影有直接参考。",
-      "src": "80 Level · 12-02",
-      "url": "https://80.lv/articles/breakdown-stylized-high-speed-car-chase-with-yma-painterly-shaders/"
-    },
-    {
-      "cat": "flow",
-      "imp": "mid",
-      "title": "游戏级剪刀手爱德华角色",
-      "sum": "Spyridon Boviatsos 用 Depp  likeness 制作游戏级爱德华模型，拆解剪刀刃雕刻与皮革材质。",
-      "ta": "硬表面精细雕刻与写实皮革材质的完整拆解，可作角色材质参考。",
-      "src": "80 Level · 12-02",
-      "url": "https://80.lv/articles/recreating-edward-scissorhands-as-a-game-ready-3d-character/"
-    },
-    {
-      "cat": "flow",
-      "imp": "lo",
-      "title": "可编辑矢量科学配图生成",
-      "sum": "Agent2Figure 通过几何编译生成可编辑矢量的有据可依科学配图。",
-      "ta": "矢量几何编译思路可作图表/UI 生成参考，与游戏管线关联弱。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.02439"
-    },
-    {
-      "cat": "biz",
-      "imp": "mid",
-      "title": "Arkane Lyon 传被 Xbox 出售",
-      "sum": "报道称 Xbox 接近敲定将 Arkane Lyon 出售给神秘买家，交易允许其完成 Marvel's Blade。",
-      "ta": "工作室易主影响项目排期与外包合作，关注 Blade 后续技术走向。",
-      "src": "Game Developer · 12-01",
-      "url": "https://www.gamedeveloper.com/business/report-a-mysterious-buyer-is-set-to-acquire-arkane-lyon-from-xbox"
-    },
-    {
-      "cat": "biz",
-      "imp": "mid",
-      "title": "State of Decay 3 换发行转抢先",
-      "sum": "原 Xbox 第一方的 State of Decay 3 改由 Secret Mode 发行，明年三月抢先体验。",
-      "ta": "发行结构变动，关注其 UE 项目在抢先阶段的性能与内容节奏。",
-      "src": "Game Developer · 12-02",
-      "url": "https://www.gamedeveloper.com/business/state-of-decay-3-links-up-with-star-wars-galactic-racer-publisher-secret-mode"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "GTA6 原声带登顶公告牌",
-      "sum": "GTA VI 原声带成为首个登顶 Billboard 200 的游戏原声专辑。",
-      "ta": "行业里程碑，与 TA 技术工作无关，速览。",
-      "src": "Game Developer · 12-01",
-      "url": "https://www.gamedeveloper.com/audio/grand-theft-auto-vi-the-album-debuts-at-number-one-on-the-billboard-top-200-the-first-video-game-soundtrack-to-ever-do-so"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "上古卷轴OL 关闭官方论坛",
-      "sum": "ZeniMax 旗下 ESO 将关闭官方论坛，此前工作室经历大规模裁员。",
-      "ta": "社区运营变动，速览即可。",
-      "src": "80 Level · 12-02",
-      "url": "https://80.lv/articles/the-elder-scrolls-online-is-closing-its-official-forums/"
-    },
-    {
-      "cat": "flow",
-      "imp": "mid",
-      "title": "Epic 11月免费学习内容上线",
-      "sum": "涵盖AI工作流、风格化MetaHuman、跑酷玩法与MegaLights等UE教程。",
-      "ta": "MegaLights与风格化MetaHuman教程值得一看，可直接对照自家光照与角色管线。",
-      "src": "Unreal Engine · 11-30",
-      "url": "https://www.unrealengine.com/learning/november-epic-learning-content-ai-workflows-stylized-metahumans-mover-and-more"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "FlowSplat 用归一化流分配高斯",
-      "sum": "用归一化流做全局高斯分配，改善稀疏视角重建质量。",
-      "ta": "稀疏视角重建的全局基元分配思路，可参考其初始化策略用于植被/场景扫描资产。",
-      "src": "arXiv · cs.GR · 11-30",
-      "url": "https://arxiv.org/abs/2611.41893v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "DiffNeuSim 可微神经肌肉仿真器",
-      "sum": "GPU加速可微全身肌肉骨骼动力学仿真，含356块肌肉。",
-      "ta": "与游戏实时管线距离较远，仅作生物力学仿真动向速览。",
-      "src": "arXiv · cs.GR · 11-30",
-      "url": "https://arxiv.org/abs/2611.41579v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "有理调和纹理表达高频外观",
-      "sum": "用热核纹理的有理形式提升逐核表达力，还原高频表面外观。",
-      "ta": "高频表面外观的纹理表示新思路，对材质细节压缩与还原有潜在参考价值。",
-      "src": "arXiv · cs.GR · 11-30",
-      "url": "https://arxiv.org/abs/2611.40905v1"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "Proteus 可扩展穿衣人体数据引擎",
-      "sum": "面向模板对齐穿衣人体几何的可扩展数据引擎，资产可直接驱动动画。",
-      "ta": "模板对齐+骨骼绑定的统一表示，对角色资产生成与批量绑定流程有参考意义。",
-      "src": "arXiv · cs.GR · 11-30",
-      "url": "https://arxiv.org/abs/2611.40830v1"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "VMEdit 零样本视频动作编辑",
-      "sum": "通过代理到真实的迁移，实现语言指令引导的视频人体动作编辑。",
-      "ta": "动作编辑思路可关注，但与实时引擎工作流暂无直接接口。",
-      "src": "arXiv · cs.GR · 11-30",
-      "url": "https://arxiv.org/abs/2611.40463v1"
     }
   ]
 };

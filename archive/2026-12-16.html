@@ -152,7 +152,7 @@
 window.INTEL_DATA = {
   "date": "2026年12月16日 · 周三",
   "tagline": "为留存而读，不为刷新而读",
-  "todayHtml": "今天值得停下精读的有：<em>DX着色器模型6.10与RTX几何</em>。其余按重要性自动排序，红色优先。",
+  "todayHtml": "今天值得停下精读的有：<em>高斯表面重建引入投影法线场</em> / <em>CAD装配生成引入机械关系评测</em> / <em>全合一图像复原保真优先训练</em>。其余按重要性自动排序，红色优先。",
   "channels": [
     {
       "key": "x",
@@ -274,176 +274,139 @@ window.INTEL_DATA = {
       "url": "https://x.com/arena/status/2065112147093545333"
     },
     {
-      "cat": "tech",
-      "imp": "hi",
-      "rank": 1,
-      "title": "DX着色器模型6.10与RTX几何",
-      "sum": "NVIDIA汇总DirectX Agility SDK 1.621、SM 6.10与RTX Mega Geometry三项游戏开发更新。",
-      "ta": "SM 6.10与Mega Geometry直接关系着色器与几何管线，值得评估对UE5渲染路径的影响。",
-      "src": "NVIDIA · 12-15",
-      "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/"
-    },
-    {
-      "cat": "flow",
+      "cat": "gfx",
       "imp": "mid",
-      "title": "UE面部绑定工作坊免费开放",
-      "sum": "Epic开发者社区免费开放五天Face Rig Workshop，含项目文件可自建面部绑定。",
-      "ta": "面部绑定流程与项目文件可直接参考，适合角色管线搭建时对照学习。",
-      "src": "Unreal Engine · 12-15",
-      "url": "https://www.unrealengine.com/learning/learn-face-rigging-in-unreal-engine-with-the-face-rig-workshop"
+      "title": "高斯表面重建引入投影法线场",
+      "sum": "PNFSurf用投影法线场引导多视角重建，缓解弱纹理与遮挡下的几何歧义。",
+      "ta": "3DGS场景重建的几何质量提升，可关注其对弱纹理植被/地形表面的处理。",
+      "src": "arXiv · cs.GR · 12-15",
+      "url": "https://arxiv.org/abs/2612.24706v1"
     },
     {
       "cat": "gfx",
       "imp": "mid",
-      "title": "各向异性反射神经表面渲染",
-      "sum": "ShinySDF提出神经表面渲染方法，重建各向异性反射材质的外观。",
-      "ta": "各向异性高光与切线框架的联合建模，对材质表现与重建管线有参考价值。",
-      "src": "arXiv · cs.GR · 12-14",
-      "url": "https://arxiv.org/abs/2612.22592v1"
+      "title": "CAD装配生成引入机械关系评测",
+      "sum": "MATE-CAD基准同时评估零件几何与机械连接关系，含411个完整装配体。",
+      "ta": "程序化生成资产若涉及装配结构，可参考其评测维度而非只看外观。",
+      "src": "arXiv · cs.GR · 12-15",
+      "url": "https://arxiv.org/abs/2612.24648v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "全合一图像复原保真优先训练",
+      "sum": "FF-AdaIR面向LoViF挑战赛，在未知退化类型下统一处理模糊、低光、雾雨雪。",
+      "ta": "离线素材修复与贴图清理可参考其无标签退化处理思路。",
+      "src": "arXiv · cs.GR · 12-15",
+      "url": "https://arxiv.org/abs/2612.24556v1"
     },
     {
       "cat": "gfx",
       "imp": "mid",
-      "title": "解耦外观与运动的动态高斯",
-      "sum": "DAMN-GS将运动围绕场景结构组织，让细节图元共享紧凑变形场，降低逐帧计算。",
-      "ta": "动态GS的运动计算与外观密度解耦，对实时动态场景的性能优化思路有启发。",
-      "src": "arXiv · cs.GR · 12-14",
-      "url": "https://arxiv.org/abs/2612.22321v1"
+      "title": "视频扩散模型可控合成流体运动",
+      "sum": "用视频扩散模型为风景图生成可控流体运动，应对复杂多样的流态。",
+      "ta": "与Niagara流体特效的参考素材生成相关，可关注其运动可控性。",
+      "src": "arXiv · cs.GR · 12-15",
+      "url": "https://arxiv.org/abs/2612.24213v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "LargeGS支持大规模无人机场景训练",
+      "sum": "针对数千张重叠航拍图，突破单卡显存限制训练3DGS大场景。",
+      "ta": "大世界植被/地形重建的显存瓶颈方案，值得看其分块与调度策略。",
+      "src": "arXiv · cs.GR · 12-15",
+      "url": "https://arxiv.org/abs/2612.23870v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "稀疏视角断层重建加几何约束",
+      "sum": "Tomori用保几何高斯细化约束稀疏视角CT重建，缓解欠定问题。",
+      "ta": "非RGB模态的高斯重建思路，可作几何约束方法的旁证参考。",
+      "src": "arXiv · cs.GR · 12-15",
+      "url": "https://arxiv.org/abs/2612.23843v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "跨机器人运动重定向新方法",
+      "sum": "XRetarget迁移连杆朝向与足部接触时序，适配不同体型与运动学结构。",
+      "ta": "角色动画重定向的接触时序约束思路，可迁移到不同体型角色。",
+      "src": "arXiv · cs.GR · 12-15",
+      "url": "https://arxiv.org/abs/2612.23821v1"
     },
     {
       "cat": "ai",
       "imp": "mid",
-      "title": "小模型以代码生成3D资产",
-      "sum": "Dust提出Sand3D建模语言与结构化训练数据，让小开源模型写出3D资产程序。",
-      "ta": "程序化生成3D资产的代码化路线，与植被/场景工具链的自动化方向相关。",
-      "src": "arXiv · cs.GR · 12-13",
-      "url": "https://arxiv.org/abs/2612.20963v1"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "3D程序反馈基准评测",
-      "sum": "论文基准化编码代理生成3D程序时的反馈机制，区分代理所见与验证器所验。",
-      "ta": "3D生成代理的验证闭环设计，对程序化资产生成工具的可控性有参考。",
-      "src": "arXiv · cs.GR · 12-13",
-      "url": "https://arxiv.org/abs/2612.20801v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "可微参数曲面水密网格重建",
-      "sum": "VoxWeave通过可微参数曲面从多视角图像重建水密网格。",
-      "ta": "水密网格对物理模拟与下游管线关键，重建质量值得关注。",
-      "src": "arXiv · cs.GR · 12-13",
-      "url": "https://arxiv.org/abs/2612.20533v1"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "插画角色自动绑定动画",
-      "sum": "Waifu2D以代理系统为插画角色生成可响应输入的动画，替代手工分层绑定。",
-      "ta": "2D角色绑定自动化，对VTuber与2D游戏角色动画管线有直接参考。",
-      "src": "arXiv · cs.GR · 12-12",
-      "url": "https://arxiv.org/abs/2612.20310v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "无流体模拟的冲浪平衡控制",
-      "sum": "论文提出不依赖水体模拟的冲浪式平衡控制方法，降低流体环境控制成本。",
-      "ta": "流体环境角色控制的低成本替代方案，对水体交互玩法有参考。",
-      "src": "arXiv · cs.GR · 12-12",
-      "url": "https://arxiv.org/abs/2612.20106v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "文本驱动人形动作扩散",
-      "sum": "论文将文本驱动人形控制建模为动作扩散，减少对独立跟踪器的依赖。",
-      "ta": "动作生成与跟踪解耦的思路，对角色动画管线有参考价值。",
+      "title": "图生3D生成器隐含相机位姿",
+      "sum": "CamTrace发现TRELLIS类生成器的交叉注意力已编码相机位姿，可用于场景摆放。",
+      "ta": "AI生成资产入场景的自动对齐问题，这条给出免额外求解的线索。",
       "src": "arXiv · cs.GR · 12-14",
-      "url": "https://arxiv.org/abs/2612.22772v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "矢量插画笔画区域耦合生成",
-      "sum": "CelVec提出耦合笔画与色区的矢量插画生成方法，输出可编辑矢量图。",
-      "ta": "可编辑矢量资产生成，对2D美术与UI资产流程有潜在参考。",
-      "src": "arXiv · cs.GR · 12-14",
-      "url": "https://arxiv.org/abs/2612.21794v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "声学浮雕神经逆向设计",
-      "sum": "论文用神经逆向设计生成声学扩散浮雕，兼顾散射效果与视觉外观。",
-      "ta": "几何与声学性能联合优化，对场景装饰几何的程序化设计有启发。",
-      "src": "arXiv · cs.GR · 12-13",
-      "url": "https://arxiv.org/abs/2612.20825v1"
+      "url": "https://arxiv.org/abs/2612.22282v1"
     },
     {
       "cat": "ai",
       "imp": "lo",
-      "title": "掌上全身动作导演系统",
-      "sum": "PocketTAKE支持用中英文描述与定时姿态或关键帧来导演全身动作。",
-      "ta": "关键帧+文本的动作导演方式，对动画预演与动作生成工具设计有参考。",
-      "src": "arXiv · cs.GR · 12-13",
-      "url": "https://arxiv.org/abs/2612.20783v1"
+      "title": "按需生长的智能体世界模型",
+      "sum": "Just-in-Time Worlds提出随探索路径按需生成的世界模型。",
+      "ta": "程序化世界生成的新范式，可关注其增量生成的组织方式。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.22951"
     },
     {
-      "cat": "tech",
+      "cat": "ai",
+      "imp": "lo",
+      "title": "单世界模型输出手姿与相机轨迹",
+      "sum": "Anneal从第一人称视频的单世界模型同时输出手部姿态、相机轨迹与动作语言。",
+      "ta": "第一人称动画与相机轨迹生成的联合建模，可作动捕替代思路参考。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.24835"
+    },
+    {
+      "cat": "gfx",
       "imp": "mid",
-      "title": "Unity浅水模拟实现教程",
-      "sum": "Jan Mróz分享Unity中实现简单高效浅水模拟的分步教程。",
-      "ta": "浅水模拟的轻量实现思路，对水体特效与性能取舍有直接参考。",
-      "src": "80 Level · 12-15",
-      "url": "https://80.lv/articles/how-to-implement-basic-shallow-water-simulation-in-unity/"
+      "title": "龙卷风摧毁特效基于真实航拍",
+      "sum": "Alvaro Cavero的Pyro模拟参考真实无人机素材，呈现龙卷风破坏场景。",
+      "ta": "Pyro大尺度破坏特效的参考案例，值得看其尺度感与碎片处理。",
+      "src": "80 Level · 12-16",
+      "url": "https://80.lv/articles/take-a-look-at-this-insanely-realistic-tornado-destruction-vfx-scene/"
     },
     {
       "cat": "flow",
       "imp": "lo",
-      "title": "UE5巫师风奇幻集市城镇",
-      "sum": "Julian Cutrone展示UE5奇幻集市城镇环境并附详细拆解。",
-      "ta": "环境搭建与材质拆解，可参考其场景组织与氛围处理。",
-      "src": "80 Level · 12-15",
-      "url": "https://80.lv/articles/explore-this-beautiful-the-witcher-inspired-fantasy-market-town-in-ue5/"
-    },
-    {
-      "cat": "flow",
-      "imp": "lo",
-      "title": "指环王剧集VFX拆解",
-      "sum": "DNEG发布《指环王：力量之戒》第三季VFX拆解，含CG环境、熔岩特效与军队模拟。",
-      "ta": "熔岩FX与大规模模拟的拆解，对流体特效与群集模拟有参考。",
-      "src": "80 Level · 12-15",
-      "url": "https://80.lv/articles/dneg-released-a-vfx-breakdown-for-season-3-of-the-lord-of-the-rings-the-rings-of-power/"
-    },
-    {
-      "cat": "flow",
-      "imp": "lo",
-      "title": "流放之路2触手动画手K",
-      "sum": "《流放之路2》动画师展示全手工制作的触手动画作品。",
-      "ta": "手工触手动画的节奏与形变处理，对生物类动画有参考。",
-      "src": "80 Level · 12-15",
-      "url": "https://80.lv/articles/path-of-exile-2-animator-shows-his-tentacle-animation-work/"
+      "title": "骑士归城场景的复杂布光解析",
+      "sum": "作者分享用眼神传递矛盾情绪、以布光突出场景二元性，并坚持用Blender 3.6。",
+      "ta": "布光与情绪表达的案例拆解，可看其灯光分层与版本取舍理由。",
+      "src": "80 Level · 12-16",
+      "url": "https://80.lv/articles/making-an-intricately-lit-painterly-scene-of-a-knight-returning-to-her-castle/"
     },
     {
       "cat": "biz",
       "imp": "lo",
-      "title": "日本手机法半年开发者现状",
-      "sum": "调查显示日本手机法实施半年后，九成应用公司仍未使用新支付通道。",
-      "ta": "平台支付政策变化影响发行与商业化，速览即可。",
-      "src": "80 Level · 12-15",
-      "url": "https://80.lv/articles/six-months-under-japan-s-smartphone-act-what-developers-actually-did/"
+      "title": "s&box转为免费游玩",
+      "sum": "Facepunch宣布Garry's Mod继任者s&box免费开放，并移除香肠人。",
+      "ta": "UGC平台生态变动，关注其对创作者工具链与脚本生态的影响。",
+      "src": "80 Level · 12-16",
+      "url": "https://80.lv/articles/garry-s-mod-successor-s-box-is-now-free-to-play/"
     },
     {
       "cat": "biz",
+      "imp": "mid",
+      "title": "Epic高管称AI数月可造GTA6级游戏",
+      "sum": "Epic COO认为AI可承担大部分开发流程，人类负责打磨乐趣，Sweeney表示认同。",
+      "ta": "引擎方对AI生产流程的公开表态，可留意其对工具链路线的影响。",
+      "src": "80 Level · 12-16",
+      "url": "https://80.lv/articles/epic-coo-says-ai-could-build-a-game-like-gta-6-game-in-months/"
+    },
+    {
+      "cat": "flow",
       "imp": "lo",
-      "title": "nWay宣布关闭工作室",
-      "sum": "《恐龙战队》开发商nWay在下架两款作品后宣布全面关闭。",
-      "ta": "行业动态速览，与TA工作无直接关联。",
-      "src": "Game Developer · 12-14",
-      "url": "https://www.gamedeveloper.com/business/power-rangers-battle-for-the-grid-developer-nway-shutting-down"
+      "title": "布娃娃物理游戏做成百万创作者经济",
+      "sum": "Melon Sandbox从2D布娃娃游戏发展为含Lua脚本、多人物理与创作者商店的平台。",
+      "ta": "物理沙盒加脚本扩展的UGC模式，可看其物理与脚本接口设计。",
+      "src": "80 Level · 12-15",
+      "url": "https://80.lv/articles/how-melon-sandbox-went-from-ragdoll-physics-to-a-usd1-37-million-creator-economy/"
     }
   ],
   "flashbackTitle": "",
@@ -458,10 +421,9 @@ window.INTEL_DATA = {
       "HuggingFace",
       "80 Level",
       "Game Developer",
-      "Tech-Artists",
       "X（沿用上次本机抓取）"
     ],
-    "missed": ""
+    "missed": "未覆盖：Tech-Artists。"
   },
   "xStale": false
 };
