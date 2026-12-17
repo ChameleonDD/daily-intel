@@ -2,8 +2,170 @@
 // 与 data.js（仅今日新增）分离：data.js 是“今天有什么新的”，recent.js 是“近期攒了啥”。
 
 window.INTEL_RECENT = {
-  "updated": "2026-12-16 20:12",
+  "updated": "2026-12-17 15:01",
   "cards": [
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "神经渲染学习纹理与动态光照",
+      "sum": "Inferred Shading 用 GPU 引导的神经渲染学习场景纹理与动态光照，降低交互渲染开销。",
+      "ta": "关注其如何把纹理与动态光照复杂度交给网络推断，对实时渲染管线的性能取舍有参考价值。",
+      "src": "arXiv · cs.GR · 12-15",
+      "url": "https://arxiv.org/abs/2612.25612v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "SDF 实时雕刻框架",
+      "sum": "RT-Sculpt 用显式局部残差替代网络微调，实现神经隐式表面的实时交互雕刻。",
+      "ta": "局部残差思路对程序化生成与 SDF 建模工具的实时编辑性能有借鉴意义。",
+      "src": "arXiv · cs.GR · 12-15",
+      "url": "https://arxiv.org/abs/2612.25433v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "复合织物真实感模拟",
+      "sum": "针对被子、羽绒服等复合织物，同时模拟外壳与可压缩填充物的外观与形变。",
+      "ta": "布料/填充物耦合模拟对角色服装与场景布料的真实感表现有参考价值。",
+      "src": "arXiv · cs.GR · 12-16",
+      "url": "https://arxiv.org/abs/2612.25751v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "按基因型生成 4D 植物",
+      "sum": "PhenoGen 从重建的植物扫描生成逐基因型的 4D 植物生长序列。",
+      "ta": "与植被程序化生成直接相关，可关注其从扫描到 4D 生长的重建与生成流程。",
+      "src": "arXiv · cs.GR · 12-16",
+      "url": "https://arxiv.org/abs/2612.25749v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "3D 编辑感知均匀滑块",
+      "sum": "提出免训练的感知均匀滑块，让用户控制文本指令对 3D 资产的施加强度。",
+      "ta": "对 3D 资产生成工具的可控性设计有启发，关注其免训练实现方式。",
+      "src": "arXiv · cs.GR · 12-16",
+      "url": "https://arxiv.org/abs/2612.27192v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "对齐变形空间复用形变",
+      "sum": "AlignDeformer 学习对齐的变形空间，使一个形状上的形变可复用到其他形状。",
+      "ta": "对 3D 资产变形与程序化编辑的跨资产复用有参考价值。",
+      "src": "arXiv · cs.GR · 12-16",
+      "url": "https://arxiv.org/abs/2612.26059v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "2D 表演可编程对象模型",
+      "sum": "Vibe-Anime 用统一对象模型与同步空间计算，把 2D 表演组织为可保存修订的对象。",
+      "ta": "对 2D 动画/表演工具的数据组织方式有速览价值。",
+      "src": "arXiv · cs.GR · 12-16",
+      "url": "https://arxiv.org/abs/2612.26712v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "物理化运动流形",
+      "sum": "PMM 通过监督跟踪把运动生成器的输出物理化，减少不可执行的动作残差。",
+      "ta": "对角色动画生成与物理约束结合的方向可速览。",
+      "src": "arXiv · cs.GR · 12-16",
+      "url": "https://arxiv.org/abs/2612.26671v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "形状空间上的谱标架场",
+      "sum": "提出形状空间上的谱标架场，解决多参数形状空间特征函数交叉问题。",
+      "ta": "偏几何处理理论，对形状分析与参数化方向可速览。",
+      "src": "arXiv · cs.GR · 12-16",
+      "url": "https://arxiv.org/abs/2612.26610v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "第一视角重建全身动作",
+      "sum": "Comet 从第一视角观测逐步生长出全身动作，缓解手部与身体观测稀疏问题。",
+      "ta": "对动捕与角色动画数据来源方向可速览。",
+      "src": "arXiv · cs.GR · 12-16",
+      "url": "https://arxiv.org/abs/2612.25656v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "跨骨架动作迁移 BlendAnything",
+      "sum": "BlendAnything 用扩散模型分离动作与骨骼结构，在不同角色骨架间混合与重定向动画。",
+      "ta": "对动画重定向与角色管线自动化有直接参考价值。",
+      "src": "80 Level · 12-16",
+      "url": "https://80.lv/articles/how-blendanything-transfers-motion-between-different-character-rigs/"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "姿态对齐多模态高斯泼溅",
+      "sum": "PoseSpecGS 结合姿态对齐与光谱响应渲染的多模态高斯泼溅方法。",
+      "ta": "对高斯泼溅与多模态渲染方向可速览。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.22300"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "数字世界模型预测基础设施物理",
+      "sum": "Digital World Models 通过学习基础设施物理，在云端做前瞻预测。",
+      "ta": "与游戏实时渲染关联弱，仅作世界模型方向速览。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.26213"
+    },
+    {
+      "cat": "flow",
+      "imp": "mid",
+      "title": "GPU 加速 UV 打包插件",
+      "sum": "UVPackmaster 4 同时调用 CPU 与全部 GPU，数秒内打包数千 UV 岛。",
+      "ta": "对资产管线中的 UV 打包效率提升有直接价值，值得关注。",
+      "src": "80 Level · 12-16",
+      "url": "https://80.lv/articles/pack-thousands-of-uv-islands-in-seconds-with-this-engine-accelerated-blender-add-on/"
+    },
+    {
+      "cat": "flow",
+      "imp": "lo",
+      "title": "Blender 动画免费工具",
+      "sum": "Animo for Maya 已移植到 Blender，另有免费工具简化 Blender 动画。",
+      "ta": "对动画制作工具链可速览。",
+      "src": "80 Level · 12-16",
+      "url": "https://80.lv/articles/make-blender-animation-easier-with-these-free-tools/"
+    },
+    {
+      "cat": "biz",
+      "imp": "mid",
+      "title": "EA 与 Savvy 合并成立新公司",
+      "sum": "EA 与 Savvy Games Group 正式合并为 Savvy Entertainment，Andrew Wilson 任 CEO。",
+      "ta": "行业格局变动，关注其对引擎与工具链生态的潜在影响。",
+      "src": "Game Developer · 12-16",
+      "url": "https://www.gamedeveloper.com/business/saudi-arabia-s-public-investment-fund-officially-merges-savvy-games-group-with-electronic-arts"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "任天堂整治 eShop 劣质克隆",
+      "sum": "误导截图、复用资产、几乎不可玩的游戏可能被 Switch 与 Switch 2 eShop 下架。",
+      "ta": "对资产合规与商店审核标准可速览。",
+      "src": "80 Level · 12-16",
+      "url": "https://80.lv/articles/nintendo-is-cracking-down-on-eshop-slop-and-clones/"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "1047 Games 复盘失败经历",
+      "sum": "1047 Games 在裁员与 Empulse 失败后仍存续，公开复盘 Splitgate 与 Empulse 的困境。",
+      "ta": "行业复盘案例，可速览。",
+      "src": "Game Developer · 12-16",
+      "url": "https://www.gamedeveloper.com/business/splitgate-developers-1047-games-reveal-they-are-still-around-in-postmortem-assessment"
+    },
     {
       "cat": "gfx",
       "imp": "mid",
@@ -66,15 +228,6 @@ window.INTEL_RECENT = {
       "ta": "角色动画重定向的接触时序约束思路，可迁移到不同体型角色。",
       "src": "arXiv · cs.GR · 12-15",
       "url": "https://arxiv.org/abs/2612.23821v1"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "图生3D生成器隐含相机位姿",
-      "sum": "CamTrace发现TRELLIS类生成器的交叉注意力已编码相机位姿，可用于场景摆放。",
-      "ta": "AI生成资产入场景的自动对齐问题，这条给出免额外求解的线索。",
-      "src": "arXiv · cs.GR · 12-14",
-      "url": "https://arxiv.org/abs/2612.22282v1"
     },
     {
       "cat": "ai",
@@ -391,15 +544,6 @@ window.INTEL_RECENT = {
       "ta": "关注其用现代技术重建经典场景的美术与渲染方向。",
       "src": "80 Level · 12-14",
       "url": "https://80.lv/articles/bioshock-remake-will-expand-rapture-modernize-combat-more/"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "任天堂eShop封杀低质山寨",
-      "sum": "任天堂更新eShop指南，禁止缺乏审核与质量控制的低质山寨游戏。",
-      "ta": "平台质量门槛收紧，对独立团队上线策略有影响。",
-      "src": "Game Developer · 12-14",
-      "url": "https://www.gamedeveloper.com/console/nintendo-appears-to-update-eshop-guidelines-to-bar-extremely-low-effort-games"
     },
     {
       "cat": "biz",
@@ -1673,152 +1817,6 @@ window.INTEL_RECENT = {
       "ta": "可看其绑定与海量手工动画在引擎内的组织方式。",
       "src": "80 Level · 12-04",
       "url": "https://80.lv/articles/how-ubisoft-rebuilt-rayman-legends-in-3d-with-over-7-000-handcrafted-animations/"
-    },
-    {
-      "cat": "biz",
-      "imp": "mid",
-      "title": "Steam 八成新作难过 10 人",
-      "sum": "研究称超 80% Steam 新作同时在线未破 10 人，生成式 AI 与市场饱和加剧曝光难题。",
-      "ta": "行业环境信息，了解独立发行难度即可。",
-      "src": "80 Level · 12-03",
-      "url": "https://80.lv/articles/steam-discoverability-crisis-over-80-of-new-releases-never-pass-10-concurrent-players/"
-    },
-    {
-      "cat": "flow",
-      "imp": "mid",
-      "title": "HydroFX 2.0 GPU 水体求解进 Houdini",
-      "sum": "GPU 驱动的水体求解器 HydroFX 2.0 登陆 Houdini。",
-      "ta": "流体特效方向可关注其 GPU 求解性能与 Houdini 集成方式。",
-      "src": "80 Level · 12-03",
-      "url": "https://80.lv/articles/this-gpu-powered-water-solver-comes-to-houdini/"
-    },
-    {
-      "cat": "flow",
-      "imp": "lo",
-      "title": "Octoputs 模块化拖拽移动工具",
-      "sum": "Unity 拖拽交互工具，提供 40+ 可调修饰器构建移动系统。",
-      "ta": "偏玩法原型工具，与 TA 管线关联有限。",
-      "src": "80 Level · 12-03",
-      "url": "https://80.lv/articles/octoputs-modular-movement-drag-and-drop-toolkit-for-unity/"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "Google 推 AI 游戏工具 Pillowfort",
-      "sum": "Google 实验性工具 Pillowfort 号称数分钟内塑造可玩 2D 或 3D 游戏。",
-      "ta": "AI 生成游戏原型方向，可速览其能力边界。",
-      "src": "Game Developer · 12-03",
-      "url": "https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort"
-    },
-    {
-      "cat": "tech",
-      "imp": "hi",
-      "rank": 1,
-      "title": "Shader Model 6.10 正式落地",
-      "sum": "DX12 Agility SDK 1.621 将 SM 6.10 带入零售，含线性代数；DirectStorage 1.4 加入 Zstd 压缩。",
-      "ta": "SM 6.10 的线性代数指令与 DirectStorage 1.4 的 Zstd 都直接影响 Shader 与资源加载管线，需核对目标 Radeon 卡与驱动支持。",
-      "src": "AMD GPUOpen · 12-02",
-      "url": "https://gpuopen.com/learn/amd-directx12-agility-sdk-december-2026/"
-    },
-    {
-      "cat": "gfx",
-      "imp": "hi",
-      "rank": 2,
-      "title": "视频模型当生成式渲染器",
-      "sum": "论文系统梳理视频模型作为生成式渲染器的基础、接口与系统设计。",
-      "ta": "若视频模型真能承担渲染职责，会牵动实时管线与材质/光照的表达方式，值得先读其接口与系统章节。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.02428"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "图像提取带材质的四边形网格",
-      "sum": "QUADify 从图像提取规则四边形主导网格并带像素级细节与材质，针对艺术家工作流。",
-      "ta": "直面三角面过多难进美术流程的痛点，四边形+材质输出对植被/道具资产重建有参考价值。",
-      "src": "arXiv · cs.GR · 11-30",
-      "url": "https://arxiv.org/abs/2612.00535v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "神经 SDF 稀疏血管重建",
-      "sum": "HTP 用 Hessian Tube 先验在神经 SDF 上重建稀疏标注的细分支血管结构。",
-      "ta": "细长高分支结构的重建先验思路，对植被枝干、藤蔓类细几何的程序化建模有借鉴意义。",
-      "src": "arXiv · cs.GR · 11-30",
-      "url": "https://arxiv.org/abs/2612.00468v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "交互世界模型长程一致性",
-      "sum": "CohereWorld 强化交互式世界模型的空间与长程一致性。",
-      "ta": "世界模型的一致性问题是实时交互场景的硬门槛，可关注其评测与约束手段。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.02452"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "免训练循环视觉几何变换器",
-      "sum": "LoopVGGT 提出免训练的循环式视觉几何 Transformer 方案。",
-      "ta": "免训练即插的几何估计思路，对扫描重建与场景几何预处理流程有潜在价值。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.38227"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "Hopper 上无 FP4 的 4bit KV 解码",
-      "sum": "在无 FP4 硬件的 Hopper GPU 上实现 4bit KV-Cache 解码加速。",
-      "ta": "纯推理侧优化，与图形管线无关，速览即可。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.30027"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "扩散后训练的价值辅助 RL",
-      "sum": "VaRL 用价值辅助强化学习做扩散模型后训练。",
-      "ta": "训练方法层面，与 TA 日常管线距离较远。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.40610"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "实时开放世界视觉智能体基准",
-      "sum": "LiveCraft 面向实时开放世界中的长程视觉智能体做基准评测。",
-      "ta": "偏智能体评测，非渲染技术，速览。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.40397"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "具身世界模型评测升级",
-      "sum": "WorldOlympiad 2.0 用自进化智能体与连续动作评估具身世界模型。",
-      "ta": "评测框架，与游戏渲染无直接关联。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.41757"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "文本转动作指标不可执行",
-      "sum": "研究指出脚滑、穿地等运动学指标无法预测仿真人形机器人能否执行生成动作。",
-      "ta": "提醒动作质量指标与实际可执行性脱节，做角色动画验证时可留意。",
-      "src": "arXiv · cs.GR · 11-30",
-      "url": "https://arxiv.org/abs/2612.00551v1"
-    },
-    {
-      "cat": "flow",
-      "imp": "mid",
-      "title": "浏览器程序化光照纹理工具",
-      "sum": "SHAPER 是一款免费的浏览器端程序化光照与纹理工具包。",
-      "ta": "零安装的程序化纹理/光照工具，适合快速做材质原型与植被贴图试验。",
-      "src": "80 Level · 12-02",
-      "url": "https://80.lv/articles/free-browser-based-procedural-toolkit-for-lighting-texturing/"
     }
   ]
 };
