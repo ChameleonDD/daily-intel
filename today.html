@@ -150,9 +150,9 @@
 // 排序：渲染引擎按 imp(hi>mid>lo) + rank + 日期 自动排，cards 顺序无所谓。
 
 window.INTEL_DATA = {
-  "date": "2026年12月17日 · 周四",
+  "date": "2026年12月18日 · 周五",
   "tagline": "为留存而读，不为刷新而读",
-  "todayHtml": "今天值得停下精读的有：<em>神经渲染学习纹理与动态光照</em> / <em>SDF 实时雕刻框架</em> / <em>复合织物真实感模拟</em>。其余按重要性自动排序，红色优先。",
+  "todayHtml": "今天值得停下精读的有：<em>UE Fest 西雅图2027征稿</em> / <em>CCCL 浮点精度可调</em> / <em>RTX 扩散模型降延迟</em>。其余按重要性自动排序，红色优先。",
   "channels": [
     {
       "key": "x",
@@ -274,175 +274,193 @@ window.INTEL_DATA = {
       "url": "https://x.com/arena/status/2065112147093545333"
     },
     {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "神经渲染学习纹理与动态光照",
-      "sum": "Inferred Shading 用 GPU 引导的神经渲染学习场景纹理与动态光照，降低交互渲染开销。",
-      "ta": "关注其如何把纹理与动态光照复杂度交给网络推断，对实时渲染管线的性能取舍有参考价值。",
-      "src": "arXiv · cs.GR · 12-15",
-      "url": "https://arxiv.org/abs/2612.25612v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "SDF 实时雕刻框架",
-      "sum": "RT-Sculpt 用显式局部残差替代网络微调，实现神经隐式表面的实时交互雕刻。",
-      "ta": "局部残差思路对程序化生成与 SDF 建模工具的实时编辑性能有借鉴意义。",
-      "src": "arXiv · cs.GR · 12-15",
-      "url": "https://arxiv.org/abs/2612.25433v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "复合织物真实感模拟",
-      "sum": "针对被子、羽绒服等复合织物，同时模拟外壳与可压缩填充物的外观与形变。",
-      "ta": "布料/填充物耦合模拟对角色服装与场景布料的真实感表现有参考价值。",
-      "src": "arXiv · cs.GR · 12-16",
-      "url": "https://arxiv.org/abs/2612.25751v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "按基因型生成 4D 植物",
-      "sum": "PhenoGen 从重建的植物扫描生成逐基因型的 4D 植物生长序列。",
-      "ta": "与植被程序化生成直接相关，可关注其从扫描到 4D 生长的重建与生成流程。",
-      "src": "arXiv · cs.GR · 12-16",
-      "url": "https://arxiv.org/abs/2612.25749v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "3D 编辑感知均匀滑块",
-      "sum": "提出免训练的感知均匀滑块，让用户控制文本指令对 3D 资产的施加强度。",
-      "ta": "对 3D 资产生成工具的可控性设计有启发，关注其免训练实现方式。",
-      "src": "arXiv · cs.GR · 12-16",
-      "url": "https://arxiv.org/abs/2612.27192v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "对齐变形空间复用形变",
-      "sum": "AlignDeformer 学习对齐的变形空间，使一个形状上的形变可复用到其他形状。",
-      "ta": "对 3D 资产变形与程序化编辑的跨资产复用有参考价值。",
-      "src": "arXiv · cs.GR · 12-16",
-      "url": "https://arxiv.org/abs/2612.26059v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "2D 表演可编程对象模型",
-      "sum": "Vibe-Anime 用统一对象模型与同步空间计算，把 2D 表演组织为可保存修订的对象。",
-      "ta": "对 2D 动画/表演工具的数据组织方式有速览价值。",
-      "src": "arXiv · cs.GR · 12-16",
-      "url": "https://arxiv.org/abs/2612.26712v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "物理化运动流形",
-      "sum": "PMM 通过监督跟踪把运动生成器的输出物理化，减少不可执行的动作残差。",
-      "ta": "对角色动画生成与物理约束结合的方向可速览。",
-      "src": "arXiv · cs.GR · 12-16",
-      "url": "https://arxiv.org/abs/2612.26671v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "形状空间上的谱标架场",
-      "sum": "提出形状空间上的谱标架场，解决多参数形状空间特征函数交叉问题。",
-      "ta": "偏几何处理理论，对形状分析与参数化方向可速览。",
-      "src": "arXiv · cs.GR · 12-16",
-      "url": "https://arxiv.org/abs/2612.26610v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "第一视角重建全身动作",
-      "sum": "Comet 从第一视角观测逐步生长出全身动作，缓解手部与身体观测稀疏问题。",
-      "ta": "对动捕与角色动画数据来源方向可速览。",
-      "src": "arXiv · cs.GR · 12-16",
-      "url": "https://arxiv.org/abs/2612.25656v1"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "编码智能体建 3D 世界基准",
-      "sum": "3DSceneBench 用隐藏测试评估编码智能体构建的功能性、多用途 3D 世界。",
-      "ta": "关注其评测维度，对程序化场景生成与智能体工具链评估有参考。",
-      "src": "arXiv · cs.GR · 12-16",
-      "url": "https://arxiv.org/abs/2612.25847v1"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "跨骨架动作迁移 BlendAnything",
-      "sum": "BlendAnything 用扩散模型分离动作与骨骼结构，在不同角色骨架间混合与重定向动画。",
-      "ta": "对动画重定向与角色管线自动化有直接参考价值。",
-      "src": "80 Level · 12-16",
-      "url": "https://80.lv/articles/how-blendanything-transfers-motion-between-different-character-rigs/"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "姿态对齐多模态高斯泼溅",
-      "sum": "PoseSpecGS 结合姿态对齐与光谱响应渲染的多模态高斯泼溅方法。",
-      "ta": "对高斯泼溅与多模态渲染方向可速览。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.22300"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "数字世界模型预测基础设施物理",
-      "sum": "Digital World Models 通过学习基础设施物理，在云端做前瞻预测。",
-      "ta": "与游戏实时渲染关联弱，仅作世界模型方向速览。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.26213"
-    },
-    {
       "cat": "flow",
       "imp": "mid",
-      "title": "GPU 加速 UV 打包插件",
-      "sum": "UVPackmaster 4 同时调用 CPU 与全部 GPU，数秒内打包数千 UV 岛。",
-      "ta": "对资产管线中的 UV 打包效率提升有直接价值，值得关注。",
-      "src": "80 Level · 12-16",
-      "url": "https://80.lv/articles/pack-thousands-of-uv-islands-in-seconds-with-this-engine-accelerated-blender-add-on/"
+      "title": "UE Fest 西雅图2027征稿",
+      "sum": "Unreal Fest 西雅图2027演讲征集开启，可提交分享议题。",
+      "ta": "想对外分享植被工具或渲染管线经验，这是官方投稿入口。",
+      "src": "Unreal Engine · 12-17",
+      "url": "https://www.unrealengine.com/events/apply-to-present-at-unreal-fest-seattle-2027"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "CCCL 浮点精度可调",
+      "sum": "NVIDIA CCCL 支持灵活选择浮点精度并做数值分析。",
+      "ta": "Shader/工具链里精度与性能的权衡，可参考其精度分析思路。",
+      "src": "NVIDIA · 12-17",
+      "url": "https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "RTX 扩散模型降延迟",
+      "sum": "Torch-TensorRT-RTX 可降低 RTX GPU 上扩散模型推理延迟。",
+      "ta": "若用扩散模型做贴图/视频生成，这是本地推理加速的现成路径。",
+      "src": "NVIDIA · 12-17",
+      "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/"
     },
     {
       "cat": "flow",
       "imp": "lo",
-      "title": "Blender 动画免费工具",
-      "sum": "Animo for Maya 已移植到 Blender，另有免费工具简化 Blender 动画。",
-      "ta": "对动画制作工具链可速览。",
-      "src": "80 Level · 12-16",
-      "url": "https://80.lv/articles/make-blender-animation-easier-with-these-free-tools/"
+      "title": "Blender 分镜工具进展",
+      "sum": "Blender 官方介绍 Story Tools 分镜混合工作流及后续方向。",
+      "ta": "做预演/分镜的 TA 可关注其与 Blender 管线的衔接方式。",
+      "src": "Blender 开发博客 · 12-17",
+      "url": "https://code.blender.org/2026/12/story-tools/"
     },
     {
-      "cat": "biz",
+      "cat": "tech",
       "imp": "mid",
-      "title": "EA 与 Savvy 合并成立新公司",
-      "sum": "EA 与 Savvy Games Group 正式合并为 Savvy Entertainment，Andrew Wilson 任 CEO。",
-      "ta": "行业格局变动，关注其对引擎与工具链生态的潜在影响。",
-      "src": "Game Developer · 12-16",
-      "url": "https://www.gamedeveloper.com/business/saudi-arabia-s-public-investment-fund-officially-merges-savvy-games-group-with-electronic-arts"
+      "title": "FSR 4.1.2 接入 UE 实践",
+      "sum": "IllFonic 分享在 UE 插件中集成 FSR 超分与帧生成的经验。",
+      "ta": "FSR 超分+帧生成在 UE 里的实际接入细节，值得对照自家管线。",
+      "src": "AMD GPUOpen · 12-17",
+      "url": "https://gpuopen.com/learn/illfonic-halloween-the-game-threadripper-fsr/"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "野外视频重建马匹运动",
+      "sum": "PhysPony 从单目野外视频做物理感知的四足全局运动重建。",
+      "ta": "四足动画重建思路，对生物运动与物理约束结合有参考价值。",
+      "src": "arXiv · cs.GR · 12-17",
+      "url": "https://arxiv.org/abs/2612.29285v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "无界3D高斯场景生成",
+      "sum": "SceneRoll 用 Diffusion Forcing 生成稳定无界的室内3D高斯场景。",
+      "ta": "程序化大场景生成的新路线，关注其误差累积控制方式。",
+      "src": "arXiv · cs.GR · 12-17",
+      "url": "https://arxiv.org/abs/2612.29054v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "GPU 无矩阵曲面参数化",
+      "sum": "NePO 用无矩阵多层预条件与学习优化实现 GPU 曲面参数化。",
+      "ta": "替代 CPU 稀疏分解的 GPU 参数化方案，对 UV 展开工具有启发。",
+      "src": "arXiv · cs.GR · 12-17",
+      "url": "https://arxiv.org/abs/2612.29053v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "3D人脸距离该保什么",
+      "sum": "论文探讨人脸网格对齐后距离度量应保留哪些形状差异。",
+      "ta": "角色面部资产比对与检索的度量设计参考。",
+      "src": "arXiv · cs.GR · 12-17",
+      "url": "https://arxiv.org/abs/2612.29015v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "可动部件三平面高斯建模",
+      "sum": "多部件三平面高斯泼溅实现可关节化物体的部件级建模。",
+      "ta": "可动资产的高斯表示，对数字孪生与交互式资产管线有参考。",
+      "src": "arXiv · cs.GR · 12-17",
+      "url": "https://arxiv.org/abs/2612.29009v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "无载波光栅神经全息",
+      "sum": "边缘端通用神经全息方法，去除载波光栅与空间滤波依赖。",
+      "ta": "AR/VR 光场重建方向，关注其高频相位伪影的处理。",
+      "src": "arXiv · cs.GR · 12-17",
+      "url": "https://arxiv.org/abs/2612.28516v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "能量引导的文本生成3D",
+      "sum": "E-SDS 引入视角对齐能量判别器，缓解 SDS 几何过平滑。",
+      "ta": "文本转3D几何质量提升，关注其对多视角一致性的改善。",
+      "src": "arXiv · cs.GR · 12-17",
+      "url": "https://arxiv.org/abs/2612.27926v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "移动机位动态城市场景重建",
+      "sum": "RigiTree 无需相机位姿，从移动机位视频重建动态城市场景。",
+      "ta": "实景采集转资产的免位姿重建思路，可用于场景扫描流程。",
+      "src": "arXiv · cs.GR · 12-17",
+      "url": "https://arxiv.org/abs/2612.27727v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "LLM 驱动参数化建模",
+      "sum": "PromptMorph 用 LLM+Python+Grasshopper 生成建筑参数化模型。",
+      "ta": "自然语言到参数化资产的流程探索，可类比植被程序化生成。",
+      "src": "arXiv · cs.GR · 12-16",
+      "url": "https://arxiv.org/abs/2612.27304v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "UE 渲染视频编辑数据对",
+      "sum": "UE-Edit 用引擎渲染生成高一致性视频编辑指令数据对。",
+      "ta": "用 UE 合成训练数据的思路，对自建 AI 数据管线有直接参考。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.21694"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "开放世界具身仿真器",
+      "sum": "Pelican-Sim 2.0 提出统一世界模型仿真器用于具身交互。",
+      "ta": "仿真环境与世界模型结合，关注其场景交互建模方式。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.28983"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "流式动作条件世界模型",
+      "sum": "RoboForcing 实现跨形态的流式动作条件世界模型。",
+      "ta": "流式世界模型推理架构，对实时仿真有参考意义。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.28590"
+    },
+    {
+      "cat": "flow",
+      "imp": "lo",
+      "title": "3D 制作 Steam 胶囊图",
+      "sum": "Godot 开发者用 3D 流程制作 Steam 胶囊图，称优于 PS。",
+      "ta": "宣传图走 3D 管线的实操案例，可复用其渲染与合成思路。",
+      "src": "80 Level · 12-17",
+      "url": "https://80.lv/articles/godot-game-developer-creates-steam-capsule-art-using-3d/"
+    },
+    {
+      "cat": "flow",
+      "imp": "lo",
+      "title": "Blender 手绘感动画",
+      "sum": "Yota Tasaki 在 Blender 中制作 2D 手绘感 FF 风动画场景。",
+      "ta": "非写实风格化渲染参考，关注其材质与光照处理。",
+      "src": "80 Level · 12-17",
+      "url": "https://80.lv/articles/see-how-this-mesmerizing-2d-like-painterly-final-fantasy-inspired-animation-was-made-in-3d/"
     },
     {
       "cat": "biz",
       "imp": "lo",
-      "title": "任天堂整治 eShop 劣质克隆",
-      "sum": "误导截图、复用资产、几乎不可玩的游戏可能被 Switch 与 Switch 2 eShop 下架。",
-      "ta": "对资产合规与商店审核标准可速览。",
-      "src": "80 Level · 12-16",
-      "url": "https://80.lv/articles/nintendo-is-cracking-down-on-eshop-slop-and-clones/"
+      "title": "GameMaker 裁员重组",
+      "sum": "GameMaker 因商业模式调整进行重组并裁减未披露人数员工。",
+      "ta": "引擎生态变动，关注其对小型项目工具链选择的长期影响。",
+      "src": "Game Developer · 12-17",
+      "url": "https://www.gamedeveloper.com/business/gamemaker-restructures-lays-off-undisclosed-number-of-staff"
     },
     {
       "cat": "biz",
       "imp": "lo",
-      "title": "1047 Games 复盘失败经历",
-      "sum": "1047 Games 在裁员与 Empulse 失败后仍存续，公开复盘 Splitgate 与 Empulse 的困境。",
-      "ta": "行业复盘案例，可速览。",
-      "src": "Game Developer · 12-16",
-      "url": "https://www.gamedeveloper.com/business/splitgate-developers-1047-games-reveal-they-are-still-around-in-postmortem-assessment"
+      "title": "Halo 工作室负责人离职",
+      "sum": "报道称 Halo Studios 负责人 Pierre Hintze 将离职。",
+      "ta": "3A 工作室人事变动，关注后续管线与项目走向。",
+      "src": "Game Developer · 12-17",
+      "url": "https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company"
     }
   ],
   "flashbackTitle": "",
