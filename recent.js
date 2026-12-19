@@ -2,8 +2,125 @@
 // 与 data.js（仅今日新增）分离：data.js 是“今天有什么新的”，recent.js 是“近期攒了啥”。
 
 window.INTEL_RECENT = {
-  "updated": "2026-12-18 14:24",
+  "updated": "2026-12-19 14:01",
   "cards": [
+    {
+      "cat": "flow",
+      "imp": "mid",
+      "title": "UE5.9 高斯泼溅学习内容上线",
+      "sum": "Epic 十二月免费课程涵盖 UE5.9 的 Unreal Canvas、WebAssembly 与高斯泼溅。",
+      "ta": "高斯泼溅在 UE 内的落地路径值得关注，可评估其用于植被/场景扫描资产的可行性。",
+      "src": "Unreal Engine · 12-18",
+      "url": "https://www.unrealengine.com/learning/december-epic-learning-content-unreal-canvas-gaussian-splats-and-more"
+    },
+    {
+      "cat": "flow",
+      "imp": "mid",
+      "title": "全流程 UE 动画管线案例",
+      "sum": "Brown Bag Films 的《Dasher》全片在 UE 内完成，含关键帧动画。",
+      "ta": "实时管线对评审与协作流程的影响，可参考其非游戏项目的 UE 生产组织方式。",
+      "src": "Unreal Engine · 12-18",
+      "url": "https://www.unrealengine.com/spotlights/on-dasher-inside-brown-bag-films-all-in-unreal-engine-pipeline"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "Dynamo 推理引擎容器化",
+      "sum": "NVIDIA Dynamo 支持将 vLLM、SGLang、TensorRT-LLM 各自放入独立容器运行。",
+      "ta": "与游戏渲染无关，仅作推理部署侧速览。",
+      "src": "NVIDIA · 12-18",
+      "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "高分辨率像素扩散预览方案",
+      "sum": "PixelPrism 提出高效高分辨率像素扩散，并提供高保真预览。",
+      "ta": "像素级扩散若可用于贴图/纹理生成，值得留意其预览与效率取舍。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.27478"
+    },
+    {
+      "cat": "flow",
+      "imp": "mid",
+      "title": "Unity 三季森林资产包",
+      "sum": "Forest 2 资产包可在 URP/HDRP 中搭建夏秋冬山毛榉林并控制积雪分布。",
+      "ta": "积雪落点控制与多季植被切换的实现思路，对植被工具与材质混合有参考价值。",
+      "src": "80 Level · 12-18",
+      "url": "https://80.lv/articles/build-a-forest-for-three-seasons-with-this-unity-asset-pack/"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "几何节点复刻斑点人",
+      "sum": "Cartesian Caramel 用 Blender 几何节点复刻《蜘蛛侠：平行宇宙》的 The Spot。",
+      "ta": "程序化几何节点做角色特效的案例，可借鉴其节点化建模思路。",
+      "src": "80 Level · 12-18",
+      "url": "https://80.lv/articles/cartesian-caramel-recreates-spider-verse-s-the-spot-with-geometry-nodes/"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "DokeV 放出实机预告",
+      "sum": "Pearl Abyss 时隔多年发布《DokeV》实机预告片。",
+      "ta": "开放世界宝可梦风格项目的画面表现可作速览参考。",
+      "src": "80 Level · 12-18",
+      "url": "https://80.lv/articles/studio-behind-crimson-desert-released-gameplay-trailer-for-its-pok-mon-style-open-world-adventure/"
+    },
+    {
+      "cat": "flow",
+      "imp": "lo",
+      "title": "雷曼角色表情测试",
+      "sum": "育碧动画师 Lucas Pico 在 Maya 中分享《Rayman Legends Retold》表情测试。",
+      "ta": "角色表情动画测试流程速览，与植被/特效本职关联较弱。",
+      "src": "80 Level · 12-18",
+      "url": "https://80.lv/articles/ubisoft-animator-shares-expression-test-for-rayman-legends-retold/"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "《漫漫长夜2》实机预告",
+      "sum": "Hinterland 公布《BLACKFROST: The Long Dark 2》实机预告，强调生火玩法。",
+      "ta": "雪地森林场景与篝火特效表现可作速览参考。",
+      "src": "80 Level · 12-18",
+      "url": "https://80.lv/articles/hinterland-revealed-the-blackfrost-the-long-dark-2-gameplay-trailer/"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "Houdini 程序化森林精灵",
+      "sum": "Loïc Frimat 用 Houdini 与 Karma 制作森林精灵，并将 SpeedTree 基础转为程序化树。",
+      "ta": "SpeedTree 资产接入 Houdini 程序化流程的做法，直接对应植被工具链。",
+      "src": "80 Level · 12-18",
+      "url": "https://80.lv/articles/princess-mononoke-inspired-forest-spirit-made-in-houdini-karma/"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "RGG 负责人谈女性玩家",
+      "sum": "RGG 工作室负责人横山昌义在直播中称不迎合性别，并单独提及女性玩家群体。",
+      "ta": "行业言论类新闻，与 TA 工作无直接关联。",
+      "src": "Game Developer · 12-18",
+      "url": "https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "GDC 反作弊报告发布",
+      "sum": "GDC 新报告汇总工作室与发行商在对抗作弊者方面的经验。",
+      "ta": "安全侧速览，与渲染/工具链无直接关系。",
+      "src": "Game Developer · 12-18",
+      "url": "https://www.gamedeveloper.com/programming/give-yourself-a-game-security-primer-with-gdc-s-anti-cheat-report"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "Halo 工作室负责人离职",
+      "sum": "Halo Studios 负责人 Pierre Hintze 离职，由 Damon Conn 与 Angela Hession 接任。",
+      "ta": "人事变动类新闻，速览即可。",
+      "src": "Game Developer · 12-17",
+      "url": "https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company"
+    },
     {
       "cat": "flow",
       "imp": "mid",
@@ -114,15 +231,6 @@ window.INTEL_RECENT = {
     },
     {
       "cat": "ai",
-      "imp": "mid",
-      "title": "UE 渲染视频编辑数据对",
-      "sum": "UE-Edit 用引擎渲染生成高一致性视频编辑指令数据对。",
-      "ta": "用 UE 合成训练数据的思路，对自建 AI 数据管线有直接参考。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.21694"
-    },
-    {
-      "cat": "ai",
       "imp": "lo",
       "title": "开放世界具身仿真器",
       "sum": "Pelican-Sim 2.0 提出统一世界模型仿真器用于具身交互。",
@@ -156,15 +264,6 @@ window.INTEL_RECENT = {
       "ta": "引擎生态变动，关注其对小型项目工具链选择的长期影响。",
       "src": "Game Developer · 12-17",
       "url": "https://www.gamedeveloper.com/business/gamemaker-restructures-lays-off-undisclosed-number-of-staff"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "Halo 工作室负责人离职",
-      "sum": "报道称 Halo Studios 负责人 Pierre Hintze 将离职。",
-      "ta": "3A 工作室人事变动，关注后续管线与项目走向。",
-      "src": "Game Developer · 12-17",
-      "url": "https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company"
     },
     {
       "cat": "gfx",
@@ -528,15 +627,6 @@ window.INTEL_RECENT = {
       "url": "https://arxiv.org/abs/2612.20783v1"
     },
     {
-      "cat": "tech",
-      "imp": "mid",
-      "title": "Unity浅水模拟实现教程",
-      "sum": "Jan Mróz分享Unity中实现简单高效浅水模拟的分步教程。",
-      "ta": "浅水模拟的轻量实现思路，对水体特效与性能取舍有直接参考。",
-      "src": "80 Level · 12-15",
-      "url": "https://80.lv/articles/how-to-implement-basic-shallow-water-simulation-in-unity/"
-    },
-    {
       "cat": "flow",
       "imp": "lo",
       "title": "UE5巫师风奇幻集市城镇",
@@ -736,15 +826,6 @@ window.INTEL_RECENT = {
       "url": "https://80.lv/articles/this-local-co-op-game-challenges-you-to-draw-platforms-in-real-time/"
     },
     {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "直到黎明2配乐与作曲公布",
-      "sum": "PlayStation公布Until Dawn 2作曲与原声细节，并展示新实机。",
-      "ta": "音频向资讯，与TA渲染/特效方向关联弱，速览。",
-      "src": "PlayStation Blog · 12-12",
-      "url": "https://blog.playstation.com/2026/12/11/the-music-of-until-dawn-2-composer-revealed-soundtrack-detailed/"
-    },
-    {
       "cat": "tech",
       "imp": "hi",
       "rank": 1,
@@ -763,15 +844,6 @@ window.INTEL_RECENT = {
       "ta": "角色相关流程需核对MetaHuman版本兼容性，与5.9项目升级一并评估。",
       "src": "Unreal Engine · 12-10",
       "url": "https://forums.unrealengine.com/t/metahuman-5-9-released/2880278"
-    },
-    {
-      "cat": "biz",
-      "imp": "mid",
-      "title": "UE5.9启用新EULA",
-      "sum": "5.9附带新版最终用户许可协议，目标是更易使用、修改与分享引擎改动。",
-      "ta": "涉及引擎源码改动与分发的工作室需确认新条款对自定义分支的影响。",
-      "src": "Unreal Engine · 12-10",
-      "url": "https://www.unrealengine.com/news/whats-changing-in-the-unreal-engine-eula-with-5-9"
     },
     {
       "cat": "gfx",
@@ -1744,79 +1816,6 @@ window.INTEL_RECENT = {
       "ta": "扩散推理优化通用技巧，可留意其缓存策略是否可迁移到实时管线。",
       "src": "HuggingFace",
       "url": "https://huggingface.co/papers/2612.06318"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "TensorLean形式化验证GPU内核",
-      "sum": "对生产级GPU内核做形式化验证。",
-      "ta": "Shader/计算内核正确性验证思路，硬核但离日常较远。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.05654"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "ANARI自动拆分并行渲染",
-      "sum": "ANARI自动拆分实现数据并行渲染，绕开单GPU显存上限。",
-      "ta": "科学可视化方向，超大场景分块渲染思路可参考。",
-      "src": "arXiv · cs.GR · 12-03",
-      "url": "https://arxiv.org/abs/2612.06267v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "QAPT面向VLM的路径追踪",
-      "sum": "为视觉语言模型设计问题感知路径追踪，平衡保真度与开销。",
-      "ta": "渲染作为AI训练/评测数据源，与游戏渲染管线关联较弱。",
-      "src": "arXiv · cs.GR · 12-03",
-      "url": "https://arxiv.org/abs/2612.06237v1"
-    },
-    {
-      "cat": "tech",
-      "imp": "hi",
-      "rank": 1,
-      "title": "UEFN 打通 UE 技能与 UE6",
-      "sum": "UEFN 更新让 UE 开发者用现有工具触达 Fortnite 海量玩家，并为 UE6 铺路。",
-      "ta": "关注 UEFN 与 UE6 的衔接方式，判断团队工具链是否需要提前适配。",
-      "src": "Unreal Engine · 12-03",
-      "url": "https://www.unrealengine.com/news/uefn-for-unreal-engine-developers-your-ue-skills-a-whole-new-audience"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "CUDA Tile 混合 SIMT 内核",
-      "sum": "CUDA Tile 允许在同一内核中按 tile 编程并调用 SIMT 库函数。",
-      "ta": "若自研 GPU 程序化/流体求解器，这种 tile 抽象可简化内核编写。",
-      "src": "NVIDIA · 12-03",
-      "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "无 GPU 验证 AI 工厂栈",
-      "sum": "用 Mokka 在无 GPU 硬件时测试 GPU 栈，再上 DSX Air 仿真平台运行。",
-      "ta": "与游戏实时渲染无关，仅作基础设施速览。",
-      "src": "NVIDIA · 12-03",
-      "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "Alpamayo 推理式机器人导航",
-      "sum": "NVIDIA 用推理模型依据任务意图引导机器人移动。",
-      "ta": "机器人导航方向，与 TA 本职关联弱，速览即可。",
-      "src": "NVIDIA · 12-03",
-      "url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "v-Means 可解释聚类",
-      "sum": "提出可见且可解释的聚类算法，缓解 k-means 选 k 的困难。",
-      "ta": "通用聚类方法，与图形管线关联有限。",
-      "src": "arXiv · cs.GR · 12-02",
-      "url": "https://arxiv.org/abs/2612.02951v1"
     }
   ]
 };

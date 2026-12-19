@@ -3,9 +3,9 @@
 // 排序：渲染引擎按 imp(hi>mid>lo) + rank + 日期 自动排，cards 顺序无所谓。
 
 window.INTEL_DATA = {
-  "date": "2026年12月18日 · 周五",
+  "date": "2026年12月19日 · 周六",
   "tagline": "为留存而读，不为刷新而读",
-  "todayHtml": "今天值得停下精读的有：<em>UE Fest 西雅图2027征稿</em> / <em>CCCL 浮点精度可调</em> / <em>RTX 扩散模型降延迟</em>。其余按重要性自动排序，红色优先。",
+  "todayHtml": "今天值得停下精读的有：<em>UE5.9 高斯泼溅学习内容上线</em> / <em>全流程 UE 动画管线案例</em> / <em>Dynamo 推理引擎容器化</em>。其余按重要性自动排序，红色优先。",
   "channels": [
     {
       "key": "x",
@@ -129,189 +129,117 @@ window.INTEL_DATA = {
     {
       "cat": "flow",
       "imp": "mid",
-      "title": "UE Fest 西雅图2027征稿",
-      "sum": "Unreal Fest 西雅图2027演讲征集开启，可提交分享议题。",
-      "ta": "想对外分享植被工具或渲染管线经验，这是官方投稿入口。",
-      "src": "Unreal Engine · 12-17",
-      "url": "https://www.unrealengine.com/events/apply-to-present-at-unreal-fest-seattle-2027"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "CCCL 浮点精度可调",
-      "sum": "NVIDIA CCCL 支持灵活选择浮点精度并做数值分析。",
-      "ta": "Shader/工具链里精度与性能的权衡，可参考其精度分析思路。",
-      "src": "NVIDIA · 12-17",
-      "url": "https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "RTX 扩散模型降延迟",
-      "sum": "Torch-TensorRT-RTX 可降低 RTX GPU 上扩散模型推理延迟。",
-      "ta": "若用扩散模型做贴图/视频生成，这是本地推理加速的现成路径。",
-      "src": "NVIDIA · 12-17",
-      "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/"
+      "title": "UE5.9 高斯泼溅学习内容上线",
+      "sum": "Epic 十二月免费课程涵盖 UE5.9 的 Unreal Canvas、WebAssembly 与高斯泼溅。",
+      "ta": "高斯泼溅在 UE 内的落地路径值得关注，可评估其用于植被/场景扫描资产的可行性。",
+      "src": "Unreal Engine · 12-18",
+      "url": "https://www.unrealengine.com/learning/december-epic-learning-content-unreal-canvas-gaussian-splats-and-more"
     },
     {
       "cat": "flow",
-      "imp": "lo",
-      "title": "Blender 分镜工具进展",
-      "sum": "Blender 官方介绍 Story Tools 分镜混合工作流及后续方向。",
-      "ta": "做预演/分镜的 TA 可关注其与 Blender 管线的衔接方式。",
-      "src": "Blender 开发博客 · 12-17",
-      "url": "https://code.blender.org/2026/12/story-tools/"
-    },
-    {
-      "cat": "tech",
       "imp": "mid",
-      "title": "FSR 4.1.2 接入 UE 实践",
-      "sum": "IllFonic 分享在 UE 插件中集成 FSR 超分与帧生成的经验。",
-      "ta": "FSR 超分+帧生成在 UE 里的实际接入细节，值得对照自家管线。",
-      "src": "AMD GPUOpen · 12-17",
-      "url": "https://gpuopen.com/learn/illfonic-halloween-the-game-threadripper-fsr/"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "野外视频重建马匹运动",
-      "sum": "PhysPony 从单目野外视频做物理感知的四足全局运动重建。",
-      "ta": "四足动画重建思路，对生物运动与物理约束结合有参考价值。",
-      "src": "arXiv · cs.GR · 12-17",
-      "url": "https://arxiv.org/abs/2612.29285v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "无界3D高斯场景生成",
-      "sum": "SceneRoll 用 Diffusion Forcing 生成稳定无界的室内3D高斯场景。",
-      "ta": "程序化大场景生成的新路线，关注其误差累积控制方式。",
-      "src": "arXiv · cs.GR · 12-17",
-      "url": "https://arxiv.org/abs/2612.29054v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "GPU 无矩阵曲面参数化",
-      "sum": "NePO 用无矩阵多层预条件与学习优化实现 GPU 曲面参数化。",
-      "ta": "替代 CPU 稀疏分解的 GPU 参数化方案，对 UV 展开工具有启发。",
-      "src": "arXiv · cs.GR · 12-17",
-      "url": "https://arxiv.org/abs/2612.29053v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "3D人脸距离该保什么",
-      "sum": "论文探讨人脸网格对齐后距离度量应保留哪些形状差异。",
-      "ta": "角色面部资产比对与检索的度量设计参考。",
-      "src": "arXiv · cs.GR · 12-17",
-      "url": "https://arxiv.org/abs/2612.29015v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "可动部件三平面高斯建模",
-      "sum": "多部件三平面高斯泼溅实现可关节化物体的部件级建模。",
-      "ta": "可动资产的高斯表示，对数字孪生与交互式资产管线有参考。",
-      "src": "arXiv · cs.GR · 12-17",
-      "url": "https://arxiv.org/abs/2612.29009v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "无载波光栅神经全息",
-      "sum": "边缘端通用神经全息方法，去除载波光栅与空间滤波依赖。",
-      "ta": "AR/VR 光场重建方向，关注其高频相位伪影的处理。",
-      "src": "arXiv · cs.GR · 12-17",
-      "url": "https://arxiv.org/abs/2612.28516v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "能量引导的文本生成3D",
-      "sum": "E-SDS 引入视角对齐能量判别器，缓解 SDS 几何过平滑。",
-      "ta": "文本转3D几何质量提升，关注其对多视角一致性的改善。",
-      "src": "arXiv · cs.GR · 12-17",
-      "url": "https://arxiv.org/abs/2612.27926v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "移动机位动态城市场景重建",
-      "sum": "RigiTree 无需相机位姿，从移动机位视频重建动态城市场景。",
-      "ta": "实景采集转资产的免位姿重建思路，可用于场景扫描流程。",
-      "src": "arXiv · cs.GR · 12-17",
-      "url": "https://arxiv.org/abs/2612.27727v1"
+      "title": "全流程 UE 动画管线案例",
+      "sum": "Brown Bag Films 的《Dasher》全片在 UE 内完成，含关键帧动画。",
+      "ta": "实时管线对评审与协作流程的影响，可参考其非游戏项目的 UE 生产组织方式。",
+      "src": "Unreal Engine · 12-18",
+      "url": "https://www.unrealengine.com/spotlights/on-dasher-inside-brown-bag-films-all-in-unreal-engine-pipeline"
     },
     {
       "cat": "ai",
       "imp": "lo",
-      "title": "LLM 驱动参数化建模",
-      "sum": "PromptMorph 用 LLM+Python+Grasshopper 生成建筑参数化模型。",
-      "ta": "自然语言到参数化资产的流程探索，可类比植被程序化生成。",
-      "src": "arXiv · cs.GR · 12-16",
-      "url": "https://arxiv.org/abs/2612.27304v1"
+      "title": "Dynamo 推理引擎容器化",
+      "sum": "NVIDIA Dynamo 支持将 vLLM、SGLang、TensorRT-LLM 各自放入独立容器运行。",
+      "ta": "与游戏渲染无关，仅作推理部署侧速览。",
+      "src": "NVIDIA · 12-18",
+      "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/"
     },
     {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "UE 渲染视频编辑数据对",
-      "sum": "UE-Edit 用引擎渲染生成高一致性视频编辑指令数据对。",
-      "ta": "用 UE 合成训练数据的思路，对自建 AI 数据管线有直接参考。",
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "高分辨率像素扩散预览方案",
+      "sum": "PixelPrism 提出高效高分辨率像素扩散，并提供高保真预览。",
+      "ta": "像素级扩散若可用于贴图/纹理生成，值得留意其预览与效率取舍。",
       "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.21694"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "开放世界具身仿真器",
-      "sum": "Pelican-Sim 2.0 提出统一世界模型仿真器用于具身交互。",
-      "ta": "仿真环境与世界模型结合，关注其场景交互建模方式。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.28983"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "流式动作条件世界模型",
-      "sum": "RoboForcing 实现跨形态的流式动作条件世界模型。",
-      "ta": "流式世界模型推理架构，对实时仿真有参考意义。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.28590"
+      "url": "https://huggingface.co/papers/2612.27478"
     },
     {
       "cat": "flow",
-      "imp": "lo",
-      "title": "3D 制作 Steam 胶囊图",
-      "sum": "Godot 开发者用 3D 流程制作 Steam 胶囊图，称优于 PS。",
-      "ta": "宣传图走 3D 管线的实操案例，可复用其渲染与合成思路。",
-      "src": "80 Level · 12-17",
-      "url": "https://80.lv/articles/godot-game-developer-creates-steam-capsule-art-using-3d/"
+      "imp": "mid",
+      "title": "Unity 三季森林资产包",
+      "sum": "Forest 2 资产包可在 URP/HDRP 中搭建夏秋冬山毛榉林并控制积雪分布。",
+      "ta": "积雪落点控制与多季植被切换的实现思路，对植被工具与材质混合有参考价值。",
+      "src": "80 Level · 12-18",
+      "url": "https://80.lv/articles/build-a-forest-for-three-seasons-with-this-unity-asset-pack/"
     },
     {
-      "cat": "flow",
+      "cat": "gfx",
       "imp": "lo",
-      "title": "Blender 手绘感动画",
-      "sum": "Yota Tasaki 在 Blender 中制作 2D 手绘感 FF 风动画场景。",
-      "ta": "非写实风格化渲染参考，关注其材质与光照处理。",
-      "src": "80 Level · 12-17",
-      "url": "https://80.lv/articles/see-how-this-mesmerizing-2d-like-painterly-final-fantasy-inspired-animation-was-made-in-3d/"
+      "title": "几何节点复刻斑点人",
+      "sum": "Cartesian Caramel 用 Blender 几何节点复刻《蜘蛛侠：平行宇宙》的 The Spot。",
+      "ta": "程序化几何节点做角色特效的案例，可借鉴其节点化建模思路。",
+      "src": "80 Level · 12-18",
+      "url": "https://80.lv/articles/cartesian-caramel-recreates-spider-verse-s-the-spot-with-geometry-nodes/"
     },
     {
       "cat": "biz",
       "imp": "lo",
-      "title": "GameMaker 裁员重组",
-      "sum": "GameMaker 因商业模式调整进行重组并裁减未披露人数员工。",
-      "ta": "引擎生态变动，关注其对小型项目工具链选择的长期影响。",
-      "src": "Game Developer · 12-17",
-      "url": "https://www.gamedeveloper.com/business/gamemaker-restructures-lays-off-undisclosed-number-of-staff"
+      "title": "DokeV 放出实机预告",
+      "sum": "Pearl Abyss 时隔多年发布《DokeV》实机预告片。",
+      "ta": "开放世界宝可梦风格项目的画面表现可作速览参考。",
+      "src": "80 Level · 12-18",
+      "url": "https://80.lv/articles/studio-behind-crimson-desert-released-gameplay-trailer-for-its-pok-mon-style-open-world-adventure/"
+    },
+    {
+      "cat": "flow",
+      "imp": "lo",
+      "title": "雷曼角色表情测试",
+      "sum": "育碧动画师 Lucas Pico 在 Maya 中分享《Rayman Legends Retold》表情测试。",
+      "ta": "角色表情动画测试流程速览，与植被/特效本职关联较弱。",
+      "src": "80 Level · 12-18",
+      "url": "https://80.lv/articles/ubisoft-animator-shares-expression-test-for-rayman-legends-retold/"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "《漫漫长夜2》实机预告",
+      "sum": "Hinterland 公布《BLACKFROST: The Long Dark 2》实机预告，强调生火玩法。",
+      "ta": "雪地森林场景与篝火特效表现可作速览参考。",
+      "src": "80 Level · 12-18",
+      "url": "https://80.lv/articles/hinterland-revealed-the-blackfrost-the-long-dark-2-gameplay-trailer/"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "Houdini 程序化森林精灵",
+      "sum": "Loïc Frimat 用 Houdini 与 Karma 制作森林精灵，并将 SpeedTree 基础转为程序化树。",
+      "ta": "SpeedTree 资产接入 Houdini 程序化流程的做法，直接对应植被工具链。",
+      "src": "80 Level · 12-18",
+      "url": "https://80.lv/articles/princess-mononoke-inspired-forest-spirit-made-in-houdini-karma/"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "RGG 负责人谈女性玩家",
+      "sum": "RGG 工作室负责人横山昌义在直播中称不迎合性别，并单独提及女性玩家群体。",
+      "ta": "行业言论类新闻，与 TA 工作无直接关联。",
+      "src": "Game Developer · 12-18",
+      "url": "https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "GDC 反作弊报告发布",
+      "sum": "GDC 新报告汇总工作室与发行商在对抗作弊者方面的经验。",
+      "ta": "安全侧速览，与渲染/工具链无直接关系。",
+      "src": "Game Developer · 12-18",
+      "url": "https://www.gamedeveloper.com/programming/give-yourself-a-game-security-primer-with-gdc-s-anti-cheat-report"
     },
     {
       "cat": "biz",
       "imp": "lo",
       "title": "Halo 工作室负责人离职",
-      "sum": "报道称 Halo Studios 负责人 Pierre Hintze 将离职。",
-      "ta": "3A 工作室人事变动，关注后续管线与项目走向。",
+      "sum": "Halo Studios 负责人 Pierre Hintze 离职，由 Damon Conn 与 Angela Hession 接任。",
+      "ta": "人事变动类新闻，速览即可。",
       "src": "Game Developer · 12-17",
       "url": "https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company"
     }
