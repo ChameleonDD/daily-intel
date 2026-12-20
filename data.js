@@ -3,9 +3,9 @@
 // 排序：渲染引擎按 imp(hi>mid>lo) + rank + 日期 自动排，cards 顺序无所谓。
 
 window.INTEL_DATA = {
-  "date": "2026年12月19日 · 周六",
+  "date": "2026年12月20日 · 周日",
   "tagline": "为留存而读，不为刷新而读",
-  "todayHtml": "今天值得停下精读的有：<em>UE5.9 高斯泼溅学习内容上线</em> / <em>全流程 UE 动画管线案例</em> / <em>Dynamo 推理引擎容器化</em>。其余按重要性自动排序，红色优先。",
+  "todayHtml": "今日暂无新内容（近期热点此前已读过）。X 动态见下方，或点「近期」翻看本周热点。",
   "channels": [
     {
       "key": "x",
@@ -125,123 +125,6 @@ window.INTEL_DATA = {
       "handle": "@poolio",
       "who": "Ben Poole · 06-11",
       "url": "https://x.com/arena/status/2065112147093545333"
-    },
-    {
-      "cat": "flow",
-      "imp": "mid",
-      "title": "UE5.9 高斯泼溅学习内容上线",
-      "sum": "Epic 十二月免费课程涵盖 UE5.9 的 Unreal Canvas、WebAssembly 与高斯泼溅。",
-      "ta": "高斯泼溅在 UE 内的落地路径值得关注，可评估其用于植被/场景扫描资产的可行性。",
-      "src": "Unreal Engine · 12-18",
-      "url": "https://www.unrealengine.com/learning/december-epic-learning-content-unreal-canvas-gaussian-splats-and-more"
-    },
-    {
-      "cat": "flow",
-      "imp": "mid",
-      "title": "全流程 UE 动画管线案例",
-      "sum": "Brown Bag Films 的《Dasher》全片在 UE 内完成，含关键帧动画。",
-      "ta": "实时管线对评审与协作流程的影响，可参考其非游戏项目的 UE 生产组织方式。",
-      "src": "Unreal Engine · 12-18",
-      "url": "https://www.unrealengine.com/spotlights/on-dasher-inside-brown-bag-films-all-in-unreal-engine-pipeline"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "Dynamo 推理引擎容器化",
-      "sum": "NVIDIA Dynamo 支持将 vLLM、SGLang、TensorRT-LLM 各自放入独立容器运行。",
-      "ta": "与游戏渲染无关，仅作推理部署侧速览。",
-      "src": "NVIDIA · 12-18",
-      "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "高分辨率像素扩散预览方案",
-      "sum": "PixelPrism 提出高效高分辨率像素扩散，并提供高保真预览。",
-      "ta": "像素级扩散若可用于贴图/纹理生成，值得留意其预览与效率取舍。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.27478"
-    },
-    {
-      "cat": "flow",
-      "imp": "mid",
-      "title": "Unity 三季森林资产包",
-      "sum": "Forest 2 资产包可在 URP/HDRP 中搭建夏秋冬山毛榉林并控制积雪分布。",
-      "ta": "积雪落点控制与多季植被切换的实现思路，对植被工具与材质混合有参考价值。",
-      "src": "80 Level · 12-18",
-      "url": "https://80.lv/articles/build-a-forest-for-three-seasons-with-this-unity-asset-pack/"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "几何节点复刻斑点人",
-      "sum": "Cartesian Caramel 用 Blender 几何节点复刻《蜘蛛侠：平行宇宙》的 The Spot。",
-      "ta": "程序化几何节点做角色特效的案例，可借鉴其节点化建模思路。",
-      "src": "80 Level · 12-18",
-      "url": "https://80.lv/articles/cartesian-caramel-recreates-spider-verse-s-the-spot-with-geometry-nodes/"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "DokeV 放出实机预告",
-      "sum": "Pearl Abyss 时隔多年发布《DokeV》实机预告片。",
-      "ta": "开放世界宝可梦风格项目的画面表现可作速览参考。",
-      "src": "80 Level · 12-18",
-      "url": "https://80.lv/articles/studio-behind-crimson-desert-released-gameplay-trailer-for-its-pok-mon-style-open-world-adventure/"
-    },
-    {
-      "cat": "flow",
-      "imp": "lo",
-      "title": "雷曼角色表情测试",
-      "sum": "育碧动画师 Lucas Pico 在 Maya 中分享《Rayman Legends Retold》表情测试。",
-      "ta": "角色表情动画测试流程速览，与植被/特效本职关联较弱。",
-      "src": "80 Level · 12-18",
-      "url": "https://80.lv/articles/ubisoft-animator-shares-expression-test-for-rayman-legends-retold/"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "《漫漫长夜2》实机预告",
-      "sum": "Hinterland 公布《BLACKFROST: The Long Dark 2》实机预告，强调生火玩法。",
-      "ta": "雪地森林场景与篝火特效表现可作速览参考。",
-      "src": "80 Level · 12-18",
-      "url": "https://80.lv/articles/hinterland-revealed-the-blackfrost-the-long-dark-2-gameplay-trailer/"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "Houdini 程序化森林精灵",
-      "sum": "Loïc Frimat 用 Houdini 与 Karma 制作森林精灵，并将 SpeedTree 基础转为程序化树。",
-      "ta": "SpeedTree 资产接入 Houdini 程序化流程的做法，直接对应植被工具链。",
-      "src": "80 Level · 12-18",
-      "url": "https://80.lv/articles/princess-mononoke-inspired-forest-spirit-made-in-houdini-karma/"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "RGG 负责人谈女性玩家",
-      "sum": "RGG 工作室负责人横山昌义在直播中称不迎合性别，并单独提及女性玩家群体。",
-      "ta": "行业言论类新闻，与 TA 工作无直接关联。",
-      "src": "Game Developer · 12-18",
-      "url": "https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "GDC 反作弊报告发布",
-      "sum": "GDC 新报告汇总工作室与发行商在对抗作弊者方面的经验。",
-      "ta": "安全侧速览，与渲染/工具链无直接关系。",
-      "src": "Game Developer · 12-18",
-      "url": "https://www.gamedeveloper.com/programming/give-yourself-a-game-security-primer-with-gdc-s-anti-cheat-report"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "Halo 工作室负责人离职",
-      "sum": "Halo Studios 负责人 Pierre Hintze 离职，由 Damon Conn 与 Angela Hession 接任。",
-      "ta": "人事变动类新闻，速览即可。",
-      "src": "Game Developer · 12-17",
-      "url": "https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company"
     }
   ],
   "flashbackTitle": "",
