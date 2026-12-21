@@ -2,8 +2,62 @@
 // 与 data.js（仅今日新增）分离：data.js 是“今天有什么新的”，recent.js 是“近期攒了啥”。
 
 window.INTEL_RECENT = {
-  "updated": "2026-12-20 14:00",
+  "updated": "2026-12-21 15:03",
   "cards": [
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "浏览器端摄影测量管线",
+      "sum": "WebSfM 开源，全流程在浏览器内完成 SfM 与稠密点云重建。",
+      "ta": "无需安装桌面端或上传服务器，可参考其浏览器内重建流程做资产采集工具。",
+      "src": "arXiv · cs.GR · 12-18",
+      "url": "https://arxiv.org/abs/2612.31255v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "SVG 标量矢量场可视化库",
+      "sum": "slisvg 用 Fortran 直接从二维切片数据生成 SVG 矢量图。",
+      "ta": "偏科学可视化，与游戏渲染管线关联弱，速览即可。",
+      "src": "arXiv · cs.GR · 12-18",
+      "url": "https://arxiv.org/abs/2612.30335v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "光度立体法法线积分加速",
+      "sum": "粗到细网格化加速光度立体的法线积分，缓解自适应网格瓶颈。",
+      "ta": "法线积分提速对扫描类资产重建有参考价值，可关注网格自适应策略。",
+      "src": "arXiv · cs.GR · 12-18",
+      "url": "https://arxiv.org/abs/2612.30313v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "4D 高斯泼溅提速压缩",
+      "sum": "Flash4DGS 按高斯贡献非均匀分配角向与时间基，实现快速紧凑动态渲染。",
+      "ta": "动态场景 4DGS 的基函数分配思路，对实时动态重建与显存优化有借鉴。",
+      "src": "arXiv · cs.GR · 12-18",
+      "url": "https://arxiv.org/abs/2612.30011v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "稀疏视角世界时序生成",
+      "sum": "Generative World Chronology 从稀疏视角建模演化场景，解耦时间变化。",
+      "ta": "偏生成式世界建模，与当前植被/特效工作流关联有限，速览。",
+      "src": "arXiv · cs.GR · 12-17",
+      "url": "https://arxiv.org/abs/2612.29737v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "hi",
+      "title": "3DGS 亚秒级训练",
+      "sum": "InstantGS 无需预训练模型，重构 3DGS 优化实现亚秒级单场景训练。",
+      "ta": "交互式重建的关键突破，值得精读其优化重设计以评估实时采集工作流。",
+      "src": "arXiv · cs.GR · 12-17",
+      "url": "https://arxiv.org/abs/2612.29510v1"
+    },
     {
       "cat": "flow",
       "imp": "mid",
@@ -291,15 +345,6 @@ window.INTEL_RECENT = {
       "ta": "布料/填充物耦合模拟对角色服装与场景布料的真实感表现有参考价值。",
       "src": "arXiv · cs.GR · 12-16",
       "url": "https://arxiv.org/abs/2612.25751v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "按基因型生成 4D 植物",
-      "sum": "PhenoGen 从重建的植物扫描生成逐基因型的 4D 植物生长序列。",
-      "ta": "与植被程序化生成直接相关，可关注其从扫描到 4D 生长的重建与生成流程。",
-      "src": "arXiv · cs.GR · 12-16",
-      "url": "https://arxiv.org/abs/2612.25749v1"
     },
     {
       "cat": "gfx",
@@ -866,15 +911,6 @@ window.INTEL_RECENT = {
     {
       "cat": "gfx",
       "imp": "mid",
-      "title": "3DGS视角效用场建模",
-      "sum": "Splat2View将视角效用建模为连续场，结合渲染可靠性与物体代表性。",
-      "ta": "做3DGS场景采集与展示时，可关注其视角质量评估对重建管线的启发。",
-      "src": "arXiv · cs.GR · 12-10",
-      "url": "https://arxiv.org/abs/2612.16209v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
       "title": "4K前馈3DGS重建",
       "sum": "4K4World实现4K分辨率的前馈式逼真3D高斯泼溅。",
       "ta": "前馈重建分辨率提升，对扫描类资产与场景快速原型有潜在价值。",
@@ -925,15 +961,6 @@ window.INTEL_RECENT = {
       "ta": "与程序化建模/资产参数化相关，速览即可。",
       "src": "arXiv · cs.GR · 12-10",
       "url": "https://arxiv.org/abs/2612.16564v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "结构化SVG生成方法",
-      "sum": "StruC通过轮廓潜变量流，从栅格图恢复形状、着色与绘制顺序的可编辑SVG。",
-      "ta": "矢量化思路对UI/贴图流程有边缘参考价值。",
-      "src": "arXiv · cs.GR · 12-09",
-      "url": "https://arxiv.org/abs/2612.15910v1"
     },
     {
       "cat": "gfx",
@@ -1789,33 +1816,6 @@ window.INTEL_RECENT = {
       "ta": "实时世界模型训练成本参考，与游戏内动态世界生成思路相关。",
       "src": "HuggingFace",
       "url": "https://huggingface.co/papers/2612.05210"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "WBench-Long长时交互世界模型基准",
-      "sum": "提出从分钟到小时级的交互式世界模型评测基准。",
-      "ta": "若关注世界模型做场景生成，可看其长时一致性评测维度。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.05396"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "Lumine 2通玩3A游戏智能体",
-      "sum": "开源通用智能体，可完成全长3A游戏流程。",
-      "ta": "自动化测试/QA智能体的潜在方向，与渲染管线无直接关系。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.02332"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "LiteCa省显存扩散缓存",
-      "sum": "面向扩散加速的内存高效特征缓存方法。",
-      "ta": "扩散推理优化通用技巧，可留意其缓存策略是否可迁移到实时管线。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.06318"
     }
   ]
 };

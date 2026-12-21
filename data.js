@@ -3,9 +3,9 @@
 // 排序：渲染引擎按 imp(hi>mid>lo) + rank + 日期 自动排，cards 顺序无所谓。
 
 window.INTEL_DATA = {
-  "date": "2026年12月20日 · 周日",
+  "date": "2026年12月21日 · 周一",
   "tagline": "为留存而读，不为刷新而读",
-  "todayHtml": "今日暂无新内容（近期热点此前已读过）。X 动态见下方，或点「近期」翻看本周热点。",
+  "todayHtml": "今天值得停下精读的有：<em>3DGS 亚秒级训练</em>。其余按重要性自动排序，红色优先。",
   "channels": [
     {
       "key": "x",
@@ -125,6 +125,60 @@ window.INTEL_DATA = {
       "handle": "@poolio",
       "who": "Ben Poole · 06-11",
       "url": "https://x.com/arena/status/2065112147093545333"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "浏览器端摄影测量管线",
+      "sum": "WebSfM 开源，全流程在浏览器内完成 SfM 与稠密点云重建。",
+      "ta": "无需安装桌面端或上传服务器，可参考其浏览器内重建流程做资产采集工具。",
+      "src": "arXiv · cs.GR · 12-18",
+      "url": "https://arxiv.org/abs/2612.31255v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "SVG 标量矢量场可视化库",
+      "sum": "slisvg 用 Fortran 直接从二维切片数据生成 SVG 矢量图。",
+      "ta": "偏科学可视化，与游戏渲染管线关联弱，速览即可。",
+      "src": "arXiv · cs.GR · 12-18",
+      "url": "https://arxiv.org/abs/2612.30335v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "光度立体法法线积分加速",
+      "sum": "粗到细网格化加速光度立体的法线积分，缓解自适应网格瓶颈。",
+      "ta": "法线积分提速对扫描类资产重建有参考价值，可关注网格自适应策略。",
+      "src": "arXiv · cs.GR · 12-18",
+      "url": "https://arxiv.org/abs/2612.30313v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "4D 高斯泼溅提速压缩",
+      "sum": "Flash4DGS 按高斯贡献非均匀分配角向与时间基，实现快速紧凑动态渲染。",
+      "ta": "动态场景 4DGS 的基函数分配思路，对实时动态重建与显存优化有借鉴。",
+      "src": "arXiv · cs.GR · 12-18",
+      "url": "https://arxiv.org/abs/2612.30011v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "稀疏视角世界时序生成",
+      "sum": "Generative World Chronology 从稀疏视角建模演化场景，解耦时间变化。",
+      "ta": "偏生成式世界建模，与当前植被/特效工作流关联有限，速览。",
+      "src": "arXiv · cs.GR · 12-17",
+      "url": "https://arxiv.org/abs/2612.29737v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "hi",
+      "title": "3DGS 亚秒级训练",
+      "sum": "InstantGS 无需预训练模型，重构 3DGS 优化实现亚秒级单场景训练。",
+      "ta": "交互式重建的关键突破，值得精读其优化重设计以评估实时采集工作流。",
+      "src": "arXiv · cs.GR · 12-17",
+      "url": "https://arxiv.org/abs/2612.29510v1"
     }
   ],
   "flashbackTitle": "",
@@ -136,12 +190,11 @@ window.INTEL_DATA = {
       "PlayStation Blog",
       "AMD GPUOpen",
       "arXiv · cs.GR",
-      "HuggingFace",
       "80 Level",
       "Game Developer",
       "X（沿用上次本机抓取）"
     ],
-    "missed": "未覆盖：Tech-Artists。"
+    "missed": "未覆盖：HuggingFace、Tech-Artists。"
   },
   "xStale": false
 };
