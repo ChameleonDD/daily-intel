@@ -2,8 +2,152 @@
 // 与 data.js（仅今日新增）分离：data.js 是“今天有什么新的”，recent.js 是“近期攒了啥”。
 
 window.INTEL_RECENT = {
-  "updated": "2026-12-21 15:03",
+  "updated": "2026-12-22 15:27",
   "cards": [
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "BVH优先的面片网格生成",
+      "sum": "BVHMesh在包围体层次上直接生成紧凑可编辑网格，避免稠密网格与顺序解码。",
+      "ta": "关注其连续几何与不规则拓扑的生成方式，对程序化建模与资产管线有参考价值。",
+      "src": "arXiv · cs.GR · 12-20",
+      "url": "https://arxiv.org/abs/2612.33031v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "SH纹理在视角缺口中的表现",
+      "sum": "论文留出连续相机扇区，测试逐texel球谐纹理在覆盖缺口内是否仍优于漫反射纹理。",
+      "ta": "做捕获资产与光照贴图时，可参考其视角覆盖与正则化对SH纹理鲁棒性的结论。",
+      "src": "arXiv · cs.GR · 12-20",
+      "url": "https://arxiv.org/abs/2612.32675v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "Caladan多模态3D世界生成",
+      "sum": "Caladan统一3D生成与原生传感器渲染，在无界环境中生成粗粒度场景表示。",
+      "ta": "关注其几何与传感器联合生成思路，对程序化场景与仿真环境构建有借鉴意义。",
+      "src": "arXiv · cs.GR · 12-19",
+      "url": "https://arxiv.org/abs/2612.32502v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "从体数据与语言学习传递函数",
+      "sum": "VLTF用智能体系统从体数据和语言描述中学习传递函数，自动平衡可见性与遮挡。",
+      "ta": "体渲染传递函数设计可自动化，对体积特效与可视化工具链有参考价值。",
+      "src": "arXiv · cs.GR · 12-19",
+      "url": "https://arxiv.org/abs/2612.32013v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "StrandLift实时头发仿真",
+      "sum": "StrandLift用18,608参数的循环模型预测稀疏位移残差并修正发丝与身体接触。",
+      "ta": "极轻量神经预测加接触修正，对实时头发/植被类细丝仿真的性能预算有参考。",
+      "src": "arXiv · cs.GR · 12-19",
+      "url": "https://arxiv.org/abs/2612.31944v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "编码智能体动画生成基准",
+      "sum": "FrontierAnimation是首个面向2D/3D动画任务的编码智能体综合基准。",
+      "ta": "关注代码-渲染-检查循环在动画任务上的能力边界，对程序化动画工具评估有参考。",
+      "src": "arXiv · cs.GR · 12-20",
+      "url": "https://arxiv.org/abs/2612.33372v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "扩散强化学习视觉生成配方",
+      "sum": "论文总结扩散模型强化学习在视觉生成上的扩展观察、洞见与配方。",
+      "ta": "若关注生成式资产训练，可速览其扩展经验与配方结论。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.26994"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "Pixel Perceiver像素空间生成",
+      "sum": "Pixel Perceiver将潜空间视频扩散Transformer转为像素空间生成器。",
+      "ta": "关注潜空间到像素空间的转换思路，对视频生成管线细节有参考。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.32684"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "代码渲染AI视频的检测局限",
+      "sum": "论文指出代码渲染的AI视频难以靠像素伪影检测与标注。",
+      "ta": "了解生成内容检测的边界，对资产溯源与合规流程有参考。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.32296"
+    },
+    {
+      "cat": "flow",
+      "imp": "mid",
+      "title": "Substance Designer罗马墙面材质",
+      "sum": "Elena Holysheva分享在Substance 3D Designer中制作写实罗马砌体材质的流程。",
+      "ta": "可参考其风化石块、黏土砖与卵石砂浆的分层与做旧思路。",
+      "src": "80 Level · 12-22",
+      "url": "https://80.lv/articles/making-a-realistic-roman-wall-material-in-substance-3d-designer/"
+    },
+    {
+      "cat": "flow",
+      "imp": "mid",
+      "title": "Nanite中模工作流建城堡村落",
+      "sum": "Xinrun Liu用Nanite中模工作流搭建山地中世纪城堡村落，并以单张可平铺木材材质覆盖所有房屋。",
+      "ta": "关注Nanite中模流程与单材质复用策略，对场景搭建效率与材质预算有参考。",
+      "src": "80 Level · 12-22",
+      "url": "https://80.lv/articles/shaping-an-atmospheric-medieval-castle-village-in-the-mountains-using-a-mid-poly-workflow/"
+    },
+    {
+      "cat": "tech",
+      "imp": "mid",
+      "title": "可破坏地形与敌人寻路设计",
+      "sum": "Deep Rock Galactic: Survivor导演讲解如何生成可破坏环境并在不断变化的地形上处理敌人寻路。",
+      "ta": "关注动态地形下的寻路与关卡生成方案，对程序化关卡工具设计有参考。",
+      "src": "80 Level · 12-21",
+      "url": "https://80.lv/articles/how-deep-rock-galactic-survivor-s-levels-were-designed-around-mining/"
+    },
+    {
+      "cat": "flow",
+      "imp": "mid",
+      "title": "Blender中绘制模块化室内",
+      "sum": "该工具允许在Blender中绘制平面图，环境实时自动生成。",
+      "ta": "关注平面图驱动的实时模块化室内生成，对关卡与场景工具链有参考。",
+      "src": "80 Level · 12-21",
+      "url": "https://80.lv/articles/paint-modular-interiors-directly-in-blender-with-this-tool/"
+    },
+    {
+      "cat": "flow",
+      "imp": "lo",
+      "title": "2026年3D与实时软件更新盘点",
+      "sum": "盘点2026年3D、动画与实时软件的新功能、集成与模型。",
+      "ta": "速览年度工具更新清单，便于排查可纳入管线的功能。",
+      "src": "80 Level · 12-21",
+      "url": "https://80.lv/articles/software-updates-and-launches-that-caught-our-eye-in-2026/"
+    },
+    {
+      "cat": "tech",
+      "imp": "lo",
+      "title": "S.T.A.L.K.E.R. 2主机模组支持",
+      "sum": "S.T.A.L.K.E.R. 2在PS5通过游戏内Mod Browser上线官方模组支持。",
+      "ta": "关注主机端模组分发方式，对内容管线与资产兼容性有参考。",
+      "src": "PlayStation Blog · 12-21",
+      "url": "https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today/"
+    },
+    {
+      "cat": "flow",
+      "imp": "lo",
+      "title": "Injustice 3预告片动捕流程",
+      "sum": "Plastic Wax分享Injustice 3预告片中DC角色的动捕拍摄幕后。",
+      "ta": "速览过场动画动捕流程，对角色动画管线有参考。",
+      "src": "80 Level · 12-21",
+      "url": "https://80.lv/articles/animators-behind-the-injustice-3-trailer-showed-the-mocap-filming-process-for-dc-characters/"
+    },
     {
       "cat": "gfx",
       "imp": "mid",
@@ -201,15 +345,6 @@ window.INTEL_RECENT = {
       "ta": "若用扩散模型做贴图/视频生成，这是本地推理加速的现成路径。",
       "src": "NVIDIA · 12-17",
       "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/"
-    },
-    {
-      "cat": "flow",
-      "imp": "lo",
-      "title": "Blender 分镜工具进展",
-      "sum": "Blender 官方介绍 Story Tools 分镜混合工作流及后续方向。",
-      "ta": "做预演/分镜的 TA 可关注其与 Blender 管线的衔接方式。",
-      "src": "Blender 开发博客 · 12-17",
-      "url": "https://code.blender.org/2026/12/story-tools/"
     },
     {
       "cat": "tech",
@@ -1367,15 +1502,6 @@ window.INTEL_RECENT = {
     {
       "cat": "biz",
       "imp": "mid",
-      "title": "育碧开发者暗藏反AI信息",
-      "sum": "《雷曼》新作内含隐藏代码，触发抗议用AI取代人类开发者的文本。",
-      "ta": "反映一线开发者对AI的态度，值得留意团队协作与工具引入的舆情。",
-      "src": "Game Developer · 12-08",
-      "url": "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title"
-    },
-    {
-      "cat": "biz",
-      "imp": "mid",
       "title": "Pardo 工作室上线即关停",
       "sum": "Rob Pardo 创立的 Bonfire Studios 在首作发售11天后宣布关闭。",
       "ta": "十年老将工作室速亡，提醒关注项目风险与团队稳定性。",
@@ -1689,133 +1815,6 @@ window.INTEL_RECENT = {
       "ta": "速览即可，偏具身动作学习，与游戏TA关联较弱。",
       "src": "HuggingFace",
       "url": "https://huggingface.co/papers/2612.07087"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "《Dispatch》第二季早期开发",
-      "sum": "AdHoc宣布《Dispatch》第二季进入早期开发，第一季选择将影响续作。",
-      "ta": "速览即可，纯行业动态，无技术信息。",
-      "src": "80 Level · 12-07",
-      "url": "https://80.lv/articles/dispatch-season-2-is-in-early-development-adhoc-announced/"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "下一部《真人快打》非重启",
-      "sum": "Ed Boon称下一部《真人快打》不是重启，或于下周TGA公布。",
-      "ta": "速览即可，纯行业动态，无技术信息。",
-      "src": "80 Level · 12-07",
-      "url": "https://80.lv/articles/next-mortal-kombat-won-t-be-a-reboot-says-ed-boon/"
-    },
-    {
-      "cat": "gfx",
-      "imp": "hi",
-      "rank": 1,
-      "title": "GenSS用生成模型做超采样",
-      "sum": "SIGGRAPH Asia 2026论文：从场景几何而非噪声起步，以追踪光引导，0.25spp出清晰路径追踪帧。",
-      "ta": "实时路径追踪的超低采样方案，值得评估能否替代或补充现有降噪/超分链路。",
-      "src": "AMD GPUOpen · 12-04",
-      "url": "https://gpuopen.com/learn/genss-generative-supersampling-research/"
-    },
-    {
-      "cat": "flow",
-      "imp": "mid",
-      "title": "Nodevember 2026程序化作品集",
-      "sum": "年度程序化艺术挑战赛作品精选合集发布。",
-      "ta": "程序化植被/材质工具的直接灵感来源，可看节点思路与构图手法。",
-      "src": "80 Level · 12-04",
-      "url": "https://80.lv/articles/nodevember-2026-highlights-from-annual-procedural-art-challenge/"
-    },
-    {
-      "cat": "flow",
-      "imp": "lo",
-      "title": "Blender实体建模插件Solidia",
-      "sum": "NKZ Solidia把Blender变成CAD式实体建模工作区，可输出生产级四边面网格。",
-      "ta": "硬表面资产流程的潜在补充，关注其四边面重拓扑质量。",
-      "src": "80 Level · 12-04",
-      "url": "https://80.lv/articles/making-solidia-a-solid-modeling-blender-add-on-for-hard-surface-design/"
-    },
-    {
-      "cat": "biz",
-      "imp": "mid",
-      "title": "Godot主机移植工具免费开放",
-      "sum": "W4 Games将主机移植中间件捐给Godot基金会，开发者可免费使用。",
-      "ta": "引擎生态变化，若团队评估Godot需知移植门槛已降低。",
-      "src": "Game Developer · 12-04",
-      "url": "https://www.gamedeveloper.com/programming/godot-foundation-can-now-do-console-porting-without-going-through-w4"
-    },
-    {
-      "cat": "biz",
-      "imp": "mid",
-      "title": "PUBG之父工作室破产",
-      "sum": "Brendan Greene的PlayerUnknown Productions被荷兰法院宣告破产，地球级沙盒与Melba引擎搁置。",
-      "ta": "自研引擎项目的高风险案例，关注其地球级场景技术是否流出。",
-      "src": "80 Level · 12-05",
-      "url": "https://80.lv/articles/pubg-creator-s-studio-goes-bankrupt-leaving-its-earth-scale-sandbox-in-limbo/"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "视频扩散重做新视角合成",
-      "sum": "重新审视视频扩散模型的新视角合成适配，避免显式几何依赖与侵入式条件注入。",
-      "ta": "与3D生成/场景重建相关，可看其如何保留骨干原生表示。",
-      "src": "arXiv · cs.GR · 12-03",
-      "url": "https://arxiv.org/abs/2612.06207v1"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "USD-ECS运行时令牌化虚拟人",
-      "sum": "在USD-ECS运行时中用令牌化方式组合模块化虚拟人资产，支持实时定制与生成更新。",
-      "ta": "与UE的USD/资产管线思路相通，值得看其模块化组合与实时更新机制。",
-      "src": "arXiv · cs.GR · 12-03",
-      "url": "https://arxiv.org/abs/2612.05985v1"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "TopoRefine修原生3D网格",
-      "sum": "几何引导的拓扑精修，修复直接生成网格的细节缺失与表面缝隙。",
-      "ta": "3D生成资产进引擎前的清理环节，关注其对顶点分布的修正效果。",
-      "src": "arXiv · cs.GR · 12-03",
-      "url": "https://arxiv.org/abs/2612.05606v1"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "EditableWorlds免训练编辑世界",
-      "sum": "无需重训练，用自然语言对扩散生成世界做局部持久编辑。",
-      "ta": "程序化世界生成的可编辑性方向，关注局部编辑的持久一致性。",
-      "src": "arXiv · cs.GR · 12-03",
-      "url": "https://arxiv.org/abs/2612.05581v1"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "MetaHuman口型可读性微调",
-      "sum": "用自动唇读器作损失微调LatentSync 1.6，让游戏引擎MetaHuman角色口型可读。",
-      "ta": "数字人面部动画流程参考，注意其针对引擎角色的落地方式。",
-      "src": "arXiv · cs.GR · 12-03",
-      "url": "https://arxiv.org/abs/2612.05183v1"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "USDCraft v2物理类型建模",
-      "sum": "面向仿真的自改进物理类型程序化建模，生成日常物体。",
-      "ta": "程序化资产生成+物理属性标注，可关注其USD输出结构。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.03411"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "SpecWAM单卡一小时实时世界模型",
-      "sum": "用草稿-校正解码，在一张GPU一小时内训练出实时世界动作模型。",
-      "ta": "实时世界模型训练成本参考，与游戏内动态世界生成思路相关。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.05210"
     }
   ]
 };
