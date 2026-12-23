@@ -2,8 +2,152 @@
 // 与 data.js（仅今日新增）分离：data.js 是“今天有什么新的”，recent.js 是“近期攒了啥”。
 
 window.INTEL_RECENT = {
-  "updated": "2026-12-22 15:27",
+  "updated": "2026-12-23 15:00",
   "cards": [
+    {
+      "cat": "gfx",
+      "imp": "hi",
+      "title": "无贴图游戏神经渲染",
+      "sum": "RenderWeave用逐物体参考图加引擎深度、物体ID与场景信息做神经渲染，探索免贴图游戏。",
+      "ta": "直接对接引擎G-Buffer与物体ID，值得看它如何绕开贴图/材质制作流程。",
+      "src": "arXiv · cs.GR · 12-21",
+      "url": "https://arxiv.org/abs/2612.35623v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "蓝噪声AO遮挡点复用",
+      "sum": "针对遮挡点复用导致的块状伪影，提出蓝噪声采样与分组联合优化，伪影可穿透降噪残留。",
+      "ta": "光追AO降噪链路的伪影来源，做实时GI/AO时值得对照采样策略。",
+      "src": "arXiv · cs.GR · 12-22",
+      "url": "https://arxiv.org/abs/2612.36645v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "可微隐式几何内核",
+      "sum": "TorchCAD提供可微分的隐式几何CAD内核，支持干涉检查、装配约束与网格导出。",
+      "ta": "程序化建模与几何约束求解的可微方案，可关注其对网格导出的兼容性。",
+      "src": "arXiv · cs.GR · 12-22",
+      "url": "https://arxiv.org/abs/2612.37246v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "缺陷网格水密化",
+      "sum": "面向孔洞、自交与朝向不一致的缺陷网格，用体素内外标签优化重建水密实体。",
+      "ta": "扫描/生成资产进引擎前的清理环节，可参考其朝向无关的鲁棒思路。",
+      "src": "arXiv · cs.GR · 12-21",
+      "url": "https://arxiv.org/abs/2612.34364v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "无数据切割降阶仿真",
+      "sum": "NeuralCut用无数据学习框架做可变形3D物体的降阶切割仿真，处理位移不连续。",
+      "ta": "破坏/切割类特效的实时仿真方向，关注其免训练数据的降阶思路。",
+      "src": "arXiv · cs.GR · 12-21",
+      "url": "https://arxiv.org/abs/2612.34570v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "多关节可变形接触仿真",
+      "sum": "EnJade模拟多关节与可变形物体的耦合接触动力学，兼顾每步成本与多碰撞求解。",
+      "ta": "布料/软体与角色接触的物理方案，可看其截断策略对实时性的取舍。",
+      "src": "arXiv · cs.GR · 12-22",
+      "url": "https://arxiv.org/abs/2612.36140v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "毫米波雷达全景点泼溅",
+      "sum": "用旋转毫米波雷达孔径采集360度视图，做全景点泼溅重建几何与新视角。",
+      "ta": "恶劣天气下的采集重建路线，与常规摄影测量互补，速览即可。",
+      "src": "arXiv · cs.GR · 12-22",
+      "url": "https://arxiv.org/abs/2612.37699v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "物理仿真驱动文生视频",
+      "sum": "提出先做智能体物理仿真再合成的文生视频框架，强调几何支持交互与运动符合物理。",
+      "ta": "关注其把物理约束前置到生成流程的做法，对程序化内容生成有参考。",
+      "src": "arXiv · cs.GR · 12-22",
+      "url": "https://arxiv.org/abs/2612.37228v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "多智能体接触交互学习",
+      "sum": "去中心化多智能体策略学习，解决接触丰富交互中的主动接触与防穿透协调。",
+      "ta": "与角色/物理交互相关但偏机器人，速览其接触约束建模。",
+      "src": "arXiv · cs.GR · 12-22",
+      "url": "https://arxiv.org/abs/2612.37736v1"
+    },
+    {
+      "cat": "flow",
+      "imp": "mid",
+      "title": "Unity写实草地着色器",
+      "sum": "AA Foliage Studio Pro可在Unity中绘制蕨类、草甸与野花，支持摇摆与被踩踏。",
+      "ta": "植被工具方向直接相关，值得看其踩踏交互与着色器实现方式。",
+      "src": "80 Level · 12-22",
+      "url": "https://80.lv/articles/create-realistic-grass-in-unity-that-sways-gets-trampled/"
+    },
+    {
+      "cat": "flow",
+      "imp": "lo",
+      "title": "Blender磨砂透明塑料材质",
+      "sum": "PrimePoly分享在Blender中制作写实磨砂透明塑料道具的材质教程。",
+      "ta": "材质基础功速览，可参考其透明与粗糙度的平衡手法。",
+      "src": "80 Level · 12-22",
+      "url": "https://80.lv/articles/how-to-create-a-matte-transparent-plastic-material-in-blender/"
+    },
+    {
+      "cat": "flow",
+      "imp": "lo",
+      "title": "Arcane动画分解分享",
+      "sum": "Fortiche前高级角色动画师Claudia Coviello拆解《Arcane》关键镜头的动画做法。",
+      "ta": "角色动画参考，速览其关键帧与表演处理。",
+      "src": "80 Level · 12-22",
+      "url": "https://80.lv/articles/fortiche-animator-shares-arcane-animation-breakdowns/"
+    },
+    {
+      "cat": "flow",
+      "imp": "lo",
+      "title": "影视级VFX挑战赛揭晓",
+      "sum": "CG Lounge公布Production VFX Challenge获奖作品，要求做出可进大片的镜头。",
+      "ta": "特效作品集参考，速览获奖镜头的合成与特效思路。",
+      "src": "80 Level · 12-22",
+      "url": "https://80.lv/articles/cg-lounge-reveals-winners-of-its-production-vfx-challenge/"
+    },
+    {
+      "cat": "biz",
+      "imp": "mid",
+      "title": "独立游戏发行失败复盘",
+      "sum": "12年从业者转发行后复盘：Steam愿望单未转化为销量，以及什么游戏值得再给机会。",
+      "ta": "了解发行侧真实数据与预期落差，对工具/内容立项判断有参考。",
+      "src": "80 Level · 12-22",
+      "url": "https://80.lv/articles/you-can-do-everything-right-and-your-indie-game-can-still-fail/"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "Destiny手游将停服",
+      "sum": "Destiny: Rising上线不到18个月即宣布关停，此前曾获TGA最佳手游提名。",
+      "ta": "手游生命周期速览，关注其停服节奏即可。",
+      "src": "80 Level · 12-22",
+      "url": "https://80.lv/articles/destiny-mobile-game-shutting-down-less-than-18-months-after-launch/"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "塞尔达真人电影首曝",
+      "sum": "《塞尔达传说》真人电影首支预告公布，导演Wes Ball与《猩球崛起》视效团队再合作。",
+      "ta": "影视视效团队动向速览，与实时渲染关联有限。",
+      "src": "80 Level · 12-22",
+      "url": "https://80.lv/articles/the-first-legend-of-zelda-movie-trailer-takes-us-to-live-action-hyrule/"
+    },
     {
       "cat": "gfx",
       "imp": "mid",
@@ -111,15 +255,6 @@ window.INTEL_RECENT = {
       "ta": "关注动态地形下的寻路与关卡生成方案，对程序化关卡工具设计有参考。",
       "src": "80 Level · 12-21",
       "url": "https://80.lv/articles/how-deep-rock-galactic-survivor-s-levels-were-designed-around-mining/"
-    },
-    {
-      "cat": "flow",
-      "imp": "mid",
-      "title": "Blender中绘制模块化室内",
-      "sum": "该工具允许在Blender中绘制平面图，环境实时自动生成。",
-      "ta": "关注平面图驱动的实时模块化室内生成，对关卡与场景工具链有参考。",
-      "src": "80 Level · 12-21",
-      "url": "https://80.lv/articles/paint-modular-interiors-directly-in-blender-with-this-tool/"
     },
     {
       "cat": "flow",
@@ -237,15 +372,6 @@ window.INTEL_RECENT = {
       "ta": "像素级扩散若可用于贴图/纹理生成，值得留意其预览与效率取舍。",
       "src": "HuggingFace",
       "url": "https://huggingface.co/papers/2612.27478"
-    },
-    {
-      "cat": "flow",
-      "imp": "mid",
-      "title": "Unity 三季森林资产包",
-      "sum": "Forest 2 资产包可在 URP/HDRP 中搭建夏秋冬山毛榉林并控制积雪分布。",
-      "ta": "积雪落点控制与多季植被切换的实现思路，对植被工具与材质混合有参考价值。",
-      "src": "80 Level · 12-18",
-      "url": "https://80.lv/articles/build-a-forest-for-three-seasons-with-this-unity-asset-pack/"
     },
     {
       "cat": "gfx",
@@ -814,15 +940,6 @@ window.INTEL_RECENT = {
       "ta": "环境搭建与材质拆解，可参考其场景组织与氛围处理。",
       "src": "80 Level · 12-15",
       "url": "https://80.lv/articles/explore-this-beautiful-the-witcher-inspired-fantasy-market-town-in-ue5/"
-    },
-    {
-      "cat": "flow",
-      "imp": "lo",
-      "title": "指环王剧集VFX拆解",
-      "sum": "DNEG发布《指环王：力量之戒》第三季VFX拆解，含CG环境、熔岩特效与军队模拟。",
-      "ta": "熔岩FX与大规模模拟的拆解，对流体特效与群集模拟有参考。",
-      "src": "80 Level · 12-15",
-      "url": "https://80.lv/articles/dneg-released-a-vfx-breakdown-for-season-3-of-the-lord-of-the-rings-the-rings-of-power/"
     },
     {
       "cat": "flow",
@@ -1698,123 +1815,6 @@ window.INTEL_RECENT = {
       "ta": "关注其消除UV接缝与参数化畸变的思路，或可启发植被/硬表面材质在无UV流程下的表面外观表达。",
       "src": "arXiv · cs.GR · 12-04",
       "url": "https://arxiv.org/abs/2612.07945v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "单图非模态场景重建新法",
-      "sum": "ReGIC用互惠几何引导与图像层耦合，实现物理稳定的单图非模态场景重建。",
-      "ta": "关注其解决独立生成形状几何不兼容的思路，对程序化场景/资产拼装的几何一致性有参考价值。",
-      "src": "arXiv · cs.GR · 12-04",
-      "url": "https://arxiv.org/abs/2612.07983v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "极值轮廓参数化人体运动跟踪",
-      "sum": "用五条关节链与曲面体元描述人体，基于极值轮廓做多序列运动跟踪。",
-      "ta": "速览即可，属传统几何视觉方法，与实时管线关联有限。",
-      "src": "arXiv · cs.GR · 12-04",
-      "url": "https://arxiv.org/abs/2612.07108v1"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "可玩电影世界的社会世界模型",
-      "sum": "提出社会世界模型方向，探索涌现故事与可玩电影化世界。",
-      "ta": "关注其“可玩世界”生成范式，对程序化世界与叙事驱动内容生成有启发。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.35062"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "数小时RPG的视频世界模型",
-      "sum": "PokéWorld训练视频世界模型以支撑数小时长的角色扮演游戏。",
-      "ta": "关注长时程一致性的视频世界模型，对实时可玩内容生成的长时稳定性有参考。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.07628"
-    },
-    {
-      "cat": "ai",
-      "imp": "hi",
-      "title": "从文本视频反推特效树",
-      "sum": "Inverse VFX从文本与视频中恢复可执行的特效效果树。",
-      "ta": "与特效本职强相关：关注其把视频特效逆向为可执行结构的方式，或可启发Niagara效果的程序化重建与复用。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.03822"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "长时程流式虚拟人参考切换",
-      "sum": "EasySwitch实现长时程一致流式虚拟人的灵活参考切换。",
-      "ta": "速览即可，偏虚拟人直播方向，与游戏TA工作流关联有限。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.05000"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "流式文本到动作生成",
-      "sum": "GC-Motion用粒度感知条件与接触引导解码实现流式文本到动作生成。",
-      "ta": "关注流式动作生成与接触引导，对角色动画与程序化动作系统有潜在参考。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.38624"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "流式交互共语动作生成",
-      "sum": "InterMo通过语音-动作交错实现流式交互式共语动作生成。",
-      "ta": "速览即可，偏虚拟人对话动画，与游戏TA日常关联较弱。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.38824"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "去噪预测编码生成世界模型",
-      "sum": "提出去噪预测编码，构建端到端生成式世界模型。",
-      "ta": "速览即可，属通用世界模型方法，原文未涉及游戏/实时渲染关联。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.07941"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "扩散推演匹配数据分布",
-      "sum": "提出让扩散模型推演结果匹配数据分布的训练思路。",
-      "ta": "速览即可，属通用扩散训练方法，与游戏管线无直接关联。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.05783"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "机器人可执行人体动作恢复",
-      "sum": "ExecHMR用双向对齐与过渡感知恢复机器人可执行的人体动作。",
-      "ta": "速览即可，偏机器人动作重定向，与游戏角色动画关联有限。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2611.38651"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "半透明色键素材合成三角抠像",
-      "sum": "提出合成三角抠像方法，用于半透明色键素材的提取。",
-      "ta": "关注半透明素材的抠像与合成，对特效素材制作与半透明层合成有参考价值。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.02063"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "视觉潜动态助力动作学习",
-      "sum": "超越生成建模，利用视觉潜动态进行动作学习。",
-      "ta": "速览即可，偏具身动作学习，与游戏TA关联较弱。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.07087"
     }
   ]
 };
