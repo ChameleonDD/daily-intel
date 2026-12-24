@@ -3,9 +3,9 @@
 // 排序：渲染引擎按 imp(hi>mid>lo) + rank + 日期 自动排，cards 顺序无所谓。
 
 window.INTEL_DATA = {
-  "date": "2026年12月23日 · 周三",
+  "date": "2026年12月24日 · 周四",
   "tagline": "为留存而读，不为刷新而读",
-  "todayHtml": "今天值得停下精读的有：<em>无贴图游戏神经渲染</em>。其余按重要性自动排序，红色优先。",
+  "todayHtml": "今天值得停下精读的有：<em>3DGS致密化改用CT误差体</em> / <em>透明物体重建突破折射约束</em> / <em>4D CT烘焙为欧拉高斯泼溅</em>。其余按重要性自动排序，红色优先。",
   "channels": [
     {
       "key": "x",
@@ -128,147 +128,93 @@ window.INTEL_DATA = {
     },
     {
       "cat": "gfx",
-      "imp": "hi",
-      "title": "无贴图游戏神经渲染",
-      "sum": "RenderWeave用逐物体参考图加引擎深度、物体ID与场景信息做神经渲染，探索免贴图游戏。",
-      "ta": "直接对接引擎G-Buffer与物体ID，值得看它如何绕开贴图/材质制作流程。",
-      "src": "arXiv · cs.GR · 12-21",
-      "url": "https://arxiv.org/abs/2612.35623v1"
+      "imp": "mid",
+      "title": "3DGS致密化改用CT误差体",
+      "sum": "EViL用断层扫描误差体在像素射线深度上定位误差，指导3DGS图元致密化。",
+      "ta": "3DGS致密化从启发式转向误差驱动，值得关注其对重建质量与图元预算的影响。",
+      "src": "arXiv · cs.GR · 12-23",
+      "url": "https://arxiv.org/abs/2612.39566v1"
     },
     {
       "cat": "gfx",
       "imp": "mid",
-      "title": "蓝噪声AO遮挡点复用",
-      "sum": "针对遮挡点复用导致的块状伪影，提出蓝噪声采样与分组联合优化，伪影可穿透降噪残留。",
-      "ta": "光追AO降噪链路的伪影来源，做实时GI/AO时值得对照采样策略。",
+      "title": "透明物体重建突破折射约束",
+      "sum": "Glassmaker从位姿图像重建强折射、多材质透明物体，处理内部界面。",
+      "ta": "透明材质重建一直是难点，可看其如何处理折射与多界面，对材质/渲染有参考。",
+      "src": "arXiv · cs.GR · 12-23",
+      "url": "https://arxiv.org/abs/2612.39476v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "4D CT烘焙为欧拉高斯泼溅",
+      "sum": "4D-CTBakeGS把4D CT体积序列烘焙成欧拉高斯泼溅，支持自由视角渲染。",
+      "ta": "把体积序列转成可实时渲染的高斯表示，思路可借鉴到体积/特效数据的实时化。",
+      "src": "arXiv · cs.GR · 12-23",
+      "url": "https://arxiv.org/abs/2612.38326v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "渐进残差学习补3DGS误差",
+      "sum": "Painter's GS用渐进残差学习弥补单组高斯在视角相关外观与细节上的残差。",
+      "ta": "针对3DGS视角相关残差的补丁式方案，关注其对实时渲染开销与质量的权衡。",
       "src": "arXiv · cs.GR · 12-22",
-      "url": "https://arxiv.org/abs/2612.36645v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "可微隐式几何内核",
-      "sum": "TorchCAD提供可微分的隐式几何CAD内核，支持干涉检查、装配约束与网格导出。",
-      "ta": "程序化建模与几何约束求解的可微方案，可关注其对网格导出的兼容性。",
-      "src": "arXiv · cs.GR · 12-22",
-      "url": "https://arxiv.org/abs/2612.37246v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "缺陷网格水密化",
-      "sum": "面向孔洞、自交与朝向不一致的缺陷网格，用体素内外标签优化重建水密实体。",
-      "ta": "扫描/生成资产进引擎前的清理环节，可参考其朝向无关的鲁棒思路。",
-      "src": "arXiv · cs.GR · 12-21",
-      "url": "https://arxiv.org/abs/2612.34364v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "无数据切割降阶仿真",
-      "sum": "NeuralCut用无数据学习框架做可变形3D物体的降阶切割仿真，处理位移不连续。",
-      "ta": "破坏/切割类特效的实时仿真方向，关注其免训练数据的降阶思路。",
-      "src": "arXiv · cs.GR · 12-21",
-      "url": "https://arxiv.org/abs/2612.34570v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "多关节可变形接触仿真",
-      "sum": "EnJade模拟多关节与可变形物体的耦合接触动力学，兼顾每步成本与多碰撞求解。",
-      "ta": "布料/软体与角色接触的物理方案，可看其截断策略对实时性的取舍。",
-      "src": "arXiv · cs.GR · 12-22",
-      "url": "https://arxiv.org/abs/2612.36140v1"
+      "url": "https://arxiv.org/abs/2612.37777v1"
     },
     {
       "cat": "gfx",
       "imp": "lo",
-      "title": "毫米波雷达全景点泼溅",
-      "sum": "用旋转毫米波雷达孔径采集360度视图，做全景点泼溅重建几何与新视角。",
-      "ta": "恶劣天气下的采集重建路线，与常规摄影测量互补，速览即可。",
+      "title": "GPIS透射率无偏直接估计",
+      "sum": "针对高斯过程隐式曲面渲染，提出无偏的直接透射率估计方法。",
+      "ta": "涉及参与介质与不确定几何的透射率估计，属渲染理论前沿，速览即可。",
       "src": "arXiv · cs.GR · 12-22",
-      "url": "https://arxiv.org/abs/2612.37699v1"
+      "url": "https://arxiv.org/abs/2612.37980v1"
     },
     {
       "cat": "gfx",
       "imp": "lo",
-      "title": "物理仿真驱动文生视频",
-      "sum": "提出先做智能体物理仿真再合成的文生视频框架，强调几何支持交互与运动符合物理。",
-      "ta": "关注其把物理约束前置到生成流程的做法，对程序化内容生成有参考。",
-      "src": "arXiv · cs.GR · 12-22",
-      "url": "https://arxiv.org/abs/2612.37228v1"
+      "title": "隐式绘画生成二维矢量场",
+      "sum": "用隐函数导出的法向与切向场定义ODE族，实现艺术图像合成与可视化。",
+      "ta": "矢量场几何设计的图形学方法，与程序化生成思路相关，可速览。",
+      "src": "arXiv · cs.GR · 12-23",
+      "url": "https://arxiv.org/abs/2612.39632v1"
     },
     {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "多智能体接触交互学习",
-      "sum": "去中心化多智能体策略学习，解决接触丰富交互中的主动接触与防穿透协调。",
-      "ta": "与角色/物理交互相关但偏机器人，速览其接触约束建模。",
-      "src": "arXiv · cs.GR · 12-22",
-      "url": "https://arxiv.org/abs/2612.37736v1"
+      "cat": "ai",
+      "imp": "mid",
+      "title": "稀疏注意力加速3D与视频生成",
+      "sum": "TES-Attn用空间剖分与矩匹配实现免训练稀疏注意力，缓解长序列推理瓶颈。",
+      "ta": "面向扩散Transformer的3D/视频生成推理加速，关注其选择成本与粒度权衡。",
+      "src": "arXiv · cs.GR · 12-23",
+      "url": "https://arxiv.org/abs/2612.39026v1"
     },
     {
       "cat": "flow",
       "imp": "mid",
-      "title": "Unity写实草地着色器",
-      "sum": "AA Foliage Studio Pro可在Unity中绘制蕨类、草甸与野花，支持摇摆与被踩踏。",
-      "ta": "植被工具方向直接相关，值得看其踩踏交互与着色器实现方式。",
-      "src": "80 Level · 12-22",
-      "url": "https://80.lv/articles/create-realistic-grass-in-unity-that-sways-gets-trampled/"
+      "title": "Blender免费程序化破碎工具",
+      "sum": "Jolan Huijskes发布免费Blender程序化破碎生成器。",
+      "ta": "程序化破碎可直接用于破坏类资产与特效预制，值得试用。",
+      "src": "80 Level · 12-23",
+      "url": "https://80.lv/articles/generate-procedural-fractures-in-blender-with-this-free-tool/"
     },
     {
       "cat": "flow",
-      "imp": "lo",
-      "title": "Blender磨砂透明塑料材质",
-      "sum": "PrimePoly分享在Blender中制作写实磨砂透明塑料道具的材质教程。",
-      "ta": "材质基础功速览，可参考其透明与粗糙度的平衡手法。",
-      "src": "80 Level · 12-22",
-      "url": "https://80.lv/articles/how-to-create-a-matte-transparent-plastic-material-in-blender/"
-    },
-    {
-      "cat": "flow",
-      "imp": "lo",
-      "title": "Arcane动画分解分享",
-      "sum": "Fortiche前高级角色动画师Claudia Coviello拆解《Arcane》关键镜头的动画做法。",
-      "ta": "角色动画参考，速览其关键帧与表演处理。",
-      "src": "80 Level · 12-22",
-      "url": "https://80.lv/articles/fortiche-animator-shares-arcane-animation-breakdowns/"
-    },
-    {
-      "cat": "flow",
-      "imp": "lo",
-      "title": "影视级VFX挑战赛揭晓",
-      "sum": "CG Lounge公布Production VFX Challenge获奖作品，要求做出可进大片的镜头。",
-      "ta": "特效作品集参考，速览获奖镜头的合成与特效思路。",
-      "src": "80 Level · 12-22",
-      "url": "https://80.lv/articles/cg-lounge-reveals-winners-of-its-production-vfx-challenge/"
-    },
-    {
-      "cat": "biz",
       "imp": "mid",
-      "title": "独立游戏发行失败复盘",
-      "sum": "12年从业者转发行后复盘：Steam愿望单未转化为销量，以及什么游戏值得再给机会。",
-      "ta": "了解发行侧真实数据与预期落差，对工具/内容立项判断有参考。",
-      "src": "80 Level · 12-22",
-      "url": "https://80.lv/articles/you-can-do-everything-right-and-your-indie-game-can-still-fail/"
+      "title": "UE渔村水Shader与独特贴图流程",
+      "sum": "案例讲解UE中渔村场景为何选独特贴图流程而非trim sheet，及动态水Shader。",
+      "ta": "水Shader含动态波纹、焦散与泡沫，贴图流程取舍对场景制作有直接参考。",
+      "src": "80 Level · 12-23",
+      "url": "https://80.lv/articles/how-to-build-hidden-chinese-fishing-village-in-unreal-engine-with-unique-texture-workflow/"
     },
     {
-      "cat": "biz",
+      "cat": "flow",
       "imp": "lo",
-      "title": "Destiny手游将停服",
-      "sum": "Destiny: Rising上线不到18个月即宣布关停，此前曾获TGA最佳手游提名。",
-      "ta": "手游生命周期速览，关注其停服节奏即可。",
-      "src": "80 Level · 12-22",
-      "url": "https://80.lv/articles/destiny-mobile-game-shutting-down-less-than-18-months-after-launch/"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "塞尔达真人电影首曝",
-      "sum": "《塞尔达传说》真人电影首支预告公布，导演Wes Ball与《猩球崛起》视效团队再合作。",
-      "ta": "影视视效团队动向速览，与实时渲染关联有限。",
-      "src": "80 Level · 12-22",
-      "url": "https://80.lv/articles/the-first-legend-of-zelda-movie-trailer-takes-us-to-live-action-hyrule/"
+      "title": "Blender二维三维分镜工作流",
+      "sum": "介绍Blender中Story Tools的现状、艺术家用法与后续规划。",
+      "ta": "分镜工具链动态，与TA日常关联较弱，速览即可。",
+      "src": "80 Level · 12-23",
+      "url": "https://80.lv/articles/understanding-2d-3d-storyboarding-workflow-in-blender/"
     }
   ],
   "flashbackTitle": "",

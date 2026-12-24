@@ -2,8 +2,89 @@
 // 与 data.js（仅今日新增）分离：data.js 是“今天有什么新的”，recent.js 是“近期攒了啥”。
 
 window.INTEL_RECENT = {
-  "updated": "2026-12-23 15:00",
+  "updated": "2026-12-24 15:15",
   "cards": [
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "3DGS致密化改用CT误差体",
+      "sum": "EViL用断层扫描误差体在像素射线深度上定位误差，指导3DGS图元致密化。",
+      "ta": "3DGS致密化从启发式转向误差驱动，值得关注其对重建质量与图元预算的影响。",
+      "src": "arXiv · cs.GR · 12-23",
+      "url": "https://arxiv.org/abs/2612.39566v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "透明物体重建突破折射约束",
+      "sum": "Glassmaker从位姿图像重建强折射、多材质透明物体，处理内部界面。",
+      "ta": "透明材质重建一直是难点，可看其如何处理折射与多界面，对材质/渲染有参考。",
+      "src": "arXiv · cs.GR · 12-23",
+      "url": "https://arxiv.org/abs/2612.39476v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "4D CT烘焙为欧拉高斯泼溅",
+      "sum": "4D-CTBakeGS把4D CT体积序列烘焙成欧拉高斯泼溅，支持自由视角渲染。",
+      "ta": "把体积序列转成可实时渲染的高斯表示，思路可借鉴到体积/特效数据的实时化。",
+      "src": "arXiv · cs.GR · 12-23",
+      "url": "https://arxiv.org/abs/2612.38326v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "渐进残差学习补3DGS误差",
+      "sum": "Painter's GS用渐进残差学习弥补单组高斯在视角相关外观与细节上的残差。",
+      "ta": "针对3DGS视角相关残差的补丁式方案，关注其对实时渲染开销与质量的权衡。",
+      "src": "arXiv · cs.GR · 12-22",
+      "url": "https://arxiv.org/abs/2612.37777v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "GPIS透射率无偏直接估计",
+      "sum": "针对高斯过程隐式曲面渲染，提出无偏的直接透射率估计方法。",
+      "ta": "涉及参与介质与不确定几何的透射率估计，属渲染理论前沿，速览即可。",
+      "src": "arXiv · cs.GR · 12-22",
+      "url": "https://arxiv.org/abs/2612.37980v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "隐式绘画生成二维矢量场",
+      "sum": "用隐函数导出的法向与切向场定义ODE族，实现艺术图像合成与可视化。",
+      "ta": "矢量场几何设计的图形学方法，与程序化生成思路相关，可速览。",
+      "src": "arXiv · cs.GR · 12-23",
+      "url": "https://arxiv.org/abs/2612.39632v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "稀疏注意力加速3D与视频生成",
+      "sum": "TES-Attn用空间剖分与矩匹配实现免训练稀疏注意力，缓解长序列推理瓶颈。",
+      "ta": "面向扩散Transformer的3D/视频生成推理加速，关注其选择成本与粒度权衡。",
+      "src": "arXiv · cs.GR · 12-23",
+      "url": "https://arxiv.org/abs/2612.39026v1"
+    },
+    {
+      "cat": "flow",
+      "imp": "mid",
+      "title": "Blender免费程序化破碎工具",
+      "sum": "Jolan Huijskes发布免费Blender程序化破碎生成器。",
+      "ta": "程序化破碎可直接用于破坏类资产与特效预制，值得试用。",
+      "src": "80 Level · 12-23",
+      "url": "https://80.lv/articles/generate-procedural-fractures-in-blender-with-this-free-tool/"
+    },
+    {
+      "cat": "flow",
+      "imp": "mid",
+      "title": "UE渔村水Shader与独特贴图流程",
+      "sum": "案例讲解UE中渔村场景为何选独特贴图流程而非trim sheet，及动态水Shader。",
+      "ta": "水Shader含动态波纹、焦散与泡沫，贴图流程取舍对场景制作有直接参考。",
+      "src": "80 Level · 12-23",
+      "url": "https://80.lv/articles/how-to-build-hidden-chinese-fishing-village-in-unreal-engine-with-unique-texture-workflow/"
+    },
     {
       "cat": "gfx",
       "imp": "hi",
@@ -93,15 +174,6 @@ window.INTEL_RECENT = {
       "ta": "植被工具方向直接相关，值得看其踩踏交互与着色器实现方式。",
       "src": "80 Level · 12-22",
       "url": "https://80.lv/articles/create-realistic-grass-in-unity-that-sways-gets-trampled/"
-    },
-    {
-      "cat": "flow",
-      "imp": "lo",
-      "title": "Blender磨砂透明塑料材质",
-      "sum": "PrimePoly分享在Blender中制作写实磨砂透明塑料道具的材质教程。",
-      "ta": "材质基础功速览，可参考其透明与粗糙度的平衡手法。",
-      "src": "80 Level · 12-22",
-      "url": "https://80.lv/articles/how-to-create-a-matte-transparent-plastic-material-in-blender/"
     },
     {
       "cat": "flow",
@@ -329,15 +401,6 @@ window.INTEL_RECENT = {
       "url": "https://arxiv.org/abs/2612.29737v1"
     },
     {
-      "cat": "gfx",
-      "imp": "hi",
-      "title": "3DGS 亚秒级训练",
-      "sum": "InstantGS 无需预训练模型，重构 3DGS 优化实现亚秒级单场景训练。",
-      "ta": "交互式重建的关键突破，值得精读其优化重设计以评估实时采集工作流。",
-      "src": "arXiv · cs.GR · 12-17",
-      "url": "https://arxiv.org/abs/2612.29510v1"
-    },
-    {
       "cat": "flow",
       "imp": "mid",
       "title": "UE5.9 高斯泼溅学习内容上线",
@@ -489,15 +552,6 @@ window.INTEL_RECENT = {
       "ta": "四足动画重建思路，对生物运动与物理约束结合有参考价值。",
       "src": "arXiv · cs.GR · 12-17",
       "url": "https://arxiv.org/abs/2612.29285v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "无界3D高斯场景生成",
-      "sum": "SceneRoll 用 Diffusion Forcing 生成稳定无界的室内3D高斯场景。",
-      "ta": "程序化大场景生成的新路线，关注其误差累积控制方式。",
-      "src": "arXiv · cs.GR · 12-17",
-      "url": "https://arxiv.org/abs/2612.29054v1"
     },
     {
       "cat": "gfx",
@@ -1761,60 +1815,6 @@ window.INTEL_RECENT = {
       "ta": "多主体可控生成可速览，与特效/角色参考视频制作有间接关联。",
       "src": "HuggingFace",
       "url": "https://huggingface.co/papers/2612.10066"
-    },
-    {
-      "cat": "flow",
-      "imp": "mid",
-      "title": "Substance 复刻经典灰塑料质感",
-      "sum": "教程分享在 Substance 3D Painter 中还原经典 PlayStation 灰色塑料材质的方法。",
-      "ta": "硬表面塑料材质制作细节可作材质库参考，关注其粗糙度与磨损层搭建思路。",
-      "src": "80 Level · 12-08",
-      "url": "https://80.lv/articles/how-to-make-realistic-gray-plastic-texture-of-the-classic-playstation-console-in-substance-3d-painter/"
-    },
-    {
-      "cat": "flow",
-      "imp": "mid",
-      "title": "Aseprite 获类 Blender 3D 编辑器",
-      "sum": "新工具为 Aseprite 加入类 Blender 的 3D 编辑器，支持模型绘制与展开。",
-      "ta": "像素工作流接入 3D 绘制/UV 展开，对贴图与低模资产流程有工具链参考价值。",
-      "src": "80 Level · 12-07",
-      "url": "https://80.lv/articles/aseprite-gets-blender-like-3d-editor-with-this-new-tool/"
-    },
-    {
-      "cat": "biz",
-      "imp": "mid",
-      "title": "RuneScape 升级画面并测 Vulkan",
-      "sum": "Jagex 谈在保留经典风格前提下更新 Gielinor 视觉，并测试 Vulkan 支持。",
-      "ta": "老项目渲染后端迁移到 Vulkan 的实践，对管线兼容与视觉保真取舍有参考。",
-      "src": "80 Level · 12-08",
-      "url": "https://80.lv/articles/how-jagex-is-updating-runescape-without-losing-its-old-school-charm/"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "2026 游戏业忠诚度创新低",
-      "sum": "InGame Job 报告显示欧洲游戏业在持续裁员下从业者忠诚度创纪录走低。",
-      "ta": "行业环境速览，涉及薪资、AI 采用与工作条件，与个人职业判断相关。",
-      "src": "80 Level · 12-07",
-      "url": "https://80.lv/articles/in-2026-games-industry-loyalty-hits-record-low-amid-ongoing-layoffs/"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "Ananta 定档 2027 年 1 月",
-      "sum": "都市开放世界 RPG Ananta 将于 2027 年 1 月 15 日登陆 PS5，公布新实机。",
-      "ta": "开放世界新作动态速览，可留意其都市场景与动作系统的呈现水准。",
-      "src": "PlayStation Blog · 12-08",
-      "url": "https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "无UV接缝的热核纹理改进",
-      "sum": "CutTex用可学习切割与高度改进热核纹理，抑制锐利边界处的颜色渗漏。",
-      "ta": "关注其消除UV接缝与参数化畸变的思路，或可启发植被/硬表面材质在无UV流程下的表面外观表达。",
-      "src": "arXiv · cs.GR · 12-04",
-      "url": "https://arxiv.org/abs/2612.07945v1"
     }
   ]
 };
