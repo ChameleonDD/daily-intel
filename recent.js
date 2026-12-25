@@ -2,8 +2,143 @@
 // 与 data.js（仅今日新增）分离：data.js 是“今天有什么新的”，recent.js 是“近期攒了啥”。
 
 window.INTEL_RECENT = {
-  "updated": "2026-12-24 15:15",
+  "updated": "2026-12-25 15:32",
   "cards": [
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "3DGS自适应多图元混合",
+      "sum": "提出按局部内容自适应选择图元类型的3DGS重建方法，避免全场景单一图元开销。",
+      "ta": "植被/场景重建若用3DGS，可关注按区域切换图元以压缩表示成本。",
+      "src": "arXiv · cs.GR · 12-24",
+      "url": "https://arxiv.org/abs/2612.40857v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "GPU光追架构逆向建模",
+      "sum": "用竞争时序模型设计探针，逆向刻画GPU光追中着色器与固定硬件的行为。",
+      "ta": "做光追性能分析时，可参考其对命中反馈时序与资源争用的建模思路。",
+      "src": "arXiv · cs.GR · 12-24",
+      "url": "https://arxiv.org/abs/2612.40742v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "可变形体碰撞神经算子",
+      "sum": "提出成对神经能量算子，提升多物体可变形碰撞动力学预测的可扩展性。",
+      "ta": "偏物理仿真研究，与实时渲染管线关联有限，速览即可。",
+      "src": "arXiv · cs.GR · 12-24",
+      "url": "https://arxiv.org/abs/2612.40383v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "mid",
+      "title": "感知引导渲染代码搜索",
+      "sum": "用人类视觉感知引导在渲染算法设计空间中搜索降本优化方案。",
+      "ta": "与材质/Shader性能优化思路相通，可借鉴其感知驱动的搜索框架。",
+      "src": "arXiv · cs.GR · 12-24",
+      "url": "https://arxiv.org/abs/2612.40376v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "可控生物物理人脸生成",
+      "sum": "生成兼顾几何与生物物理属性的写实人脸，支持外观与属性编辑。",
+      "ta": "偏角色生成方向，与植被/特效本职关联弱。",
+      "src": "arXiv · cs.GR · 12-24",
+      "url": "https://arxiv.org/abs/2612.40133v1"
+    },
+    {
+      "cat": "gfx",
+      "imp": "lo",
+      "title": "单目四足动物3D运动恢复",
+      "sum": "从单目视频恢复重力对齐世界坐标下的四足动物3D运动，跨物种。",
+      "ta": "可作角色动画参考数据来源，非实时渲染核心。",
+      "src": "arXiv · cs.GR · 12-23",
+      "url": "https://arxiv.org/abs/2612.39975v1"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "无VAE流式参考渲染",
+      "sum": "PixRenderer提出无VAE的流式生成式参考渲染方案。",
+      "ta": "生成式渲染新方向，摘要信息有限，速览。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.41443"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "动作条件世界模型可靠性",
+      "sum": "DreamTamer改进动作条件世界模型，从偶然采样走向可靠预测。",
+      "ta": "与世界模型/仿真相关，非实时渲染直接相关。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.39173"
+    },
+    {
+      "cat": "flow",
+      "imp": "lo",
+      "title": "角色美术幕后解析",
+      "sum": "Eternal Strands角色美术分享羽毛导师角色Oria的建模与贴图流程。",
+      "ta": "可看羽毛类角色材质与贴图处理手法。",
+      "src": "80 Level · 12-24",
+      "url": "https://80.lv/articles/eternal-strands-character-artist-shared-a-behind-the-scenes-look-at-oria/"
+    },
+    {
+      "cat": "flow",
+      "imp": "lo",
+      "title": "眼球软体组织仿真",
+      "sum": "Alex Samorodov展示眼球软体与组织仿真的制作探索。",
+      "ta": "软体/组织仿真案例，可参考其形变表现。",
+      "src": "80 Level · 12-24",
+      "url": "https://80.lv/articles/this-creepy-eyeball-is-feeling-christmas-spirit/"
+    },
+    {
+      "cat": "flow",
+      "imp": "mid",
+      "title": "2026年度3D软件工具盘点",
+      "sum": "回顾2026年建模、动画、VFX与游戏引擎领域的主要软件发布与新工具。",
+      "ta": "一次性梳理全年工具链变化，适合查漏补缺。",
+      "src": "80 Level · 12-24",
+      "url": "https://80.lv/articles/2026-recap-the-biggest-3d-software-releases-new-tools/"
+    },
+    {
+      "cat": "biz",
+      "imp": "mid",
+      "title": "全球游戏市场达2169亿美元",
+      "sum": "GamesIndustry.biz年度信息图显示全球游戏市场2169亿美元，GTA6为2026最大作。",
+      "ta": "行业大盘参考，与TA日常无直接关联。",
+      "src": "80 Level · 12-24",
+      "url": "https://80.lv/articles/global-games-market-value-stands-at-usd216-9b-gta-6-is-the-biggest-title-of-2026-more/"
+    },
+    {
+      "cat": "flow",
+      "imp": "lo",
+      "title": "Blender表面贴花工具",
+      "sum": "Jesse Miettinen发布一款改善表面贴花效果的Blender工具。",
+      "ta": "贴花类小工具，可关注其投影与融合实现。",
+      "src": "80 Level · 12-24",
+      "url": "https://80.lv/articles/handy-blender-tool-for-better-surface-decals/"
+    },
+    {
+      "cat": "flow",
+      "imp": "lo",
+      "title": "222三角面低模角色",
+      "sum": "Vivini演示如何用仅222个三角面制作低多边形3D角色。",
+      "ta": "极限低模案例，可看其剪影与面数分配取舍。",
+      "src": "80 Level · 12-24",
+      "url": "https://80.lv/articles/how-to-create-low-poly-3d-character-with-just-222-triangles/"
+    },
+    {
+      "cat": "biz",
+      "imp": "lo",
+      "title": "纽约时报脑力游戏跨平台",
+      "sum": "纽约时报分享从Wordle到Connections的跨平台游戏运营经验。",
+      "ta": "偏产品运营话题，与TA工作无关。",
+      "src": "Game Developer · 12-24",
+      "url": "https://www.gamedeveloper.com/mobile/gdc-side-quest-what-wordle-and-connections-taught-the-new-york-times-about-making-crossplay"
+    },
     {
       "cat": "gfx",
       "imp": "mid",
@@ -33,15 +168,6 @@ window.INTEL_RECENT = {
     },
     {
       "cat": "gfx",
-      "imp": "mid",
-      "title": "渐进残差学习补3DGS误差",
-      "sum": "Painter's GS用渐进残差学习弥补单组高斯在视角相关外观与细节上的残差。",
-      "ta": "针对3DGS视角相关残差的补丁式方案，关注其对实时渲染开销与质量的权衡。",
-      "src": "arXiv · cs.GR · 12-22",
-      "url": "https://arxiv.org/abs/2612.37777v1"
-    },
-    {
-      "cat": "gfx",
       "imp": "lo",
       "title": "GPIS透射率无偏直接估计",
       "sum": "针对高斯过程隐式曲面渲染，提出无偏的直接透射率估计方法。",
@@ -57,24 +183,6 @@ window.INTEL_RECENT = {
       "ta": "矢量场几何设计的图形学方法，与程序化生成思路相关，可速览。",
       "src": "arXiv · cs.GR · 12-23",
       "url": "https://arxiv.org/abs/2612.39632v1"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "稀疏注意力加速3D与视频生成",
-      "sum": "TES-Attn用空间剖分与矩匹配实现免训练稀疏注意力，缓解长序列推理瓶颈。",
-      "ta": "面向扩散Transformer的3D/视频生成推理加速，关注其选择成本与粒度权衡。",
-      "src": "arXiv · cs.GR · 12-23",
-      "url": "https://arxiv.org/abs/2612.39026v1"
-    },
-    {
-      "cat": "flow",
-      "imp": "mid",
-      "title": "Blender免费程序化破碎工具",
-      "sum": "Jolan Huijskes发布免费Blender程序化破碎生成器。",
-      "ta": "程序化破碎可直接用于破坏类资产与特效预制，值得试用。",
-      "src": "80 Level · 12-23",
-      "url": "https://80.lv/articles/generate-procedural-fractures-in-blender-with-this-free-tool/"
     },
     {
       "cat": "flow",
@@ -329,15 +437,6 @@ window.INTEL_RECENT = {
       "url": "https://80.lv/articles/how-deep-rock-galactic-survivor-s-levels-were-designed-around-mining/"
     },
     {
-      "cat": "flow",
-      "imp": "lo",
-      "title": "2026年3D与实时软件更新盘点",
-      "sum": "盘点2026年3D、动画与实时软件的新功能、集成与模型。",
-      "ta": "速览年度工具更新清单，便于排查可纳入管线的功能。",
-      "src": "80 Level · 12-21",
-      "url": "https://80.lv/articles/software-updates-and-launches-that-caught-our-eye-in-2026/"
-    },
-    {
       "cat": "tech",
       "imp": "lo",
       "title": "S.T.A.L.K.E.R. 2主机模组支持",
@@ -552,15 +651,6 @@ window.INTEL_RECENT = {
       "ta": "四足动画重建思路，对生物运动与物理约束结合有参考价值。",
       "src": "arXiv · cs.GR · 12-17",
       "url": "https://arxiv.org/abs/2612.29285v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "GPU 无矩阵曲面参数化",
-      "sum": "NePO 用无矩阵多层预条件与学习优化实现 GPU 曲面参数化。",
-      "ta": "替代 CPU 稀疏分解的 GPU 参数化方案，对 UV 展开工具有启发。",
-      "src": "arXiv · cs.GR · 12-17",
-      "url": "https://arxiv.org/abs/2612.29053v1"
     },
     {
       "cat": "gfx",
@@ -1725,96 +1815,6 @@ window.INTEL_RECENT = {
       "ta": "可关注其如何平衡外观拟合与物理约束，对程序化场景摆放与碰撞合理性有参考价值。",
       "src": "arXiv · cs.GR · 12-07",
       "url": "https://arxiv.org/abs/2612.11034v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "动物毛发基于发丝重建新法",
-      "sum": "PatchLocks 用几何条件化的 patch 扩散先验重建动物毛发发丝，避开人类头发共享头皮图限制。",
-      "ta": "毛发/植被类发丝重建思路可借鉴，关注其多视角优化成本是否比逐只数小时优化更低。",
-      "src": "arXiv · cs.GR · 12-07",
-      "url": "https://arxiv.org/abs/2612.10527v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "蒙皮权重姿态插值平滑优化",
-      "sum": "PIS 提出姿态插值平滑性指标，用于精修自动绑定产生的蒙皮权重。",
-      "ta": "针对 LBS 糖纸伪影的权重精修，对角色/植被骨骼动画质量与自动绑定流程有实用价值。",
-      "src": "arXiv · cs.GR · 12-07",
-      "url": "https://arxiv.org/abs/2612.10443v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "可微半空间基元紧凑 CSG 抽象",
-      "sum": "用可微半空间基元做 3D 形状 CSG 抽象，在紧凑参数与精度间取平衡。",
-      "ta": "程序化建模与形状抽象思路可速览，关注其参数规模是否适合运行时生成。",
-      "src": "arXiv · cs.GR · 12-07",
-      "url": "https://arxiv.org/abs/2612.10607v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "单图化身建模为神经动力系统",
-      "sum": "将单图 3D 化身建模为神经动力系统，使服装随运动与环境自然响应。",
-      "ta": "服装动态响应思路可速览，与角色布料模拟方向相关但偏离线重建。",
-      "src": "arXiv · cs.GR · 12-07",
-      "url": "https://arxiv.org/abs/2612.10476v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "统一几何与运动的服装重建",
-      "sum": "DressFlow 联合恢复服装细节几何与稠密跨帧运动，弥补现有采集数据缺失。",
-      "ta": "布料动态数据采集与重建，可速览其对物理参数估计的潜在用途。",
-      "src": "arXiv · cs.GR · 12-07",
-      "url": "https://arxiv.org/abs/2612.10442v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "扁平点云 Transformer 主干",
-      "sum": "JPT 用固定空间分辨率与通道宽度的标准注意力构建扁平点云 Transformer。",
-      "ta": "点云处理去专用结构的思路可速览，与 3D 资产理解后端相关。",
-      "src": "arXiv · cs.GR · 12-07",
-      "url": "https://arxiv.org/abs/2612.11389v1"
-    },
-    {
-      "cat": "gfx",
-      "imp": "lo",
-      "title": "连续域条带切割图像缩放",
-      "sum": "书法切割在连续图像域用条带切割替代像素缝，实现内容感知缩放。",
-      "ta": "纹理/贴图内容感知缩放思路可速览，与 TA 日常贴图处理关联较弱。",
-      "src": "arXiv · cs.GR · 12-07",
-      "url": "https://arxiv.org/abs/2612.11431v1"
-    },
-    {
-      "cat": "ai",
-      "imp": "mid",
-      "title": "先规划物体运动再生成像素",
-      "sum": "提出在像素生成前先规划物体运动的图生视频方法。",
-      "ta": "运动先验对可控视频生成有意义，可关注其是否利于引擎内预演或特效参考生成。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.10531"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "多模态多保真世界建模数据集",
-      "sum": "WorldRender 提供面向代理条件世界建模的多模态多保真数据集。",
-      "ta": "世界模型数据构建可速览，关注其代理条件是否可用于引擎内场景模拟。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.11702"
-    },
-    {
-      "cat": "ai",
-      "imp": "lo",
-      "title": "多主体视频运动轨迹身份解耦",
-      "sum": "MoTIF 对多主体视频生成中的运动、轨迹与身份进行分解。",
-      "ta": "多主体可控生成可速览，与特效/角色参考视频制作有间接关联。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.10066"
     }
   ]
 };
