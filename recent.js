@@ -2,8 +2,62 @@
 // 与 data.js（仅今日新增）分离：data.js 是“今天有什么新的”，recent.js 是“近期攒了啥”。
 
 window.INTEL_RECENT = {
-  "updated": "2026-12-25 15:32",
+  "updated": "2026-12-26 15:06",
   "cards": [
+    {
+      "cat": "ai",
+      "imp": "mid",
+      "title": "游戏需求变更下的编码智能体评测",
+      "sum": "3DGameAgentBench 评测编码智能体在游戏需求变化时的表现。",
+      "ta": "可关注其评测维度，判断智能体能否用于游戏工具链的迭代开发。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.41291"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "空间理解依赖语言与几何一致性",
+      "sum": "SpaceNeXt 提出语言与几何一致性是空间理解的关键。",
+      "ta": "与 3D 场景理解相关，可留意其几何一致性建模思路。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.30876"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "具身智能执行性能优化框架",
+      "sum": "EmbodiedPerf 刻画并优化具身智能系统的执行性能。",
+      "ta": "偏系统性能分析，与实时管线优化思路可类比参考。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.40954"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "视频扩散在代码世界模型中的角色",
+      "sum": "World2Code 重新审视视频扩散模型在代码世界模型中的作用。",
+      "ta": "涉及世界模型与代码生成，可关注其与实时仿真的关联。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.41084"
+    },
+    {
+      "cat": "ai",
+      "imp": "lo",
+      "title": "无除法多面体控制屏障世界模型",
+      "sum": "PhysBarrier-WM 提出无除法多面体控制屏障与在线世界模型。",
+      "ta": "偏物理仿真控制，可留意其结构保持的在线建模方法。",
+      "src": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.41052"
+    },
+    {
+      "cat": "biz",
+      "imp": "mid",
+      "title": "2026 游戏行业年度回顾",
+      "sum": "回顾 GTA 6 发售、EA 550 亿美元出售、BioWare 关闭与索尼停售光盘。",
+      "ta": "行业格局变化，可关注数字发行趋势对项目与工具链的影响。",
+      "src": "80 Level · 12-25",
+      "url": "https://80.lv/articles/2026-gaming-industry-recap-gta-6-bioware-s-closure-sony-s-digital-shift/"
+    },
     {
       "cat": "gfx",
       "imp": "mid",
@@ -1759,62 +1813,6 @@ window.INTEL_RECENT = {
       "ta": "3D贴图绘制流程改进，对角色纹理工作流有小幅参考。",
       "src": "80 Level · 12-09",
       "url": "https://80.lv/articles/clip-studio-paint-s-latest-update-lets-you-paint-on-3d-head-models/"
-    },
-    {
-      "cat": "biz",
-      "imp": "mid",
-      "title": "Pardo 工作室上线即关停",
-      "sum": "Rob Pardo 创立的 Bonfire Studios 在首作发售11天后宣布关闭。",
-      "ta": "十年老将工作室速亡，提醒关注项目风险与团队稳定性。",
-      "src": "Game Developer · 12-08",
-      "url": "https://www.gamedeveloper.com/pc/blizzard-vet-rob-pardo-s-studio-announces-shutdown-eleven-days-after-game-launch"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "索尼设定光盘订单终期",
-      "sum": "据报道索尼为新 PlayStation 光盘订单设定最终日期。",
-      "ta": "实体媒介退场影响包体与资产分发策略，可速览。",
-      "src": "80 Level · 12-09",
-      "url": "https://80.lv/articles/sony-reportedly-sets-final-date-for-new-playstation-disc-orders/"
-    },
-    {
-      "cat": "biz",
-      "imp": "lo",
-      "title": "GTA6 领跑 BAFTA 提名",
-      "sum": "GTA6 获 BAFTA 游戏奖17个奖项中11项提名。",
-      "ta": "行业风向标，速览即可，无技术信息。",
-      "src": "80 Level · 12-09",
-      "url": "https://80.lv/articles/gta-6-gets-nominated-in-11-out-of-17-bafta-games-awards-2027-categories/"
-    },
-    {
-      "cat": "gfx",
-      "imp": "hi",
-      "rank": 1,
-      "title": "冻结扩散模型变可控渲染器",
-      "sum": "AMD GPUOpen 介绍 SIGGRAPH Asia 2026 的 DAGS，将冻结图像扩散模型转为可控渲染器。",
-      "ta": "关注它如何从噪声路径追踪输入独立操控几何与外观，与实时降噪/生成式渲染管线思路直接相关。",
-      "src": "AMD GPUOpen · 12-07",
-      "url": "https://gpuopen.com/learn/dags-generative-rendering-research/"
-    },
-    {
-      "cat": "ai",
-      "imp": "hi",
-      "rank": 2,
-      "title": "Vidu S3 主打实时交互与游戏",
-      "sum": "Vidu S3 论文标题强调实时交互、编辑与代码驱动的游戏生成。",
-      "ta": "标题直接点名实时与游戏，值得看其交互延迟与编辑方式是否能接入引擎侧工作流。",
-      "src": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.05429"
-    },
-    {
-      "cat": "gfx",
-      "imp": "mid",
-      "title": "单图重建视觉物理一致场景",
-      "sum": "VibeShaping 从单视图图像重建兼顾视觉对齐与物理稳定性的组合式 3D 场景。",
-      "ta": "可关注其如何平衡外观拟合与物理约束，对程序化场景摆放与碰撞合理性有参考价值。",
-      "src": "arXiv · cs.GR · 12-07",
-      "url": "https://arxiv.org/abs/2612.11034v1"
     }
   ]
 };
